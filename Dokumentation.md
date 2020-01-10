@@ -12,6 +12,7 @@ Um mit dem Script korrekt umgehen zu können, möchte ich vorab ein paar Dinge e
 * [Grundlagen der Konfiguration und Syntax](https://github.com/dmorigin/se_mod_vis/wiki/Grundlagen-der-Konfiguration-und-Syntax)
 * [Datentypen in der Konfiguration](https://github.com/dmorigin/se_mod_vis/wiki/Datentypen-in-der-Konfiguration)
 * [Systemkonfiguration](https://github.com/dmorigin/se_mod_vis/wiki/Systemkonfiguration)
+* Vorlagen
 * Anzeigen
 * Grafiken
 * Datensammler
