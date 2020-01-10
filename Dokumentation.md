@@ -1,5 +1,3 @@
-# Dokumentation
-
 ## Was ist das VIS?
 
 Das VIS ist ein Script welches es dir ermöglicht gesammelte Informationen auf einer Anzeige im Spiel grafisch darzustellen. Dabei kann die Art der grafischen Darstellung unabhängig von der Datenquelle variieren. Wann immer man sich z.B. den Inhalt des Inventars oder den Füllgrad des Sauerstoff Tanks anzeigen lassen möchte, kann man dieses Script dafür verwenden.
