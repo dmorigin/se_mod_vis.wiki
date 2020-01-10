@@ -83,9 +83,9 @@ Dies ist die Farbe des Hintergrundes, welche für die gesamte Anzeige verwendet 
 Syntax : font:name:size:color
 Default: Debug:0.8:179,237,255
 
-name: string value
-size: float value
-color: color value
+name: string
+size: float
+color: color
 ```
 Mit Hilfe dieser Angabe kann die generelle Schrift festgelegt werden, welche für die gesamte Vorlage gilt. Sofern für eine Grafik nicht etwas anderes angegeben wurde, wird diese Schrift verwendet.
 
