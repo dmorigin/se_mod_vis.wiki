@@ -50,7 +50,7 @@ Hier werden die Anzeigen mit dem jeweiligen Index 0 und 1 adressiert und mit ein
 
 ## Wo wird was konfiguriert?
 
-Die Konfiguration wird in das "Custom Data" Feld des jeweiligen Blocks geschrieben. Im Custom Data Feld des PB wird die Systemkonfiguration abgelegt. Die Konfiguration der jeweiligen Anzeige erfolgt im Custom Data Feld des jeweiligen Blocks das die Anzeige enthält.
+Die Konfiguration wird in das "Custom Data" Feld des jeweiligen Blocks geschrieben. Im Custom Data Feld des PB wird die [Systemkonfiguration](https://github.com/dmorigin/se_mod_vis/wiki/Systemkonfiguration) abgelegt. Die Konfiguration der jeweiligen Anzeige erfolgt im Custom Data Feld des jeweiligen Blocks das die Anzeige enthält.
 
 Diese Entscheidung wurde getroffen da eine Konfiguration in einem einzigen Feld schnell zu groß und zu unübersichtlich wird. Je mehr Anzeigen man konfiguriert desto unübersichtlicher wird es. Was Modifikationen und Korrekturen immer schwerer werden lässt. Es hat allerdings auch eine Konsequenz. Denn bei Blöcken mit mehreren Anzeigen kann das VIS mit einem anderen Script kollidieren.
 
