@@ -1,4 +1,4 @@
-[Zurück zur Übersicht](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation)
+[Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Ein erster Start
 
 Ihr wollt gleich los legen? Dann seit ihr hier genau richtig. Trotz der vielen Möglichkeiten ist das alles gar nicht so kompliziert. Als erstes braucht ihr natürlich einen programmierbaren Block und eine Anzeige. Das Script sucht intern nach allen Blöcken die über Anzeigen verfügen. Wenn ein solcher Block gefunden wurde prüft es nach ob der Tag "[VIS]" im Namen des Blocks enthalten ist. Ist dem so, wird es für die Anzeige konfiguriert. Nun könnt ihr die Anzeige konfigurieren und schon wird etwas angezeigt. Als Beispiel lassen wir uns ein "Hello World!" anzeigen.
 
@@ -34,4 +34,4 @@ text:Hello World!
 Danach ein Click auf "Recompile" und schon gibt es eine Anzeige. Nun haben wir unser "Hello World!" auf der Anzeige. Gratulation! Du hast soeben deine erste Anzeige erstellt. Jegliche Anzeigen funktionieren nach dem gleichen Prinzip.
 ![](https://github.com/dmorigin/se_mod_vis/blob/master/graphics/doc_getting_started_06.jpg)
 
-[Zurück zur Übersicht](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation)
+[Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Ein erster Start
