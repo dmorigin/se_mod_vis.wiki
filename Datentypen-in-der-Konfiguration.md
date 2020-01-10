@@ -10,7 +10,7 @@ Dieser Datentyp kennt nur zwei Zustände. Wahr oder Falsch. In der Konfiguration
 key:true
 ```
 
-### Datentyp: Ganzzahl ( Integer )
+### Datentyp: Ganzzahl
 
 Ganzzahlen werden exakt so dargestellt wie man es kennt. Sie dürfen nur die Zeichen 0 bis 9 enthalten sowie den Bindestrich am Anfang, wenn der Wert negativ sein soll. In Dokumentation wird der Datentyp mit "int" angegeben.
 
@@ -18,7 +18,7 @@ Ganzzahlen werden exakt so dargestellt wie man es kennt. Sie dürfen nur die Zei
 key:203
 ```
 
-### Datentyp: Fließkommazahl ( Float )
+### Datentyp: Fließkommazahl
 
 Fließkommazahlen ist eine angenäherte Darstellung einer reellen Zahl. Die Menge der Fließkommazahlen ist eine Teilmenge der rationalen Zahlen. Sie darf nur die Zeichen 0 bis 9 sowie den Punkt '.' zur Trennung der Nachkommastellen und dem Bindestrich am Anfang für einen negativen Wert. In Dokumentation wird der Datentyp mit "float" angegeben.
 
