@@ -1,4 +1,83 @@
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Vorlagen
 
+Vorlagen bilden das Herz für alle Anzeigen. Der Grundgedanke ist, das man Vorlagen erstellen kann um sie dann später für eine Anzeige verwenden zu können. Dies ist immer dann Sinnvoll, wenn man Anzeigen mehrfach verwendet. Nutzt man hier das System der Vorlagen, brauch man nur die Vorlage ändern. Was dann einen Effekt auf alles Anzeigen hat, die diese Vorlage nutzen.
+
+Hat man eine solche erstellt, ist es dennoch möglich die Vorlage zu modifizieren. So kann man z.B. Schriften oder Farben überschreiben oder weitere Grafiken hinzufügen. Nicht möglich ist es jedoch bestehende Grafiken, welche Teil einer Vorlage sind, zu verändern oder zu entfernen.
+
+## Erstellen einer Vorlage
+
+Dies ist recht einfach. Eine Vorlage, welche später genutzt werden kann, wird als Teil der Systemkonfiguration erstellt. Selektiere dazu deinen PB, welcher dieses Script ausführt und ergänze die Konfiguration mit der folgenden Zeile:
+
+```
+template:New Template
+```
+
+Danach kann die Vorlage konfiguriert werden, wie du es möchtest. Wenn du die Vorlage dann für eine Anzeige verwenden möchtest, nutze dazu die Konfiguration: usetemplate.
+
+```
+display:0
+usetemplate:New Template
+```
+
+Ab diesem Zeitpunkt wird die Vorlage "New Template" für die Anzeige verwendet. Es ist auch möglich mehrere Vorlagen gleichzeitig zu verwenden. Beachte dabei aber, das jede Vorlage die Konfiguration der vorherigen Vorlage überschreibt sowie immer weiter zusätzliche Grafiken einfügt. Die Vorlagen werden in der Reihenfolge angewendet in der sie angegeben wurden.
+
+```
+display:0
+usetemplate:Base
+usetemplate:Title
+```
+
+Es wird erst die Vorlage "Base" angewendet und dann die Vorlage "Title".
+
+## Konfigurationen
+
+### Vorlage Anwenden
+```
+Syntax: usetemplate:string
+```
+Als Wert wird der Name einer bestehenden Vorlage erwartet. Ist der Name leer oder die Vorlage nicht existent wird ein Fehler ausgegeben.
+
+### Aktualisierungsintervall 
+```
+Syntax : refresh:float
+Default: 5.0
+```
+Gibt an in welchem Intervall die Anzeige erneuert werden soll. Die Angabe erfolgt als Fließkommazahl und gibt den Wert in Sekunden an. Ein Wert von 1.0 bedeutet daher 1sec. Es wird nicht empfohlen Werte unter 1sec an zu geben.
+
+### Hintergrundfarbe
+```
+Syntax : bgcolor:color
+Default: 0,88,151
+```
+Dies ist die Farbe des Hintergrundes, welche für die gesamte Anzeige verwendet wird. Es kann hier auch ein Alpha Wert angegeben werden. Dieser wird jedoch ignoriert. Für transparente LCD's gilt das die Farbe Schwarz (0, 0, 0) für einen transparenten Hintergrund genommen wird. Jegliche andere Farben erzeugen eine Opake Darstellung des Hintergrundes.
+
+### Schrift
+```
+Syntax : font:name:size:color
+Default: Debug:0.8:179,237,255
+
+name: string value
+size: float value
+color: color value
+```
+Mit Hilfe dieser Angabe kann die generelle Schrift festgelegt werden, welche für die gesamte Vorlage gilt. Sofern für eine Grafik nicht etwas anderes angegeben wurde, wird diese Schrift verwendet.
+
+### Schrift Ausrichtung
+```
+Syntax : alignment:value
+Default: left
+
+value: center|c|left|l|right|r
+```
+Legt die Ausrichtung der Schrift fest. Dies ist wichtig bei der Positionierung der Schrift. Ist die Ausrichtung zentriert wird die Schrift mittig an der angegebenen Position dargestellt. Bei einer linken Ausrichtung ist die Position der Beginn des Textes. Ist sie dagegen rechts ausgerichtet ist die Position das Ende des Textes.
+
+### Beginn einer Grafik
+```
+Syntax: graphic:type:options
+
+type: string
+options: Depend to graphic
+```
+Mit dieser Konfiguration wird eine neue Grafik gestartet. Welche Grafiken möglich kann in der Konfiguration über Grafiken nachgelesen werden. Es wird hier auch gleichzeitig ein neuer Block in der Hierarchie erzeugt. Da eine Grafik diverse weitere Konfigurationen enthalten kann. Der erste Parameter ist der Typ der Grafik. Weitere Angaben können der Konfiguration mitgegeben werden. Sind jedoch abhängig davon was eine Grafik erwartet.
 
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Vorlagen
