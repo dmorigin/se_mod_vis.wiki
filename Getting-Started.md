@@ -1,4 +1,3 @@
-## Getting Started
 [Back to Overview](https://github.com/dmorigin/se_mod_vis/wiki/Documentation)
 
 You want to start right now? You've come to the right place. Despite all the possibilities, it's not that complicated. First of all you need a programmable block and a display. The script searches internally for all blocks that have displays. If such a block is found it checks if the tag "[VIS]" is in the name of the block. If so, it is configured for the display. Now you can configure the display and something will be shown. As an example we will display a "Hello World!"
