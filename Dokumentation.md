@@ -10,7 +10,7 @@ Um mit dem Script korrekt umgehen zu können, möchte ich vorab ein paar Dinge e
 
 ## Inhalte
 
-* Ein erster Start
+* [Ein erster Start](https://github.com/dmorigin/se_mod_vis/wiki/Ein-erster-Start)
 * Grundlagen der Konfiguration und Syntax
 * Anzeigen
 * Grafiken
