@@ -1,4 +1,4 @@
-[Home](https://github.com/dmorigin/se_mod_vis/wiki) >> Dokumentation
+[Home](https://github.com/dmorigin/se_mod_vis/wiki) > Dokumentation
 
 ## Was ist das VIS?
 
