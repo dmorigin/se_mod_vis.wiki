@@ -4,6 +4,10 @@ Vorlagen bilden das Herz für alle Anzeigen. Der Grundgedanke ist, das man Vorla
 
 Hat man eine solche erstellt, ist es dennoch möglich die Vorlage zu modifizieren. So kann man z.B. Schriften oder Farben überschreiben oder weitere Grafiken hinzufügen. Nicht möglich ist es jedoch bestehende Grafiken, welche Teil einer Vorlage sind, zu verändern oder zu entfernen.
 
+_**Hinweis**_
+
+Aktuell ist das System der Vorlagen nicht vollständig implementiert. Daher können derzeit keine eigenen Vorlagen erstellt werden. Es gibt lediglich einige Standardvorlagen welche genutzt werden können.
+
 ## Erstellen einer Vorlage
 
 Dies ist recht einfach. Eine Vorlage, welche später genutzt werden kann, wird als Teil der Systemkonfiguration erstellt. Selektiere dazu deinen PB, welcher dieses Script ausführt und ergänze die Konfiguration mit der folgenden Zeile:
@@ -29,18 +33,41 @@ usetemplate:Title
 
 Es wird erst die Vorlage "Base" angewendet und dann die Vorlage "Title".
 
+## Standardvorlagen
+
+Mit den Vorlagen kommen ein paar Standardvorlagen. Welche für die eigenen Anzeigen und Vorlagen genutzt werden können. Dies sind derzeit die folgenden:
+```
+Default_Base:
+  font:debug:0.8:179,237,255
+  alignment:left
+  bgcolor:0,88,151
+
+Default_BaseBlack:
+  font:debug:0.8:255,255,255
+  alignment:left
+  bgcolor:0,0,0
+
+Default_Transparent:
+  font:debug:0.8:0,88,151
+  bgcolor:0,0,0
+```
+
 ## Konfigurationen
 
 ### Vorlage Anwenden
 ```
-Syntax: usetemplate:string
+Syntax: usetemplate:name
+
+name: string
 ```
 Als Wert wird der Name einer bestehenden Vorlage erwartet. Ist der Name leer oder die Vorlage nicht existent wird ein Fehler ausgegeben.
 
 ### Aktualisierungsintervall 
 ```
-Syntax : refresh:float
+Syntax : refresh:time
 Default: 5.0
+
+time: float
 ```
 Gibt an in welchem Intervall die Anzeige erneuert werden soll. Die Angabe erfolgt als Fließkommazahl und gibt den Wert in Sekunden an. Ein Wert von 1.0 bedeutet daher 1sec. Es wird nicht empfohlen Werte unter 1sec an zu geben.
 
