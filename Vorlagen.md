@@ -4,9 +4,13 @@ Vorlagen bilden das Herz für alle Anzeigen. Der Grundgedanke ist, das man Vorla
 
 Hat man eine solche erstellt, ist es dennoch möglich die Vorlage zu modifizieren. So kann man z.B. Schriften oder Farben überschreiben oder weitere Grafiken hinzufügen. Nicht möglich ist es jedoch bestehende Grafiken, welche Teil einer Vorlage sind, zu verändern oder zu entfernen.
 
-_**Hinweis**_
 
+***
+
+_**Hinweis:**_
 Aktuell ist das System der Vorlagen nicht vollständig implementiert. Daher können derzeit keine eigenen Vorlagen erstellt werden. Es gibt lediglich einige Standardvorlagen welche genutzt werden können.
+
+***
 
 ## Erstellen einer Vorlage
 
