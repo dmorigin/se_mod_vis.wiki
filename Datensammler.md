@@ -1,4 +1,4 @@
-[Zurück zur Übersicht](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation)
+[Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Datensammler
 
 
-[Zurück zur Übersicht](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation)
+[Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Datensammler
