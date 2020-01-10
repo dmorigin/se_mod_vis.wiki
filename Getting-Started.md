@@ -1,4 +1,4 @@
-[Back to Overview](https://github.com/dmorigin/se_mod_vis/wiki/Documentation)
+[Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) > Getting Started
 
 You want to start right now? You've come to the right place. Despite all the possibilities, it's not that complicated. First of all you need a programmable block and a display. The script searches internally for all blocks that have displays. If such a block is found it checks if the tag "[VIS]" is in the name of the block. If so, it is configured for the display. Now you can configure the display and something will be shown. As an example we will display a "Hello World!"
 
@@ -35,4 +35,4 @@ text:Hello World!
 Afterwards a click on "Recompile" and you will see a a text. Now we have our "Hello World!" on the display. Congratulations! You have just created your first visualization. All visualizations work on the same principle.
 ![](https://github.com/dmorigin/se_mod_vis/blob/master/graphics/doc_getting_started_06.jpg)
 
-[Back to Overview](https://github.com/dmorigin/se_mod_vis/wiki/Documentation)
+[Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) > Getting Started
