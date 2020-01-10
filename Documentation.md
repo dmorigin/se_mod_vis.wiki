@@ -1,3 +1,5 @@
+[Home](https://github.com/dmorigin/se_mod_vis/wiki) > Documentation
+
 ## What is the VIS?
 
 The VIS is a script that allows you to display collected information graphically on a display in the game. The type of graphical representation can vary regardless of the data source. Whenever you want to see the content of the inventory or the filling level of the oxygen tank, you can use this script.
