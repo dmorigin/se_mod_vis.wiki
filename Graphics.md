@@ -16,11 +16,11 @@ No matter if an absolute or relative specification. The position always describe
 
 ## Available graphics
 
-* Text
-* Icon
-* Bar
-* Slider
-* List
-* Battery
+* [Text](https://github.com/dmorigin/se_mod_vis/wiki/Graphic-Text)
+* [Icon](https://github.com/dmorigin/se_mod_vis/wiki/Graphic-Icon)
+* [Bar](https://github.com/dmorigin/se_mod_vis/wiki/Graphic-Bar)
+* [Slider](https://github.com/dmorigin/se_mod_vis/wiki/Graphic-Slider)
+* [List](https://github.com/dmorigin/se_mod_vis/wiki/Graphic-List)
+* [Battery](https://github.com/dmorigin/se_mod_vis/wiki/Graphic-Battery)
 
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) > Graphics
