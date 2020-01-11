@@ -14,7 +14,7 @@ key2:option1:option2
 
 ## Hierarchie
 
-Eine Konfiguration kann in einer Hierarchie strukturiert sein. D.h. einige Konfigurationen erlauben weitere Konfigurationen die nur gültig sind, wenn sie unter dieser Konfiguration stehen. Ein kleine Beispiel. Wenn man eine Anzeige konfigurieren möchte muss man dies über das Schlüsselwort "display" machen. Jegliche Konfiguration von Grafiken ist nur unterhalb der Konfiguration einer Anzeige erlaubt.
+Eine Konfiguration kann in einer Hierarchie strukturiert sein. D.h. einige Konfigurationen erlauben weitere Konfigurationen die nur gültig sind, wenn sie unter dieser Konfiguration stehen. Ein kleine Beispiel. Wenn man ein Bildschirm konfigurieren möchte muss man dies über das Schlüsselwort "display" machen. Jegliche Konfiguration von Grafiken ist nur unterhalb der Konfiguration eines Bildschirms erlaubt.
 
 ```
 display:0
@@ -23,7 +23,7 @@ graphic:text
 text:Mein Text
 ```
 
-Im Beispiel wird die erste Anzeige eines Blocks konfiguriert. Jede Anzeige kann mehrere Grafiken enthalten. Der Block selbst kann keine Grafiken enthalten. Das folgende ist daher nicht erlaubt:
+Im Beispiel wird der erste Bildschirm eines Blocks konfiguriert. Jeder Bildschirm kann mehrere Grafiken enthalten. Der Block selbst kann keine Grafiken enthalten. Das folgende ist daher nicht erlaubt:
 
 ```
 graphic:text
@@ -46,13 +46,13 @@ graphic:text
 text:Second Display
 ```
 
-Hier werden die Anzeigen mit dem jeweiligen Index 0 und 1 adressiert und mit einer Textanzeige versehen. Welche Konfiguration einen neuen Block in der Hierarchie erzeugt kann in der Dokumentation nachgelesen werden.
+Hier werden die Bildschirme mit dem jeweiligen Index 0 und 1 adressiert und mit einer Textanzeige versehen. Welche Konfiguration einen neuen Block in der Hierarchie erzeugt kann in der Dokumentation nachgelesen werden.
 
 ## Wo wird was konfiguriert?
 
-Die Konfiguration wird in das "Custom Data" Feld des jeweiligen Blocks geschrieben. Im Custom Data Feld des PB wird die [Systemkonfiguration](https://github.com/dmorigin/se_mod_vis/wiki/Systemkonfiguration) abgelegt. Die Konfiguration der jeweiligen Anzeige erfolgt im Custom Data Feld des jeweiligen Blocks das die Anzeige enthält.
+Die Konfiguration wird in das "Custom Data" Feld des jeweiligen Blocks geschrieben. Im Custom Data Feld des PB wird die [Systemkonfiguration](https://github.com/dmorigin/se_mod_vis/wiki/Systemkonfiguration) abgelegt. Die Konfiguration der jeweiligen Bildschirme erfolgt im Custom Data Feld des jeweiligen Blocks welches den Bildschirm enthält.
 
-Diese Entscheidung wurde getroffen da eine Konfiguration in einem einzigen Feld schnell zu groß und zu unübersichtlich wird. Je mehr Anzeigen man konfiguriert desto unübersichtlicher wird es. Was Modifikationen und Korrekturen immer schwerer werden lässt. Es hat allerdings auch eine Konsequenz. Denn bei Blöcken mit mehreren Anzeigen kann das VIS mit einem anderen Script kollidieren.
+Diese Entscheidung wurde getroffen da eine Konfiguration in einem einzigen Feld schnell zu groß und zu unübersichtlich wird. Je mehr Bildschirme man konfiguriert desto unübersichtlicher wird es. Was Modifikationen und Korrekturen immer schwerer werden lässt. Es hat allerdings auch eine Konsequenz. Denn bei Blöcken mit mehreren Bildschirmen kann das VIS mit einem anderen Script kollidieren.
 
 ## Kommentare
 
