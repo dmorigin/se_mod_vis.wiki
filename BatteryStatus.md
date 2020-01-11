@@ -1,6 +1,6 @@
-Ich habe schon vor einiger Zeit mal das alte Script BatteryStatus überarbeitet. Nähere Informationen zu diesem Script findet ihr [hier](https://github.com/dmorigin/se_mod_battery_status). Ich hatte geplant dieses Script komplett neu zu schreiben. Da es noch die alte Methode zur Darstellung von Grafiken verwendet. Diese Form hat einige Nachteile. Dies ist aber nie passiert. Der Grund dafür ist dieses Script hier. Denn es ermöglicht eine ähnliche Darstellung wie das alte Script. Dazu gibt es einen Haufen zusätzlicher Konfigurationsmöglichkeiten. Da man im VIS alles mögliche einstellen und anzeigen kann.
+Some time ago I revised the old script BatteryStatus. More information about this script can be found [here](https://github.com/dmorigin/se_mod_battery_status). I had planned to write this script completely new. Because it still uses the old method for displaying graphics. This form has some disadvantages. But this has never happened. The reason is this script here. Because it allows a similar display as the old script. There are a lot of additional configuration possibilities. Because you can set and display everything possible in VIS.
 
-Hier gebe ich einen kleinen Ausblick darauf wie man eine ähnliche Darstellung wie bei BatteryStatus erhält.
+Here I give a small view on how to get a similar display as with BatteryStatus.
 
 ```
 display:0
@@ -41,6 +41,6 @@ check:battery
 margin:10
 ```
 
-Die Version ist für ein Transparentes LCD. Da der Hintergrund damit Schwarz ist, kann diese Variante auch wunderbar für jeden anderen Bildschirm genutzt werden. Das ganze sieht dann in etwa so aus:
+The version is for a transparent LCD. Since the background is black, this version can also be used for any other screen. The whole thing looks something like this:
 
 ![](https://i.imgur.com/VxsVmV1.jpg)
