@@ -1,6 +1,6 @@
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Datentypen
 
-In den [Grundlagen](https://github.com/dmorigin/se_mod_vis/wiki/Grundlagen-der-Konfiguration-und-Syntax) habe ich bereits einige Dinge zur Konfiguration erklärt. Hier geht es daher um die verschiedenen Datentypen. Welche in der Konfiguration genutzt werden können.
+In den [Grundlagen](https://github.com/dmorigin/se_mod_vis/wiki/Konfiguration-und-Syntax) habe ich bereits einige Dinge zur Konfiguration erklärt. Hier geht es daher um die verschiedenen Datentypen. Welche in der Konfiguration genutzt werden können.
 
 ### Datentyp: Boolean
 
