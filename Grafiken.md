@@ -16,11 +16,11 @@ Egal ob eine absolute oder relative Angabe. Die Position beschreibt immer die Mi
 
 ## Verfügbare Grafiken
 
-* Text
-* Icon
-* Bar
-* Slider
-* List
-* Battery
+* [Text](https://github.com/dmorigin/se_mod_vis/wiki/Grafik-Text)
+* [Icon](https://github.com/dmorigin/se_mod_vis/wiki/Grafik-Icon)
+* [Bar](https://github.com/dmorigin/se_mod_vis/wiki/Grafik-Bar)
+* [Slider](https://github.com/dmorigin/se_mod_vis/wiki/Grafik-Slider)
+* [List](https://github.com/dmorigin/se_mod_vis/wiki/Grafik-List)
+* [Battery](https://github.com/dmorigin/se_mod_vis/wiki/Grafik-Battery)
 
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Grafiken
