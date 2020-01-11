@@ -11,8 +11,8 @@ Um mit dem Script korrekt umgehen zu können, möchte ich vorab ein paar Dinge e
 ## Inhalte
 
 * [Ein erster Start](https://github.com/dmorigin/se_mod_vis/wiki/Ein-erster-Start)
-* [Grundlagen der Konfiguration und Syntax](https://github.com/dmorigin/se_mod_vis/wiki/Grundlagen-der-Konfiguration-und-Syntax)
-* [Datentypen in der Konfiguration](https://github.com/dmorigin/se_mod_vis/wiki/Datentypen-in-der-Konfiguration)
+* [Konfiguration und Syntax](https://github.com/dmorigin/se_mod_vis/wiki/Konfiguration-und-Syntax)
+* [Datentypen](https://github.com/dmorigin/se_mod_vis/wiki/Datentypen)
 * [Systemkonfiguration](https://github.com/dmorigin/se_mod_vis/wiki/Systemkonfiguration)
 * [Vorlagen](https://github.com/dmorigin/se_mod_vis/wiki/Vorlagen)
 * [Bildschirme](https://github.com/dmorigin/se_mod_vis/wiki/Bildschirme)
