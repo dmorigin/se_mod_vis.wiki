@@ -1,15 +1,13 @@
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Vorlagen
 
-Vorlagen bilden das Herz für alle Anzeigen. Der Grundgedanke ist, das man Vorlagen erstellen kann um sie dann später für eine Anzeige verwenden zu können. Dies ist immer dann Sinnvoll, wenn man Anzeigen mehrfach verwendet. Nutzt man hier das System der Vorlagen, brauch man nur die Vorlage ändern. Was dann einen Effekt auf alles Anzeigen hat, die diese Vorlage nutzen.
+Vorlagen bilden das Herz für alle Darstellungen. Der Grundgedanke ist, das man Vorlagen erstellen kann um sie dann später für einen Bildschirm verwenden zu können. Dies ist immer dann Sinnvoll, wenn man Darstellungen mehrfach verwendet. Nutzt man hier das System der Vorlagen, brauch man nur die Vorlage ändern. Was dann einen Effekt auf alle Darstellungen hat, die diese Vorlage nutzen.
 
 Hat man eine solche erstellt, ist es dennoch möglich die Vorlage zu modifizieren. So kann man z.B. Schriften oder Farben überschreiben oder weitere Grafiken hinzufügen. Nicht möglich ist es jedoch bestehende Grafiken, welche Teil einer Vorlage sind, zu verändern oder zu entfernen.
 
 
 ***
-
 _**Hinweis:**_
 Aktuell ist das System der Vorlagen nicht vollständig implementiert. Daher können derzeit keine eigenen Vorlagen erstellt werden. Es gibt lediglich einige Standardvorlagen welche genutzt werden können.
-
 ***
 
 ## Erstellen einer Vorlage
@@ -20,14 +18,14 @@ Dies ist recht einfach. Eine Vorlage, welche später genutzt werden kann, wird a
 template:New Template
 ```
 
-Danach kann die Vorlage konfiguriert werden, wie du es möchtest. Wenn du die Vorlage dann für eine Anzeige verwenden möchtest, nutze dazu die Konfiguration: usetemplate.
+Danach kann die Vorlage konfiguriert werden, wie du es möchtest. Wenn du die Vorlage dann für einen Bildschirm verwenden möchtest, nutze dazu die Konfiguration: usetemplate.
 
 ```
 display:0
 usetemplate:New Template
 ```
 
-Ab diesem Zeitpunkt wird die Vorlage "New Template" für die Anzeige verwendet. Es ist auch möglich mehrere Vorlagen gleichzeitig zu verwenden. Beachte dabei aber, das jede Vorlage die Konfiguration der vorherigen Vorlage überschreibt sowie immer weiter zusätzliche Grafiken einfügt. Die Vorlagen werden in der Reihenfolge angewendet in der sie angegeben wurden.
+Ab diesem Zeitpunkt wird die Vorlage "New Template" für den Bildschirm verwendet. Es ist auch möglich mehrere Vorlagen gleichzeitig zu verwenden. Beachte dabei aber, das jede Vorlage die Konfiguration der vorherigen Vorlage überschreibt sowie immer weiter zusätzliche Grafiken einfügt. Die Vorlagen werden in der Reihenfolge angewendet in der sie angegeben wurden.
 
 ```
 display:0
@@ -39,7 +37,7 @@ Es wird erst die Vorlage "Base" angewendet und dann die Vorlage "Title".
 
 ## Standardvorlagen
 
-Mit den Vorlagen kommen ein paar Standardvorlagen. Welche für die eigenen Anzeigen und Vorlagen genutzt werden können. Dies sind derzeit die folgenden:
+Mit den Vorlagen kommen ein paar Standardvorlagen. Welche für die eigenen Darstellungen und Vorlagen genutzt werden können. Dies sind derzeit die folgenden:
 ```
 Default_Base:
   font:debug:0.8:179,237,255
@@ -73,14 +71,14 @@ Default: 5.0
 
 time: float
 ```
-Gibt an in welchem Intervall die Anzeige erneuert werden soll. Die Angabe erfolgt als Fließkommazahl und gibt den Wert in Sekunden an. Ein Wert von 1.0 bedeutet daher 1sec. Es wird nicht empfohlen Werte unter 1sec an zu geben.
+Gibt an in welchem Intervall ein Bildschirm erneuert werden soll. Die Angabe erfolgt als Fließkommazahl und gibt den Wert in Sekunden an. Ein Wert von 1.0 bedeutet daher 1sec. Es wird nicht empfohlen Werte unter 1sec an zu geben.
 
 ### Hintergrundfarbe
 ```
 Syntax : bgcolor:color
 Default: 0,88,151
 ```
-Dies ist die Farbe des Hintergrundes, welche für die gesamte Anzeige verwendet wird. Es kann hier auch ein Alpha Wert angegeben werden. Dieser wird jedoch ignoriert. Für transparente LCD's gilt das die Farbe Schwarz (0, 0, 0) für einen transparenten Hintergrund genommen wird. Jegliche andere Farben erzeugen eine Opake Darstellung des Hintergrundes.
+Dies ist die Farbe des Hintergrundes, welche für den gesamten Bildschirm verwendet wird. Es kann hier auch ein Alpha Wert angegeben werden. Dieser wird jedoch ignoriert. Für transparente LCD's gilt das die Farbe Schwarz (0, 0, 0) für einen transparenten Hintergrund genommen wird. Jegliche andere Farben erzeugen eine Opake Darstellung des Hintergrundes.
 
 ### Schrift
 ```
