@@ -13,3 +13,4 @@ Space Engineers is a Game developed by Keen Software House. You can find more de
 ### Miscellaneous
 
 * [Available Icons](https://github.com/dmorigin/se_mod_vis/wiki/Show-all-Available-Icons)
+* [BatteryStatus](https://github.com/dmorigin/se_mod_vis/wiki/BatteryStatus)
