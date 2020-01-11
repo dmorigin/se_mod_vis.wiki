@@ -14,7 +14,10 @@ Hier kann der Name festgelegt werden, anhand dessen das System nach verfügbaren
 
 Mit dieser Konfiguration kann eine neue Vorlage erstellt werden, welche für einen Bildschirm verwendet werden kann. Als Wert wird der Name der [Vorlage](https://github.com/dmorigin/se_mod_vis/wiki/Vorlagen) erwartet. Diese Konfiguration startet einen neuen Block in der Hierarchie. In dieser sind alle Konfigurationen möglich welche eine [Vorlage](https://github.com/dmorigin/se_mod_vis/wiki/Vorlagen) erlaubt.
 
+
+***
 _**Hinweis**_
 Die [Vorlagen](https://github.com/dmorigin/se_mod_vis/wiki/Vorlagen) sind derzeit nicht vollständig implementiert! Mehr dazu siehe einen Blick in die Dokumentation der [Vorlage](https://github.com/dmorigin/se_mod_vis/wiki/Vorlagen).
+***
 
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Systemkonfiguration
