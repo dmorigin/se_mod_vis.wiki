@@ -1,4 +1,4 @@
-[Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Datentypen in der Konfiguration
+[Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Datentypen
 
 In den [Grundlagen](https://github.com/dmorigin/se_mod_vis/wiki/Grundlagen-der-Konfiguration-und-Syntax) habe ich bereits einige Dinge zur Konfiguration erklärt. Hier geht es daher um die verschiedenen Datentypen. Welche in der Konfiguration genutzt werden können.
 
@@ -55,4 +55,4 @@ key:0,88,151
 key2:0,88,151,255
 ```
 
-[Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Datentypen in der Konfiguration
+[Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Datentypen
