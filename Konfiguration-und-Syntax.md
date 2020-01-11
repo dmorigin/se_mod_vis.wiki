@@ -1,4 +1,4 @@
-[Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Grundlagen der Konfiguration und Syntax
+[Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Konfiguration und Syntax
 
 ## Grundlagen
 
@@ -67,4 +67,4 @@ graphic:bar
 check:oxygen
 ```
 
-[Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Grundlagen der Konfiguration und Syntax
+[Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Konfiguration und Syntax
