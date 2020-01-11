@@ -59,7 +59,7 @@ public void Main(string argument, UpdateType updateSource)
 }
 ```
 
-Image
+![](https://github.com/dmorigin/se_mod_vis/blob/master/graphics/doc_available_sprites_1.jpg)
 
 Sprites that are available on my computer. **This list has no claim on completeness and correctness!** Depending on the version of the game and installed mods the list may change. So you have to see for yourself which sprites are available on your computer.
 ```
