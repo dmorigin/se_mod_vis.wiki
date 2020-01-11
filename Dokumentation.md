@@ -15,6 +15,6 @@ Um mit dem Script korrekt umgehen zu können, möchte ich vorab ein paar Dinge e
 * [Datentypen in der Konfiguration](https://github.com/dmorigin/se_mod_vis/wiki/Datentypen-in-der-Konfiguration)
 * [Systemkonfiguration](https://github.com/dmorigin/se_mod_vis/wiki/Systemkonfiguration)
 * [Vorlagen](https://github.com/dmorigin/se_mod_vis/wiki/Vorlagen)
-* [Anzeigen](https://github.com/dmorigin/se_mod_vis/wiki/Anzeigen)
+* [Bildschirme](https://github.com/dmorigin/se_mod_vis/wiki/Bildschirme)
 * [Grafiken](https://github.com/dmorigin/se_mod_vis/wiki/Grafiken)
 * [Datensammler](https://github.com/dmorigin/se_mod_vis/wiki/Datensammler)
