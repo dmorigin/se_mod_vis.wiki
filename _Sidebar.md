@@ -1,4 +1,21 @@
+[Home](https://github.com/dmorigin/se_mod_vis/wiki)
+
 **Documentations**
-***
 * [English](https://github.com/dmorigin/se_mod_vis/wiki/Documentation)
+  * [Getting Started](https://github.com/dmorigin/se_mod_vis/wiki/Getting-Started)
+  * [Configuration and syntax](https://github.com/dmorigin/se_mod_vis/wiki/Configuration-and-syntax)
+  * [Data types](https://github.com/dmorigin/se_mod_vis/wiki/Data-types)
+  * [System configuration](https://github.com/dmorigin/se_mod_vis/wiki/System-configuration)
+  * [Templates](https://github.com/dmorigin/se_mod_vis/wiki/Templates)
+  * [Displays](https://github.com/dmorigin/se_mod_vis/wiki/Displays)
+  * [Graphics](https://github.com/dmorigin/se_mod_vis/wiki/Graphics)
+  * [Data collectors](https://github.com/dmorigin/se_mod_vis/wiki/Data-collectors)
 * [Deutsch](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation)
+  * [Ein erster Start](https://github.com/dmorigin/se_mod_vis/wiki/Ein-erster-Start)
+  * [Konfiguration und Syntax](https://github.com/dmorigin/se_mod_vis/wiki/Konfiguration-und-Syntax)
+  * [Datentypen](https://github.com/dmorigin/se_mod_vis/wiki/Datentypen)
+  * [Systemkonfiguration](https://github.com/dmorigin/se_mod_vis/wiki/Systemkonfiguration)
+  * [Vorlagen](https://github.com/dmorigin/se_mod_vis/wiki/Vorlagen)
+  * [Bildschirme](https://github.com/dmorigin/se_mod_vis/wiki/Bildschirme)
+  * [Grafiken](https://github.com/dmorigin/se_mod_vis/wiki/Grafiken)
+  * [Datensammler](https://github.com/dmorigin/se_mod_vis/wiki/Datensammler)
