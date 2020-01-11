@@ -11,7 +11,10 @@ To be able to handle the script correctly, I would like to mention a few things 
 ## Content
 
 * [Getting Started](https://github.com/dmorigin/se_mod_vis/wiki/Getting-Started)
-* Basic of configuration and syntax
-* Displays
-* Graphics
-* Data collectors
+* [Configuration and syntax](https://github.com/dmorigin/se_mod_vis/wiki/Configuration-and-syntax)
+* [Data types](https://github.com/dmorigin/se_mod_vis/wiki/Data-types)
+* [System configuration](https://github.com/dmorigin/se_mod_vis/wiki/System-configuration)
+* [Templates](https://github.com/dmorigin/se_mod_vis/wiki/Templates)
+* [Displays](https://github.com/dmorigin/se_mod_vis/wiki/Displays)
+* [Graphics](https://github.com/dmorigin/se_mod_vis/wiki/Graphics)
+* [Data collectors](https://github.com/dmorigin/se_mod_vis/wiki/Data-collectors)
