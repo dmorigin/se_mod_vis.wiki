@@ -1,5 +1,42 @@
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > [Grafiken](https://github.com/dmorigin/se_mod_vis/wiki/Grafiken) > Grafik Text
 
-Die Grafik Text ist für die Darstellung jeglichen Textes da. Ein Text kann aus einer oder mehreren Teilen bestehen. Zudem ist die Angabe von Variablen möglich.
+Die Grafik Text ist für die Darstellung jeglichen Textes da. Ein Text kann aus einer oder mehreren Teilen bestehen. Zudem ist die Angabe von Variablen möglich. Welche Variablen es gibt, hängt vom gewählten [Datensammler](https://github.com/dmorigin/se_mod_vis/wiki/Datensammler) ab.
+
+**Diese Grafik erlaubt alle Datensammler.**
+
+### Variablen
+
+Texte erlauben das Setzen von Variablen im Text. Variablen werden von den Datensammlern direkt gesetzt. Welche angeboten werden ist vom verwendeten Datensammler abhängig. Die Syntax für Variablen ist einfach ``` %variablename% ```. Die Zeichenkette "variablename" ist durch den Namen der jeweiligen Variable zu ersetzen. Das System setzt dann an der jeweiligen Textstelle den Wert der Variable ein.
+
+## Konfiguration
+
+Die Grafik Text enthält neben den Standardkonfigurationen noch die folgenden zusätzlichen Konfigurationsmöglichkeiten.
+
+### Schrift
+```
+Syntax: font:name:size:color
+
+name : string
+size : float
+color: color
+```
+Normalerweise wird die Schriftkonfiguration von der Vorlage verwendet. Sie kann jedoch für diesen Text individuell festgelegt werden. Dies erfolgt mit dieser Angabe. Mit dem ersten Wert "name" wird die Schriftart gewählt. Der zweite Wert "size" gibt die Größe der Schrift an. Dieser Wert ist speziell. Ist der Wert 0 (NULL), so wird die Größe der Schrift anhand der Konfiguration "size" automatisch ermittelt.
+
+### Ausrichtung
+```
+Syntax : alignment:value
+Default: left
+
+value: left|l|center|c|right|r
+```
+Legt die Ausrichtung der Schrift fest. Dies ist wichtig bei der Positionierung der Schrift. Ist die Ausrichtung zentriert wird die Schrift mittig an der angegebenen Position dargestellt. Bei einer linken Ausrichtung ist die Position der Beginn des Textes. Ist sie dagegen rechts ausgerichtet ist die Position das Ende des Textes. Wird diese Konfiguration nicht gesetzt wird der Wert der Vorlage genutzt.
+
+### Textzeile hinzufügen
+```
+Syntax: text:value
+
+value: string
+```
+Hier kann eine einzelne Textzeile festgelegt werden. Wenn man einen Mehrzeiligen Text haben möchte, kann man diese Konfiguration einfach mehrfach angeben.
 
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > [Grafiken](https://github.com/dmorigin/se_mod_vis/wiki/Grafiken) > Grafik Text
