@@ -1,4 +1,60 @@
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > [Grafiken](https://github.com/dmorigin/se_mod_vis/wiki/Grafiken) > Grafik Bar
 
+Dies ist keine Bar an der man Getränke bekommt, sondern ein Balken der für einen Wert steht. Dieser Wert liegt entweder zwischen 0.0 und 1.0 oder aber auch zwischen -1.0 und +1.0. Sobald der Minimalwert negativ ist, wird die Bar zweiseitig.
+
+**Diese Grafik erlaubt alle Datensammler.**
+
+![](https://github.com/dmorigin/se_mod_vis/blob/master/graphics/doc_graphic_bar.jpg)
+
+### Verschiedene Stile
+
+Es ist möglich für die Darstellung der Bar verschiedene Stile aus zu wählen. Der jeweilige Stil, welchen man auswählt, hat bestimmte Optionen die dieser benötigt. Diese müssen bei der Konfiguration mit angegeben werden. Wenn kein Stil angegeben wird, wird eine einfache Bar mit vertikaler Ausrichtung dargestellt.
+
+## Konfiguration
+
+Die Grafik Bar enthält neben den Standardkonfigurationen noch die folgenden zusätzlichen Konfigurationsmöglichkeiten.
+
+### Stil festlegen
+```
+Syntax : style:name:vertical:(options)+
+Default: simple:true
+
+name    : string
+vertical: bool
+```
+Legt den Stil der Bar fest. Der Parameter "name" gibt den Namen des Stils an. Der zweite Parameter "vertical" legt fest ob die Bar vertikal oder horizontal ausgerichtet ist. Für den Stil "tiles" gibt es zudem die folgenden zusätzlichen Optionen.
+```
+tileCount    : int
+tileSpace    : float
+tileSpaceType: relative|r|absolute|a
+
+Example: style:tiles:false:20:4.0:absolute
+```
+Mit "tileCount" kann angegeben werden aus wie vielen Blöcken der Balken bestehen soll und mit "tileSpace" wird angegeben welchem Abstand die Blöcke zueinander einhalten sollen.
+
+Die Liste der möglichen Stile
+* **simple**: Darstellung einer einfachen Bar mit einem Balken. Der Balken wird entweder einfarbig angegeben oder bei einem Farbverlauf linear zwischen den Schwellwerten interpoliert.
+* **segments**: Die Darstellung erfolgt über eine Bar die in einzelne Segmente unterteilt wird. Die Segmente sind zusammenhängend, wo jedes Segment die Farbe des Farbverlaufes hat, welcher angegeben wurde.
+* **tiles**: Der Balken der Bar wird durch einzelne getrennte Blöcke dargestellt. Die Anzahl der Blöcke kann angegeben werden, genau so wie der Abstand der Blöcke. Die Farbe eines jeden einzelnen Blocks wird linear zwischen den Schwellwerten interpoliert.
+
+### Rahmen
+```
+Syntax : border:size:sizeType:color
+Default: 0.0:relative:179,237,255
+
+size    : float
+color   : color
+sizeType: relative|r|absolute|a
+```
+Legt die Größe des Rahmens fest. Wenn der Rahmen einen Größenwert von 0 hat, wird kein Rahmen dargestellt.
+
+### Hintergrundfarbe
+```
+Syntax : bgcolor:value
+Default: 179,237,255,50
+
+value: color
+```
+Legt die Farbe des Hintergrundes fest. Der Hintergrund ist der Teil der hinter dem eigentlichen Balken der Bar dargestellt wird. Er füllt immer die komplette Bar.
 
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > [Grafiken](https://github.com/dmorigin/se_mod_vis/wiki/Grafiken) > Grafik Bar
