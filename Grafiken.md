@@ -23,6 +23,14 @@ Damit das automatische Scrollen der Liste gut funktioniert wird das Intervall f�
 
 Bei der Definition der [Vorlagen](https://github.com/dmorigin/se_mod_vis/wiki/Vorlagen) wurde die Syntax für die "graphic" Konfiguration erklärt. Dort wurde erwähnt das diese Konfiguration über optionale Parameter verfügen kann. In der Regel hat jede Grafik einen optionalen Parameter. Dieser gibt den Typ des Zugriffs auf die Daten an. Auf welche Arten auf die Daten zugegriffen werden kann hängt vom jeweiligen [Datensammler](https://github.com/dmorigin/se_mod_vis/wiki/Datensammler) ab.
 
+Ein kleines Beispiel
+```
+display:0
+graphic:list:items
+check:inventory
+```
+In diesem Beispiel soll das Inventar geprüft werden und in einer Liste angezeigt werden. Durch den 2ten Parameter der Konfiguration "graphic" wurde der Wert "items" angegeben. D.h. das hier nicht die Inventare selbst aufgelistet werden sollen, sondern der Zugriff auf die Gegenstände in den Inventaren erfolgt.
+
 ## Positionierung und Größe
 
 Ein Wort zur Positionierung und der Größenangaben. Es gibt zwei mögliche Wege wie man beide Angaben angeben kann. Zum einen absolut und zum anderen relativ.
