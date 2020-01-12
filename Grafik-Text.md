@@ -4,6 +4,8 @@ Die Grafik Text ist für die Darstellung jeglichen Textes da. Ein Text kann aus 
 
 **Diese Grafik erlaubt alle Datensammler.**
 
+![](https://github.com/dmorigin/se_mod_vis/blob/master/graphics/doc_graphic_text.jpg)
+
 ### Variablen
 
 Texte erlauben das Setzen von Variablen im Text. Variablen werden von den Datensammlern direkt gesetzt. Welche angeboten werden ist vom verwendeten Datensammler abhängig. Die Syntax für Variablen ist einfach ``` %variablename% ```. Die Zeichenkette "variablename" ist durch den Namen der jeweiligen Variable zu ersetzen. Das System setzt dann an der jeweiligen Textstelle den Wert der Variable ein.
