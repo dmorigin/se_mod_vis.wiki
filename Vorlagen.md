@@ -102,11 +102,12 @@ Legt die Ausrichtung der Schrift fest. Dies ist wichtig bei der Positionierung d
 
 ### Beginn einer Grafik
 ```
-Syntax: graphic:type:options
+Syntax: graphic:type:(options)+
 
 type: string
-options: Depend to graphic
 ```
-Mit dieser Konfiguration wird eine neue Grafik gestartet. Welche Grafiken möglich kann in der Konfiguration über Grafiken nachgelesen werden. Es wird hier auch gleichzeitig ein neuer Block in der Hierarchie erzeugt. Da eine Grafik diverse weitere Konfigurationen enthalten kann. Der erste Parameter ist der Typ der Grafik. Weitere Angaben können der Konfiguration mitgegeben werden. Sind jedoch abhängig davon was eine Grafik erwartet.
+Mit dieser Konfiguration wird eine neue Grafik gestartet. Welche Grafiken möglich kann in der Konfiguration über [Grafiken](https://github.com/dmorigin/se_mod_vis/wiki/Grafiken) nachgelesen werden. Es wird hier auch gleichzeitig ein neuer Block in der Hierarchie erzeugt. Da eine Grafik diverse weitere Konfigurationen enthalten kann. Der erste Wert "type" ist der Typ der Grafik.
+
+Der Konfiguration können weitere Werte mitgegeben werden. Diese sind jedoch abhängig von der verwendeten Grafik.
 
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Vorlagen
