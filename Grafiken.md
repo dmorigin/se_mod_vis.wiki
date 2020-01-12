@@ -19,6 +19,10 @@ dcrefresh:6.0
 ```
 Damit das automatische Scrollen der Liste gut funktioniert wird das Intervall für die Darstellung auf 2sec festgelegt. Die Aktualisierung der Daten wird dabei auf 6.0sec gestellt. Um die Performance nicht zu stark zu belasten. Der Standardwert für die Aktualisierung der Daten liegt bei 5sec.
 
+### Der optionale Parameter
+
+Bei der Definition der [Vorlagen](https://github.com/dmorigin/se_mod_vis/wiki/Vorlagen) wurde die Syntax für die "graphic" Konfiguration erklärt. Dort wurde erwähnt das diese Konfiguration über optionale Parameter verfügen kann. In der Regel hat jede Grafik einen optionalen Parameter. Dieser gibt den Typ des Zugriffs auf die Daten an. Auf welche Arten auf die Daten zugegriffen werden kann hängt vom jeweiligen [Datensammler](https://github.com/dmorigin/se_mod_vis/wiki/Datensammler) ab.
+
 ## Positionierung und Größe
 
 Ein Wort zur Positionierung und der Größenangaben. Es gibt zwei mögliche Wege wie man beide Angaben angeben kann. Zum einen absolut und zum anderen relativ.
