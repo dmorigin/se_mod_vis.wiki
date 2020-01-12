@@ -102,11 +102,12 @@ Specifies the alignment of the font. This is important when positioning the font
 
 ### Start new graphic
 ```
-Syntax: graphic:type:options
+Syntax: graphic:type:(options)+
 
 type: string
-options: Depend to graphic
 ```
-With this configuration a new graphic is started. Which graphics are possible can be read in the configuration via graphics. A new block in the hierarchy is also created here at the same time. Since a graphic can contain various other configurations. The first parameter is the type of graphic. Further specifications can be included in the configuration. However, this depends on what a graphic expects.
+With this configuration a new graphic is started. Which graphics are possible can be read in the configuration via [Graphics](https://github.com/dmorigin/se_mod_vis/wiki/Graphics). A new block in the hierarchy is also created here at the same time. Since a graphic can contain various other configurations. The first value "type" is the type of the graphic.
+
+Further values can be assigned to the configuration. However, these are dependent on the graphic used.
 
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) > Templates
