@@ -1,4 +1,129 @@
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Datensammler
 
+Die Datensammler haben nur eine Aufgabe. Sie sollten Daten sammeln und bereitstellen. So das die Grafiken diese abrufen können. Als Schnittstelle zwischen Datensammler und Grafiken dient der "DataAccessor". Ein Datensammler implementiert ein oder mehrere dieser Schnittstellen, welche dann von der Grafik ausgewählt werden können. Dies wurde in der Beschreibung der [Grafiken](https://github.com/dmorigin/se_mod_vis/wiki/Grafiken) ebenfalls erklärt. In diesem Zuge möchte ich darauf hier etwas näher eingehen.
+
+### Zuggriff auf die Daten
+
+Der DataAccessor ist die Schnittstelle zwischen Grafiken und Datensammlern. Sie ist sehr einfach gehalten. Alle Daten werden auf das wesentlichste reduziert.
+```csharp
+public abstract class DataAccessor
+{
+	public struct ListContainer
+	{
+		public string name;
+		public ValueType min;
+		public ValueType max;
+		public double indicator;
+		public ValueType value;
+		public MyItemType type;
+	}
+
+	public abstract double indicator();
+	public abstract ValueType value();
+	public abstract ValueType min();
+	public abstract ValueType max();
+	public abstract void list(out List<ListContainer> container, Func<ListContainer, bool> filter = null);
+}
+```
+Wir haben also nur die Daten in Form eines Namen, den niedrigsten "min" sowie höchsten "max" Wert, den aktuellen Wert "value" sowie eine relative Angabe, den Indikator "indicator". Welcher einen Wert zwischen -1.0 und +1.0 annehmen kann. Wobei 0.0 bzw. -1.0 dem minimalen Wert entspricht und 1.0 dem maximalen Wert. Mit "list" kann man sich eine List aller Blöcke geben lassen.
+
+Mit Hilfe dieser Grundlegenden Informationen können alle Grafiken die Daten darstellen. Welche Implementierungen es gibt, hängt davon ab, welchen Datensammler man ausgewählt hat. Die Auswahl der Schnittstelle erfolgt über die Konfiguration der Grafik selbst. Im Bereich der [Grafiken](https://github.com/dmorigin/se_mod_vis/wiki/Grafiken) gab es dazu einige Beispiele. Ich möchte hier jedoch noch einmal ein paar aufzeigen.
+
+```
+# Check the fill rate of your inventory
+graphic:bar:capacity
+check:inventory
+
+# Check the fill rate of your reactors
+graphic:list:capacity
+check:inventory:Reactors:true
+
+# Check the power usage of your reactors
+graphic:icon:using
+check:reactor
+icon:IconEnergy
+gradient:0.0:0,255,0
+gradient:0.9:255,0,0
+```
+
+## Variablen
+
+Neben der obigen Schnittstelle gibt es auch noch eine zweite Methode für den Zugriff auf Daten. Diese erfolgt in Textform und wird for allem von der [Grafik Text](https://github.com/dmorigin/se_mod_vis/wiki/Grafik-Text) genutzt. Jeder Datensammler implementiert eigene Variablen. Jedoch gibt es Variablen die sich alle teilen. Diese sind die folgenden:
+
+* **blockcount**: Gibt die Anzahl an Blöcken aus die überwacht werden.
+* **blockname**: Liefert den Namen des Blocks der Überwacht wird. Ist es eine Gruppe wird der Gruppenname geliefert.
+* **isgroup**: Liefert "true" als Wert wenn eine Gruppe überwacht wird. Ansonsten "false".
+
+## Die Datensammeler
+
+Die Datensammler sind der zweite Teil des eigentlichen Jobs für die Darstellung der Daten. Ihre Aufgabe ist es die jeweiligen Daten der ihnen zugeteilten Blöcke ein zu holen, runter zu brechen und über die Schnittstelle bereit zu stellen. Für die verschiedenen Blöcke und Aufgaben, gibt es verschiedene Datensammler. Ein Datensammler wird über die jeweilige Grafik ausgewählt. An dieser Stelle möchte ich daher noch einmal näher auf die Konfiguration eingehen.
+
+```
+Syntax: check:name:blockname:group:(optional values)+
+
+name     : string
+blockname: string
+group    : bool
+```
+Mit dem ersten Parameter "name" wird der Sammler gewählt. Mit dem zweiten und dritten Parameter können bestimmte Blöcke ausgewählt werden. Entweder einen einzelnen oder eine Gruppe. In kleineren Grids mit wenigen Blöcken muss hier nicht zwingend gefiltert werden. Wenn man jedoch eine größere Anlage hat, ist es empfehlenswert diese zu Gruppieren und die Gruppe dem Datensammler mit an die Hand zu geben.
+
+### Wasserstoff und Sauerstoff Tanks
+Name: **hydrogen, oxygen**
+
+Schnittstellen:
+* **capacity**: Erteilt den Zugriff auf den Füllstand der Wasserstofftanks.
+
+Variablen:
+* **capacity**: Gibt die Kapazität in Liter an.
+* **fillration**: Gibt den Füllgrad in Prozent an.
+* **fillvalue**: Gibt den Füllgrad in Liter an.
+
+### Lüfter
+Name: **airvent**
+
+Schnittstellen:
+* **oxygenlevel**: Gibt Zugriff auf die Atmosphärendaten.
+* **pressurizeable**: Erteilt den Zugriff auf Daten ob die Räume belüftet werden können.
+
+Variablen:
+* **pressurizeable**: Gibt die Anzahl an Lüftern an die ihren Raum belüften können.
+* **oxygenlevel**: Gibt in Prozent an wie gut der Atmosphärengrad ist.
+
+### Energieproduzenten
+Name: **energyproducer, solar, reactor, generator**
+
+Die Batterien gehören normal auch dazu. Da diese aber auch ein Energiespeicher sind, gibt es für diese einen gesonderten Datensammler. Der Datensammler "energyproducer" schaut nach allen Blöcken die elektrische Energie generieren bzw. abgeben können. Die drei anderen begrenzen das ganze auf die entsprechende Kategorie.
+
+Schnittstellen:
+* **using**: Gibt Zugriff auf die Belastungsdaten der Generatoren.
+
+Variablen:
+* **using**: Gibt in Prozent an wie stark die Belastung ist.
+* **maxoutput**: Gibt in Watt an wie viel maximal abgegeben werden kann.
+* **currentoutput**: Gibt in Watt an wie viel derzeit abgegeben wird.
+
+### Batterien
+Name: **battery**
+
+Batterien sind ebenfalls Energieproduzenten. Daher haben sie auch alle Schnittstellen und Variablen welche die Energieproduzenten auch haben. Sie werden jedoch einzeln aufgeführt, da sie auch Energiespeicher sind. Somit haben sie auch eine Kapazität wie z.B. in Sauerstofftank und eine Auslastungswert. Bei den Auslastungsdaten gibt es einen negativen und einen positiven Wert. Wenn der Wert negativ ist geben die Batterien Energie ab. Ist er positiv werden sie geladen.
+
+Schnittstellen:
+* **capacity**: Gibt Zugriff auf die Speicherdaten.
+* **inout**: Gibt Zugriff auf die Auslastungsdaten.
+
+Variablen:
+* **powerleft**: Gibt in Prozent an wie viel Energy noch gespeichert ist.
+* **powerstoring**: Gibt in Prozent an wie viel Energy gerade gespeichert wird.
+* **maxinput**: Gibt in Watt an mit wie viel Energie maximal geladen werden kann.
+* **maxcapacity**: Gibt in Wattstunden an wie viel Energie maximal gespeichert werden kann.
+* **currentinput**: Gibt in Watt an wie viel Energie gerade gespeichert wird.
+* **currentcapacity**: Gibt in Wattstunden an wie viel Energie gerade gespeichert ist.
+
+### Inventar
+Name: **inventory**
+
+Der Datensammler für das Inventar versucht alle Daten eines Inventars zu erheben. Werden keine weiteren Angaben geliefert, wird jeder mögliche Gegenstand in jedem möglichen Inventar beobachtet. Es wird daher dringend empfohlen dem Datensammler hier weitere angaben mit zu geben. Ab wann man weitere Angaben machen sollte hängt stark von der Anzahl an Inventaren ab. Das Problem, sehr viele Blöcke haben ein Inventar. Daher kann eine gute Gruppierung hier schon eine gute Gruppierung schon ausreichend sein.
+
+Das Inventar erlaubt für die "check" Konfiguration weitere Werte. So können anhand der Gegenstandstypen Filter gesetzt werden sowie für jeden Gegenstand eine Mengenangabe angegeben werden. Welche angibt wie viele Stücke man von diesem Gegenstand haben möchte.
 
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Datensammler
