@@ -19,6 +19,18 @@ dcrefresh:6.0
 ```
 For the automatic scrolling of the list to work well, the interval for the display is set to 2 seconds. The update of the data is set to 6.0sec. To avoid putting too great a load on performance. The default value for updating the data is 5sec.
 
+### The optional parameter
+
+When defining the [templates](https://github.com/dmorigin/se_mod_vis/wiki/Templates) the syntax for the "graphic" configuration was explained. There it was mentioned that this configuration can have optional parameters. Usually every graphic has an optional parameter. This parameter indicates the type of access to the data. The way the data can be accessed depends on the [data collector](https://github.com/dmorigin/se_mod_vis/wiki/Data-collectors).
+
+A small example
+```
+display:0
+graphic:list:items
+check:inventory
+```
+In this example, the inventory is to be checked and displayed in a list. By the 2nd parameter of the configuration "graphic" the value "items" was given. This means that not the inventories themselves should be listed here, but the access to the items in the inventories.
+
 ## Positioning and size
 
 A word about positioning and size specifications. There are two possible ways to specify both. One is absolute and the other is relative.
