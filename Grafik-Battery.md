@@ -45,7 +45,7 @@ group: string
 ```
 Hierüber können die Farben eingestellt werden, die genutzt werden sollen. Es gibt mehrere Gruppen von Farben. Welche Gruppe man einstellen möchte wird über den ersten Parameter "group" festgelegt. Danach kommen die Farben für diese Gruppe. Die folgenden Gruppen gibt es:
 * **onoff**: Legt die Farbe des Rahmens fest, wenn die Batterie ausgeschaltet ist. ```batterycolor:onoff:255,0,0```
-* **charging**: Legt die Farbe fest, welche für den Rahmen genutzt wird um anzuzeigen ob aus einer Batterie derzeit mehr Energie entnommen wird als rein geht. Die erste Farbe wird genutzt wenn die Batterie sich derzeit entlädt und die zweite wenn sie gerade aufgeladen wird. ```batterycolor:charging:255,0,0:0,255,0```
+* **load**: Legt die Farbe fest, welche für den Rahmen genutzt wird um anzuzeigen ob aus einer Batterie derzeit mehr Energie entnommen wird als rein geht. Die erste Farbe wird genutzt wenn die Batterie sich derzeit entlädt und die zweite wenn sie gerade aufgeladen wird. ```batterycolor:charging:255,0,0:0,255,0```
 * **mode**: Legt die beiden Farben fest die für den Rahmen und das Symbol genutzt werden sollen die Angeben ob die jeweilige Batterie auf "Aufladen" oder "Entladen" eingestellt ist. Die erste Farbe wird für das "Aufladen" genutzt und die zweite für das "Endladen". ```batterycolor:mode:254,69,7:0,0,255```
 * **bar**: Legt den Farbverlauf fest, welcher für die Anzeige des Ladezustandes genutzt wird. Es werden zwei Farben erwartet. Die erste Farbe legt den Ladezustand 0 (Entladen) fest. Die zweite Farbe gibt den Ladezustand 1 (Aufgeladen) an. ```batterycolor:bar:255,0,0:0,255,0```
 
