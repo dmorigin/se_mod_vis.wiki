@@ -1,4 +1,69 @@
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) > [Graphics](https://github.com/dmorigin/se_mod_vis/wiki/Graphics) > Graphic List
 
+A list is a composition of text, bars and symbols. It does not just display a single indicator, but lists various values. For example, if you have a freight container, you can either display the percentage of full containers, or you can list everything that is in the container. The latter is exactly what a list does.
+
+**This graphic allows all data collectors.**
+
+![](https://github.com/dmorigin/se_mod_vis/blob/master/graphics/doc_graphic_list.jpg)
+
+## Configuration
+
+In addition to the standard configurations, the graphic list contains the following additional configuration options.
+
+### Definition of the line
+```
+Syntax: setline:space:lines
+
+space: float
+lines: int
+```
+The value "space" defines the distance between a line and the next line. The second parameter "lines" defines how many lines should be displayed. If this value is 0 (NULL) the number of lines is calculated automatically.
+
+### Automatic scrolling
+```
+Syntax : autoscroll:value
+Default: true
+
+value: bool
+```
+A list can sometimes become very long. It can happen that the lines become too narrow and therefore unreadable. But since every entry should be displayed, it is necessary to move the list on the Y-axis. This can be switched on or off here. The shift is always line based. The list is moved alternately up and down. The shift is carried out with each update. That means how smooth this action is depends on how the interval is set. A good value for the interval in such a case is 2sec. It is recommended to make sure that the interval for the data collectors is not set to 2sec.
+
+### Display text
+```
+Syntax : showtext:value
+Default: true
+
+value: bool
+```
+Determines whether the entry should be displayed in the form of a text in a line. This applies both to the name of the entry and to its values.
+
+### Display symbols
+```
+Syntax : showicon:value
+Default: false
+
+value: bool
+```
+Determines whether an icon should be displayed for the entry. The symbol is only displayed if one is found for the respective entry. The symbol is always displayed at the beginning of a line.
+
+### Show bar
+```
+Syntax : showbar:value:thickness:bgcolor
+Default: false:0.0:179,237,255,50
+
+value : bool
+thickness: float
+bgcolor : color
+```
+Here you can specify whether an entry should be displayed in the form of a bar. The second value specifies the thickness of the bar. If the value is 0 (NULL) this value is determined automatically. The third parameter specifies the background color of the bar.
+
+### Show all
+```
+Syntax : showmissing:value
+Default: false
+
+value: bool
+```
+It can always happen that entries are included whose value of the indicator is 0 (NULL). E.g. because there is no iron ore in the inventory. In this case this entry is not displayed. If the value is set to "true", these entries will be displayed as well.
 
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) > [Graphics](https://github.com/dmorigin/se_mod_vis/wiki/Graphics) > Graphic List
