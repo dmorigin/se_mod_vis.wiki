@@ -124,6 +124,45 @@ Name: **inventory**
 
 The data collector for the inventory tries to collect all data of an inventory. If no further data is provided, every possible item in every possible inventory is observed. It is therefore strongly recommended to give the data collector further information. When to give more information depends on the number of inventories. The problem is that many blocks have an inventory. Therefore a good grouping can be sufficient here.
 
-The inventory allows further values for the "check" configuration. You can set filters based on the item types and specify a quantity for each item. This indicates the maximum number of pieces you want to have of the respective item.
+The inventory allows further values for the "check" configuration. You can set filters based on the item types and specify a quantity for each item. This indicates the maximum number of pieces you want to have of the respective item. The syntax for the extension of the "check" configuration looks as follows:
+```
+Syntax: check:name:blockname:group:(maxamount|(itemtype:(maxamount)))
+
+name     : string
+blockname: string
+group    : bool
+maxamount: int
+itemtype : string
+```
+If a number is specified after the "group" parameter, it is taken as the default value for determining the maximum quantity of all items. However, before this is done, a check is made whether there is a separate value for a single item or its group. After that comes a list of all items you want to query. This is specified with the parameter "itemtype". What the ItemTypes are, you can read [here](https://github.com/dmorigin/se_mod_vis/wiki/SE-ItemTypes). For some ItemTypes there is an abbreviation to simplify the handling. The following abbreviations exist: **ammo, component, handtool, ore, ingot, consumable, ice, uranium**. If an ItemType specification is followed by a number as the next parameter, this number will be used as the maximum quantity specification for this item or group. A few examples:
+```
+# List all ammo
+graphic:list:items
+check:inventory:::ammo
+
+# List all components and handtools
+graphic:list:items
+check:inventory:::component:handtool
+
+# Override the default max amount
+graphic:list:items
+check:inventory:::ore:500000:ice:1000000
+
+# Override the fallback for max amount
+graphic:list:items
+check:inventory:::30000:component
+```
+
+Variables:
+* **maxitems**: Maximum possible number of items in total.
+* **currentitems**: Current quantity of items in total.
+* **itemratio**: Current quantity of items as a percentage.
+* **maxvolume**: Maximum volume in total as liters.
+* **currentvolume**: Current volume used in total as liters.
+* **volumeratio**: Current volume used in total as a percentage value.
+
+Interfaces:
+* **capacity**: Allows access to the inventory level.
+* **items**: Allows access to the list of items in the inventories.
 
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) > Data collectors
