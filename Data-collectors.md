@@ -119,7 +119,7 @@ Variables:
 * **currentinput**: Specifies how much energy is currently being stored in watts.
 * **currentcapacity**: Indicates how much power is currently being stored in watt-hours.
 
-### Inventar
+### Inventory
 Name: **inventory**
 
 The data collector for the inventory tries to collect all data of an inventory. If no further data is provided, every possible item in every possible inventory is observed. It is therefore strongly recommended to give the data collector further information. When to give more information depends on the number of inventories. The problem is that many blocks have an inventory. Therefore a good grouping can be sufficient here.
