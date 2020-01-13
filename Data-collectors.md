@@ -1,5 +1,129 @@
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) > Data collectors
 
+The data collectors have only one task. They should collect and provide data. So that the graphics can retrieve it. The "DataAccessor" serves as an interface between data collector and graphics. A data collector implements one or more of these interfaces, which can then be selected by the graphic. This was also explained in the description of the [Graphics](https://github.com/dmorigin/se_mod_vis/wiki/Graphics). In this context I would like to go into this in more detail here.
 
+### Access to the data
+
+The DataAccessor is the interface between graphics and data collectors. It is kept very simple. All data is reduced to the most essential.
+```csharp
+public abstract class DataAccessor
+{
+	public struct ListContainer
+	{
+		public string name;
+		public ValueType min;
+		public ValueType max;
+		public double indicator;
+		public ValueType value;
+		public MyItemType type;
+	}
+
+	public abstract double indicator();
+	public abstract ValueType value();
+	public abstract ValueType min();
+	public abstract ValueType max();
+	public abstract void list(out List<ListContainer> container, Func<ListContainer, bool> filter = null);
+}
+```
+So we only have the data in the form of a name, the lowest "min" and highest "max" value, the current value "value" and a relative indication, the indicator "indicator". Which can assume a value between -1.0 and +1.0. Where 0.0 or -1.0 corresponds to the minimum value and 1.0 to the maximum value. With "list" you can get a list of all blocks.
+
+With the help of this basic information all graphics can display the data. Which implementations are available depends on which data collector you have selected. The interface is selected by configuring the graphic itself. In the section [Graphics](https://github.com/dmorigin/se_mod_vis/wiki/Graphics) there were some examples. But I would like to show some more here.
+
+```
+# Check the fill rate of your inventory
+graphic:bar:capacity
+check:inventory
+
+# Check the fill rate of your reactors
+graphic:list:capacity
+check:inventory:Reactors:true
+
+# Check the power usage of your reactors
+graphic:icon:using
+check:reactor
+icon:IconEnergy
+gradient:0.0:0,255,0
+gradient:0.9:255,0,0
+```
+
+## Variables
+
+In addition to the above interface, there is also a second method for accessing data. This method is in text form and is mainly used by [Grafik Text](https://github.com/dmorigin/se_mod_vis/wiki/Grafik-Text). Each data collector implements its own variables. However, there are variables which are all shared. These are the following:
+
+* **blockcount**: Outputs the number of blocks that are monitored.
+* **blockname**: Returns the name of the block being monitored. If it is a group, the group name is returned.
+* **isgroup**: Returns "true" as value if a group is monitored. Otherwise "false".
+
+## The data collectors
+
+The data collectors are the second part of the actual job for displaying the data. Their task is to collect the data of the blocks assigned to them, break it down and make it available via the interface. There are different data collectors for the different blocks and tasks. A data collector is selected via the respective graphic. At this point I would like to go into more detail about the configuration.
+
+```
+Syntax: check:name:blockname:group:(optional values)+
+
+name     : string
+blockname: string
+group    : bool
+```
+With the first parameter "name" the collector is selected. With the second and third parameter certain blocks can be selected. Either an individual or a group. In smaller grids with few blocks, filtering is not mandatory here. However, if you have a larger installation, it is recommended to group them and give the group to the data collector.
+
+### Hydrogen and oxygen tanks
+Name: **hydrogen, oxygen**
+
+Interfaces:
+* **capacity**: Gives access to the filling level of the hydrogen tanks.
+
+Variables:
+* **capacity**: Specifies the capacity in litres.
+* **fillration**: Specifies the fill level in percent.
+* **fillvalue**: Specifies the fill level in liters.
+
+### Fan
+Name: **airvent**
+
+Interfaces:
+* **oxygenlevel**: Gives access to the atmosphere data.
+* **pressurizeable**: Gives access to data if the rooms can be ventilated.
+
+Variables:
+* **pressurizeable**: Gives access to the number of fans that can ventilate your room.
+* **oxygenlevel**: Indicates in percent how good the atmospheric level is.
+
+### Energy producers
+Name: **energyproducer, solar, reactor, generator**
+
+The batteries are normally also included. However, since they are also an energy storage device, there is a separate data collector for them. The data collector "energyproducer" looks for all blocks that can generate or release electrical energy. The other three limit it to the corresponding category.
+
+Interfaces:
+* **using**: Gives access to the load data of the generators.
+
+Variables:
+* **using**: Specifies in percent how heavy the load is.
+* **maxoutput**: Specifies maximum output in watts.
+* **currentoutput**: Specifies current output in watts.
+
+### Batteries
+Name: **battery**
+
+Batteries are also energy producers. Therefore they have all the interfaces and variables that the energy producers have. However, they are listed separately because they are also energy storage devices. So they also have a capacity like in oxygen tank and a load value. In the utilization data there is a negative and a positive value. When the value is negative, the batteries give off energy. If the value is positive, they are charged.
+
+Interfaces:
+* **capacity**: Gives access to memory data.
+* **inout**: Gives access to the load data.
+
+Variables:
+* **powerleft**: Specifies in percent how much energy is still stored.
+* **powerstoring**: Specifies how much energy is currently being stored as a percentage.
+* **maxinput**: Indicates in watts the maximum amount of energy that can be charged.
+* **maxcapacity**: Specifies maximum amount of energy that can be stored in watt-hours.
+* **currentinput**: Specifies how much energy is currently being stored in watts.
+* **currentcapacity**: Indicates how much power is currently being stored in watt-hours.
+
+### Inventar
+Name: **inventory**
+
+The data collector for the inventory tries to collect all data of an inventory. If no further data is provided, every possible item in every possible inventory is observed. It is therefore strongly recommended to give the data collector further information. When to give more information depends on the number of inventories. The problem is that many blocks have an inventory. Therefore a good grouping can be sufficient here.
+
+The inventory allows further values for the "check" configuration. You can set filters based on the item types and specify a quantity for each item. This indicates the maximum number of pieces you want to have of the respective item.
 
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) > Data collectors
