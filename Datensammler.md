@@ -2,7 +2,7 @@
 
 Die Datensammler haben nur eine Aufgabe. Sie sollten Daten sammeln und bereitstellen. So das die Grafiken diese abrufen können. Als Schnittstelle zwischen Datensammler und Grafiken dient der "DataAccessor". Ein Datensammler implementiert ein oder mehrere dieser Schnittstellen, welche dann von der Grafik ausgewählt werden können. Dies wurde in der Beschreibung der [Grafiken](https://github.com/dmorigin/se_mod_vis/wiki/Grafiken) ebenfalls erklärt. In diesem Zuge möchte ich darauf hier etwas näher eingehen.
 
-### Zuggriff auf die Daten
+### Zugriff auf die Daten
 
 Der DataAccessor ist die Schnittstelle zwischen Grafiken und Datensammlern. Sie ist sehr einfach gehalten. Alle Daten werden auf das wesentlichste reduziert.
 ```csharp
@@ -122,8 +122,47 @@ Variablen:
 ### Inventar
 Name: **inventory**
 
-Der Datensammler für das Inventar versucht alle Daten eines Inventars zu erheben. Werden keine weiteren Angaben geliefert, wird jeder mögliche Gegenstand in jedem möglichen Inventar beobachtet. Es wird daher dringend empfohlen dem Datensammler hier weitere angaben mit zu geben. Ab wann man weitere Angaben machen sollte hängt stark von der Anzahl an Inventaren ab. Das Problem, sehr viele Blöcke haben ein Inventar. Daher kann eine gute Gruppierung hier schon eine gute Gruppierung schon ausreichend sein.
+Der Datensammler für das Inventar versucht alle Daten eines Inventars zu erheben. Werden keine weiteren Angaben geliefert, wird jeder mögliche Gegenstand in jedem möglichen Inventar beobachtet. Es wird daher dringend empfohlen dem Datensammler hier weitere angaben mit zu geben. Ab wann man weitere Angaben machen sollte hängt stark von der Anzahl an Inventaren ab. Das Problem, sehr viele Blöcke haben ein Inventar. Daher kann eine gute Gruppierung hier schon ausreichend sein.
 
-Das Inventar erlaubt für die "check" Konfiguration weitere Werte. So können anhand der Gegenstandstypen Filter gesetzt werden sowie für jeden Gegenstand eine Mengenangabe angegeben werden. Welche angibt wie viele Stücke man von diesem Gegenstand haben möchte.
+Das Inventar erlaubt für die "check" Konfiguration weitere Werte. So können anhand der Gegenstandstypen Filter gesetzt werden sowie für jeden Gegenstand eine Mengenangabe angegeben werden. Welcher angibt wie viele Stücke man von dem jeweiligen Gegenstand maximal haben möchte. Die Syntax für die Erweiterung der "check" Konfiguration sieht wie folgt aus:
+```
+Syntax: check:name:blockname:group:(maxamount|(itemtype:(maxamount)))
+
+name     : string
+blockname: string
+group    : bool
+maxamount: int
+itemtype : string
+```
+Wenn nach dem Parameter "group" eine Zahl angegeben wird, wird diese als Standardwert genommen für die Bestimmung der maximalen Menge aller Gegenstände. Vorher wird jedoch geprüft ob es für einen einzelnen Gegenstandes oder dessen Gruppe einen gesonderten Wert gibt. Danach kommt eine List aller Gegenstände die man abfragen möchte. Dies wird mit dem Parameter "itemtype" angegeben. Was es mit den ItemTypes auf sich hat, kannst du [hier](https://github.com/dmorigin/se_mod_vis/wiki/SE-ItemTypes) nachlesen. Für einige ItemTypes gibt es ein Kürzel um die Handhabung zu vereinfachen. Die folgenden Kürzel gibt es: **ammo, component, handtool, ore, ingot, consumable, ice, uranium**. Folgt auf einer ItemType Angabe eine Zahl als nächster Parameter wird diese Zahl als maximale Mengenangabe für diesen Gegenstand oder Gruppe genutzt. Ein paar Beispiele:
+```
+# List all ammo
+graphic:list:items
+check:inventory:::ammo
+
+# List all components and handtools
+graphic:list:items
+check:inventory:::component:handtool
+
+# Override the default max amount
+graphic:list:items
+check:inventory:::ore:500000:ice:1000000
+
+# Override the fallback for max amount
+graphic:list:items
+check:inventory:::30000:component
+```
+
+Variablen:
+* **maxitems**: Maximal mögliche Menge an Gegenstände in Summe.
+* **currentitems**: Aktuelle Menge an Gegenständen in Summe.
+* **itemratio**: Aktuelle Menge an Gegenstände in Summe als Prozentwert.
+* **maxvolume**: Maximales Volumen in Summe als Liter Angabe.
+* **currentvolume**: Aktuell genutztes Volumen in Summe als Liter Angabe.
+* **volumeratio**: Aktuell genutztes Volumen in Summe als Prozentwert.
+
+Schnittstellen:
+* **capacity**: Erlaubt Zugriff auf den Füllstand der Inventare.
+* **items**: Erlaubt Zugriff auf die Liste der Gegenstände in den Inventaren.
 
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Datensammler
