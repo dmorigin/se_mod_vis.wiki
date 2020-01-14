@@ -21,12 +21,15 @@ The value "space" defines the distance between a line and the next line. The sec
 
 ### Automatic scrolling
 ```
-Syntax : autoscroll:value
+Syntax : autoscroll:value:step
 Default: true
 
 value: bool
+step : int
 ```
 A list can sometimes become very long. It can happen that the lines become too narrow and therefore unreadable. But since every entry should be displayed, it is necessary to move the list on the Y-axis. This can be switched on or off here. The shift is always line based. The list is moved alternately up and down. The shift is carried out with each update. That means how smooth this action is depends on how the interval is set. A good value for the interval in such a case is 2sec. It is recommended to make sure that the interval for the data collectors is not set to 2sec.
+
+The first parameter indicates whether the function should be used or not. The second parameter specifies by how many lines the list should be moved.
 
 ### Display text
 ```
