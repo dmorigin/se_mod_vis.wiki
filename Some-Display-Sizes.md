@@ -1,6 +1,6 @@
-Wenn man mit dem VIS mit absoluten statt relativen Koordinaten arbeiten möchte, ist es nötig zu wissen wie groß verschiedene Bildschirme sind. Daher gibt es hier ein paar Bildschirme die häufig verwendet werden, mit deren Größen. Die Angabe erfolgt jeweils der Sichtgröße, nicht der Texturgröße. Denn einige Bildschirme zeigen lediglich einen Ausschnitt der jeweiligen Textur.
+If you want to work with the VIS with absolute instead of relative coordinates, it is necessary to know how big different screens are. Therefore here are some screens that are often used, with their sizes. In each case the size is given by the size of the view, not the texture size. Because some screens only show a section of the respective texture.
 
-Die Angaben erfolgen in Pixeln mit den Koordinaten: x,y
+The information is given in pixels with the coordinates: x,y
 * Text Panel: 512x307
 * LCd Panel: 512x512
 * Wide LCD Panel: 1024x512
@@ -9,15 +9,21 @@ Die Angaben erfolgen in Pixeln mit den Koordinaten: x,y
 * Flight Seat: 512x113
 * All Cornder LCD'S: 512x512
 
-**Hinweis:**
-Der Flugsitz ist eher klein in der Skalierung und ist nicht 100% korrekt ausgerichtet. Die Texturgröße ist 512x128. Jedoch ist die Höhe des Sichtbereiches exakt 113 Pixel hoch.
+***
 
-**Hinweis**
-Alle Corner LCD's sind falsch gesetzt. Als Größe wird 512x512 angegeben. Dies ist jedoch komplett Falsch. Die Breite ist zwar mit 512 OK, jedoch passt die Höhenangabe überhaupt nicht. Hier kann nicht mit relativen Angaben gearbeitet werden. Da die Darstellung sonst komplett falsch ist. Derartige Fehler können auch bei Bildschirmen aus Mod Packs auftreten.
+**Note:**
+The flight seat is rather small in scale and is not 100% correctly aligned. The texture size is 512x128. But the height of the viewing area is exactly 113 pixels high.
+
+***
+
+**Note**
+All corner LCD's are set incorrectly. The size is 512x512. But this is completely wrong. The width is OK with 512, but the height does not fit at all. You cannot work with relative values here. Otherwise the display is completely wrong. Such errors can also occur with screens from Mod Packs.
+
+***
 
 ## Code
 
-Um sich die Textur- und Sichtgröße in Pixeln ausgeben zu lassen, kann man folgenden Code verwenden
+To output the texture and view size in pixels, you can use the following code:
 
 ```csharp
 public void Main(string argument, UpdateType updateSource)
