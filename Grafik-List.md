@@ -21,12 +21,15 @@ Mit dem Wert "space" wird festgelegt welchen Abstand eine Zeile zur nächsten Ze
 
 ### Automatisches scrollen
 ```
-Syntax : autoscroll:value
+Syntax : autoscroll:value:step
 Default: true
 
 value: bool
+step : int
 ```
 Eine Liste kann mitunter sehr lang werden. Dadurch kann es passieren das die Zeilen zu schmal werden und damit unleserlich sind. Da aber dennoch jeder Eintrag angezeigt werden soll ist es nötig die Liste auf der Y-Achse zu verschieben. Dies kann hier Ein- bzw. Ausgeschaltet werden. Die Verschiebung ist immer Zeilenbasiert. Die Liste wird abwechselnd nach oben und unten verschoben. Die Verschiebung erfolgt bei jeder Aktualisierung. D.h. wie flüssig diese Aktion ist, hängt davon ab wie das Intervall eingestellt ist. Ein guter Wert für den Intervall in einem solchen fall ist 2sec. Es ist empfehlenswert darauf zu achten dass der Intervall für die Datensammler nicht auch auf 2sec steht.
+
+Der erste Parameter gibt an ob die Funktion genutzt werden soll oder nicht. Der zweite Parameter gibt an um wie viele Zeilen die Liste verschoben werden soll.
 
 ### Text anzeigen
 ```
