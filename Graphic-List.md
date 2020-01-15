@@ -31,32 +31,37 @@ A list can sometimes become very long. It can happen that the lines become too n
 
 The first parameter indicates whether the function should be used or not. The second parameter specifies by how many lines the list should be moved.
 
-### Display text
+### Set the text display
 ```
-Syntax : showtext:value
-Default: true
+Syntax : text:visible:style
+Default: true:normal
 
-value: bool
+visible: bool
+style : normal|onlyname|onlyminvalue
 ```
-Determines whether the entry should be displayed in the form of a text in a line. This applies both to the name of the entry and to its values.
+Determines how and whether the text of a line should be displayed. If the parameter "visible" is set to "true", a text is displayed. Otherwise not. If the text is displayed, you can define what should be displayed. The following values are possible for the parameter "style":
+* **normal**: Is also the default value. Shows the name of the entry, together with the current value and the maximum value.
+* **onlyname**: Only the name of the entry is displayed.
+* **minvalue**: In addition to the name of the entry, the current value of the entry is displayed. But not its maximum value.
 
 ### Display symbols
 ```
-Syntax : showicon:value
+Syntax : icon:value
 Default: false
 
 value: bool
 ```
 Determines whether an icon should be displayed for the entry. The symbol is only displayed if one is found for the respective entry. The symbol is always displayed at the beginning of a line.
 
-### Show bar
+### Setting the bar display
 ```
-Syntax : showbar:value:thickness:bgcolor
-Default: false:0.0:179,237,255,50
+Syntax : bar:embedded:style:thickness:type:bgcolor
 
-value : bool
+embedded : bool
+style    : simple|segments|tiles
 thickness: float
-bgcolor : color
+type     : r|relative|a|absolute
+bgcolor  : color
 ```
 Here you can specify whether an entry should be displayed in the form of a bar. The second value specifies the thickness of the bar. If the value is 0 (NULL) this value is determined automatically. The third parameter specifies the background color of the bar.
 
