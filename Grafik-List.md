@@ -65,13 +65,34 @@ bgcolor  : color
 ```
 Wenn eine Balkenanzeige angezeigt werden soll, ist es nötig diese Konfiguration zu setzen. Dann wird die Anzeige automatisch aktiviert. Mit den einzelnen Parametern wird festgelegt wie der Balken dargestellt werden soll. Wird der Parameter "embedded" auf "true" gesetzt wird der Balken hinter dem Text angezeigt, statt unter dem Text. In diesem Fall haben die Parameter "thickness" und "type" keine Bedeutung. Der Parameter "style" legt fest wie der Balken aussehen soll. Es sind die gleichen Stile möglich wie [hier](https://github.com/dmorigin/se_mod_vis/wiki/Grafik-Bar#stil-festlegen) beschrieben. Mit dem Parameter "thickness" wird die Dicke des Balkens angegeben. Der Parameter wird nicht ausgewertet wenn "embedded" auf "true" gesetzt wurde. Der Parameter "type" gibt an ob die Angabe von "thickness" eine absolute Angabe ist oder eine relative. Ist sie relativ, wird die Dicke anhand der Texthöhe festgelegt. Der letzte Parameter "bgcolor" gibt die Hintergrundfarbe für den Balken an.
 
-### Alles anzeigen
+### Sichtbarkeit festlegen
 ```
-Syntax : showmissing:value
-Default: false
+Syntax : visibility:operator:threshold
 
-value: bool
+visible   : bool
+operator  : (equal|==)|(unequal|!=)|(less|<)|(greater|>)|(lessequal)|(<=)|(greaterequal)|(>=)
+threashold: float
 ```
-Es kann immer vorkommen das Einträge enthalten sind, dessen Wert des Indikators 0 (NULL) ist. Z.B. weil im Inventar kein Eisenerz enthalten ist. In diesem Fall wird dieser Eintrag nicht angezeigt. Wird der Wert hier allerdings auf "true" gesetzt, wird festgelegt dass auch diese Einträge angezeigt werden.
+Mit dieser Konfiguration kann die Bedingung festgelegt werden ab wann ein Eintrag angezeigt werden soll und wann nicht. Die Standardeinstellung sieht vor dass alle Einträge dessen Indikator größer 0 (NULL) ist, angezeigt werden. Als Konfiguration sieht dies wie folgt aus:
+```visibility:greater:0.0```
+* **operator**: Legt fest auf welche weise der Indikator mit dem Schwellwert verglichen werden soll.
+* **threshold**: Legt den Schwellwert fest.
+An dieser Stelle muss etwas ausgeholt werden. Der Operator liefert als Ergebnis "Wahr" oder "Falsch". Immer dann, wenn der Operator "Wahr" liefert, wird der Eintrag angezeigt. Liefert der Operator dagegen "Falsch" zurück, so wird der Eintrag nicht angezeigt. Dabei wird immer der Indikator (Wert zwischen -1.0 bis +1.0) gegen den Schwellwert geprüft. D.h. der Indikator steht immer auf der linken Seite des Operators und der Schwellwert auf der rechten Seite. Ein paar Beispiele:
+```
+# Show entry if indicator is greater 0.2
+visibility:greater:0.2
+
+# Show entry if indicator is equal 0.0
+visibility:equal:0.0
+
+# Show entry if indicator is less 0.9
+visibility:less:0.9
+```
+Möchte man z.B. eine Liste ausgeben lasse die einem anzeigt welche Erze man noch zu besorgen hat, könnte dies in etwa so aussehen:
+```
+graphic:list:items
+check:inventory:::ore
+visibility:less:0.2
+```
 
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > [Grafiken](https://github.com/dmorigin/se_mod_vis/wiki/Grafiken) > Grafik List
