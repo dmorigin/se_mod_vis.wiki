@@ -67,11 +67,32 @@ If a bargraph is to be displayed, it is necessary to set this configuration. The
 
 ### Show all
 ```
-Syntax : showmissing:value
-Default: false
+Syntax : visibility:operator:threshold
 
-value: bool
+visible   : bool
+operator  : (equal|==)|(unequal|!=)|(less|<)|(greater|>)|(lessequal)|(<=)|(greaterequal)|(>=)
+threashold: float
 ```
-It can always happen that entries are included whose value of the indicator is 0 (NULL). E.g. because there is no iron ore in the inventory. In this case this entry is not displayed. If the value is set to "true", these entries will be displayed as well.
+With this configuration you can define the condition from when an entry should be displayed and when not. The default setting is that all entries with an indicator greater than 0 (NULL) are displayed. The configuration is as follows:
+```visibility:greater:0.0```
+* **operator**: Determines how the indicator should be compared with the threshold value.
+* **threshold**: Determines the threshold value.
+At this point, something must be retrieved. The operator returns "True" or "False" as result. Whenever the operator returns "True", the entry is displayed. If the operator returns "False", the entry is not displayed. The indicator (value between -1.0 and +1.0) is always checked against the threshold value. This means that the indicator is always on the left side of the operator and the threshold value on the right side. A few examples:
+```
+# Show entry if indicator is greater 0.2
+visibility:greater:0.2
+
+# Show entry if indicator is equal 0.0
+visibility:equal:0.0
+
+# Show entry if indicator is less 0.9
+visibility:less:0.9
+```
+For example, if you would like to get a list that shows you which ores you still have to get, it could look something like this:
+```
+graphic:list:items
+check:inventory:::ore
+visibility:less:0.2
+```
 
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) > [Graphics](https://github.com/dmorigin/se_mod_vis/wiki/Graphics) > Graphic List
