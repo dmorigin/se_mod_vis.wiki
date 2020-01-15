@@ -31,34 +31,39 @@ Eine Liste kann mitunter sehr lang werden. Dadurch kann es passieren das die Zei
 
 Der erste Parameter gibt an ob die Funktion genutzt werden soll oder nicht. Der zweite Parameter gibt an um wie viele Zeilen die Liste verschoben werden soll.
 
-### Text anzeigen
+### Festlegen der Textanzeige
 ```
-Syntax : showtext:value
-Default: true
+Syntax : text:visible:style
+Default: true:normal
 
-value: bool
+visible: bool
+style  : normal|onlyname|onlyminvalue
 ```
-Bestimmt ob in einer Zeile der Eintrag in Form eines Schriftzuges angezeigt werden soll. Das gilt sowohl für den Namen des Eintrages als auch für deren Werte.
+Bestimmt wie und ob der Text einer Zeile angezeigt werden soll. Wird der Parameter "visible" auf "true" gesetzt, wird ein Text angezeigt. Ansonsten nicht. Wenn der Text angezeigt wird, kann festgelegt was angezeigt werden solle. Die folgenden Werte sind für den Parameter "style" möglich:
+* **normal**: Ist gleichzeitig der Standardwert. Zeigt den Namen des Eintrags an, zusammen mit dem aktuellen Wert sowie dem maximalen Wert.
+* **onlyname**: Es wird nur der Name des Eintrages angezeigt.
+* **minvalue**: Neben den Namen des Eintrages wird noch der aktuelle Wert des Eintrages angezeigt. Nicht jedoch sein Maximalwert.
 
 ### Symbole anzeigen
 ```
-Syntax : showicon:value
+Syntax : icon:value
 Default: false
 
 value: bool
 ```
 Legt fest ob ein Symbol für den Eintrag angezeigt werden soll. Das Symbol wird nur angezeigt wenn für den jeweiligen Eintrag auch eines gefunden wird. Das Symbol wird immer am Anfang einer Zeile angezeigt.
 
-### Bar anzeigen
+### Festlegung der Balkenanzeige
 ```
-Syntax : showbar:value:thickness:bgcolor
-Default: false:0.0:179,237,255,50
+Syntax : bar:embedded:style:thickness:type:bgcolor
 
-value    : bool
+embedded : bool
+style    : simple|segments|tiles
 thickness: float
+type     : r|relative|a|absolute
 bgcolor  : color
 ```
-Hierüber kann angegeben werden ob ein Eintrag in Form einer Bar angezeigt werden soll. Mit dem zweiten Wert wird die Dicke der Bar angegeben. Ist der Wert 0 (NULL) wird dieser Wert automatisch ermittelt. Der dritte Parameter gibt an, welche Hintergrundfarbe die Bar haben soll.
+Wenn eine Balkenanzeige angezeigt werden soll, ist es nötig diese Konfiguration zu setzen. Dann wird die Anzeige automatisch aktiviert. Mit den einzelnen Parametern wird festgelegt wie der Balken dargestellt werden soll. Wird der Parameter "embedded" auf "true" gesetzt wird der Balken hinter dem Text angezeigt, statt unter dem Text. In diesem Fall haben die Parameter "thickness" und "type" keine Bedeutung. Der Parameter "style" legt fest wie der Balken aussehen soll. Es sind die gleichen Stile möglich wie [hier](https://github.com/dmorigin/se_mod_vis/wiki/Grafik-Bar#stil-festlegen) beschrieben. Mit dem Parameter "thickness" wird die Dicke des Balkens angegeben. Der Parameter wird nicht ausgewertet wenn "embedded" auf "true" gesetzt wurde. Der Parameter "type" gibt an ob die Angabe von "thickness" eine absolute Angabe ist oder eine relative. Ist sie relativ, wird die Dicke anhand der Texthöhe festgelegt. Der letzte Parameter "bgcolor" gibt die Hintergrundfarbe für den Balken an.
 
 ### Alles anzeigen
 ```
