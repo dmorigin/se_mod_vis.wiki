@@ -77,6 +77,7 @@ Mit dieser Konfiguration kann die Bedingung festgelegt werden ab wann ein Eintra
 ```visibility:greater:0.0```
 * **operator**: Legt fest auf welche weise der Indikator mit dem Schwellwert verglichen werden soll.
 * **threshold**: Legt den Schwellwert fest.
+
 An dieser Stelle muss etwas ausgeholt werden. Der Operator liefert als Ergebnis "Wahr" oder "Falsch". Immer dann, wenn der Operator "Wahr" liefert, wird der Eintrag angezeigt. Liefert der Operator dagegen "Falsch" zurück, so wird der Eintrag nicht angezeigt. Dabei wird immer der Indikator (Wert zwischen -1.0 bis +1.0) gegen den Schwellwert geprüft. D.h. der Indikator steht immer auf der linken Seite des Operators und der Schwellwert auf der rechten Seite. Ein paar Beispiele:
 ```
 # Show entry if indicator is greater 0.2
