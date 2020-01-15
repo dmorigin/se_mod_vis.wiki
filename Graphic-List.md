@@ -63,7 +63,9 @@ thickness: float
 type     : r|relative|a|absolute
 bgcolor  : color
 ```
-Here you can specify whether an entry should be displayed in the form of a bar. The second value specifies the thickness of the bar. If the value is 0 (NULL) this value is determined automatically. The third parameter specifies the background color of the bar.
+If a bargraph is to be displayed, it is necessary to set this configuration. Then the display is activated automatically. The individual parameters determine how the bar should be displayed. If the parameter "embedded" is set to "true", the bar is displayed behind the text instead of under the text. In this case the parameters "thickness" and "type" have no meaning. The parameter "style" defines how the bar should look like. The same styles are possible as described [here](https://github.com/dmorigin/se_mod_vis/wiki/Graphic-Bar#set-style). The parameter "thickness" defines the thickness of the bar. The parameter is not evaluated if "embedded" is set to "true". The parameter "type" indicates whether the specification of "thickness" is an absolute or relative specification. If it is relative, the thickness is determined by the text height. The last parameter "bgcolor" specifies the background color for the bar.
+
+Translated with www.DeepL.com/Translator (free version)
 
 ### Show all
 ```
