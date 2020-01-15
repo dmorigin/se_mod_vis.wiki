@@ -77,6 +77,7 @@ With this configuration you can define the condition from when an entry should b
 ```visibility:greater:0.0```
 * **operator**: Determines how the indicator should be compared with the threshold value.
 * **threshold**: Determines the threshold value.
+
 At this point, something must be retrieved. The operator returns "True" or "False" as result. Whenever the operator returns "True", the entry is displayed. If the operator returns "False", the entry is not displayed. The indicator (value between -1.0 and +1.0) is always checked against the threshold value. This means that the indicator is always on the left side of the operator and the threshold value on the right side. A few examples:
 ```
 # Show entry if indicator is greater 0.2
