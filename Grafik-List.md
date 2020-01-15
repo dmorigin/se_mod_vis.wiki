@@ -37,7 +37,7 @@ Syntax : text:visible:style
 Default: true:normal
 
 visible: bool
-style  : normal|onlyname|onlyminvalue
+style  : normal|onlyname|minvalue
 ```
 Bestimmt wie und ob der Text einer Zeile angezeigt werden soll. Wird der Parameter "visible" auf "true" gesetzt, wird ein Text angezeigt. Ansonsten nicht. Wenn der Text angezeigt wird, kann festgelegt was angezeigt werden solle. Die folgenden Werte sind für den Parameter "style" möglich:
 * **normal**: Ist gleichzeitig der Standardwert. Zeigt den Namen des Eintrags an, zusammen mit dem aktuellen Wert sowie dem maximalen Wert.
