@@ -131,6 +131,31 @@ Mit dieser Konfiguration wird festgelegt welchen Datensammler die Grafik für di
 
 Die Konfiguration kann weitere Werte enthalten. Diese sind abhängig vom jeweiligen Datensammler.
 
+### Sichtbarkeit festlegen
+```
+Syntax : visibility:operator:threshold
+
+visible   : bool
+operator  : (equal|==)|(unequal|!=)|(less|<)|(greater|>)|(lessequal)|(<=)|(greaterequal)|(>=)
+threashold: float
+```
+Mit dieser Konfiguration kann die Bedingung festgelegt werden ab wann eine Grafik angezeigt werden soll und wann nicht. Die Standardeinstellung sieht vor dass alle Grafiken dessen Indikator größer gleich -1.0 (NULL) ist, angezeigt werden. Als Konfiguration sieht dies wie folgt aus:
+```visibility:greaterequal:-1.0```
+* **operator**: Legt fest auf welche weise der Indikator mit dem Schwellwert verglichen werden soll.
+* **threshold**: Legt den Schwellwert fest.
+
+An dieser Stelle muss etwas ausgeholt werden. Der Operator liefert als Ergebnis "Wahr" oder "Falsch". Immer dann, wenn der Operator "Wahr" liefert, wird der Eintrag angezeigt. Liefert der Operator dagegen "Falsch" zurück, so wird die Grafik nicht angezeigt. Dabei wird immer der Indikator (Wert zwischen -1.0 bis +1.0) gegen den Schwellwert geprüft. D.h. der Indikator steht immer auf der linken Seite des Operators und der Schwellwert auf der rechten Seite. Ein paar Beispiele:
+```
+# Show entry if indicator is greater 0.2
+visibility:greater:0.2
+
+# Show entry if indicator is equal 0.0
+visibility:equal:0.0
+
+# Show entry if indicator is less 0.9
+visibility:less:0.9
+```
+
 ## Verfügbare Grafiken
 
 * [Text](https://github.com/dmorigin/se_mod_vis/wiki/Grafik-Text)
