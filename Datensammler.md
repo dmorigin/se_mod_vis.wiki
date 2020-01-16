@@ -38,6 +38,7 @@ Schnittstellen:
 * **off**: Gibt an ob ein Block weder funktionsbereit noch eingeschaltet ist. Ist er es, so ist der Indikator 1, ansonsten 0.
 
 Um das ganze noch einmal etwas zu veranschaulichen, hier noch einmal ein paar Beispiele:
+```
 # Check the fill rate of your inventory
 graphic:bar:capacity
 check:inventory
@@ -56,7 +57,7 @@ check:reactor
 icon:IconEnergy
 gradient:0.0:0,255,0
 gradient:0.9:255,0,0
-
+```
 
 ## Variablen
 
