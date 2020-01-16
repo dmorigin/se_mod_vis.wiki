@@ -10,6 +10,7 @@ public abstract class DataAccessor
 {
 	public struct ListContainer
 	{
+                public string status;
 		public string name;
 		public ValueType min;
 		public ValueType max;
@@ -18,6 +19,7 @@ public abstract class DataAccessor
 		public MyItemType type;
 	}
 
+        public virtual string status() => "";
 	public abstract double indicator();
 	public abstract ValueType value();
 	public abstract ValueType min();
@@ -90,15 +92,16 @@ Variablen:
 * **oxygenlevel**: Gibt in Prozent an wie gut der Atmosphärengrad ist.
 
 ### Energieproduzenten
-Name: **energyproducer, solar, reactor, generator**
+Name: **powerproducer, solar, windturbine, reactor, generator**
 
 Die Batterien gehören normal auch dazu. Da diese aber auch ein Energiespeicher sind, gibt es für diese einen gesonderten Datensammler. Der Datensammler "energyproducer" schaut nach allen Blöcken die elektrische Energie generieren bzw. abgeben können. Die drei anderen begrenzen das ganze auf die entsprechende Kategorie.
 
 Schnittstellen:
-* **using**: Gibt Zugriff auf die Belastungsdaten der Generatoren.
+* **usage**: Gibt Zugriff auf die Belastungsdaten der Generatoren.
+* **fuel**: Nur verfügbar mit **generator** und **reactor**! Gibt die Menge des gelagerten Treibstoffes an, welches sich im Generator selbst befindet.
 
 Variablen:
-* **using**: Gibt in Prozent an wie stark die Belastung ist.
+* **usage**: Gibt in Prozent an wie stark die Belastung ist.
 * **maxoutput**: Gibt in Watt an wie viel maximal abgegeben werden kann.
 * **currentoutput**: Gibt in Watt an wie viel derzeit abgegeben wird.
 
