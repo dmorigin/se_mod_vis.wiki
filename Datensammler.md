@@ -55,6 +55,10 @@ Neben der obigen Schnittstelle gibt es auch noch eine zweite Methode für den Zu
 * **blockcount**: Gibt die Anzahl an Blöcken aus die überwacht werden.
 * **blockname**: Liefert den Namen des Blocks der Überwacht wird. Ist es eine Gruppe wird der Gruppenname geliefert.
 * **isgroup**: Liefert "true" als Wert wenn eine Gruppe überwacht wird. Ansonsten "false".
+* **on**: Gibt die Anzahl der funktionsbereiten und eingeschalteten Blöcke aus.
+* **off**: Gibt die Anzahl an Blöcken aus die weder funktionsbereit noch eingeschaltet sind.
+* **onratio**: Gibt in Prozent an, wie viele Blöcke funktionsbereit und eingeschaltet sind.
+* **offration**: Gibt in Prozent an, welche Blöcke weder funktionsbereit noch eingeschaltet sind.
 
 ## Die Datensammeler
 
@@ -68,23 +72,6 @@ blockname: string
 group    : bool
 ```
 Mit dem ersten Parameter "name" wird der Sammler gewählt. Mit dem zweiten und dritten Parameter können bestimmte Blöcke ausgewählt werden. Entweder einen einzelnen oder eine Gruppe. In kleineren Grids mit wenigen Blöcken muss hier nicht zwingend gefiltert werden. Wenn man jedoch eine größere Anlage hat, ist es empfehlenswert diese zu Gruppieren und die Gruppe dem Datensammler mit an die Hand zu geben.
-
-### Standard Schnittstellen und Variablen
-
-Alle Datensammler haben ein kleines Set an Schnittstellen und Variablen. Diese werden bei den einzelnen Datensammlern nicht extra aufgeführt. Diese Angaben sind die folgenden.
-
-Schnittstellen:
-* **on**: Gibt an ob ein Block funktionsbereit und eingeschaltet ist. Ist er es, so ist der Indikator 1, ansonsten 0.
-* **off**: Gibt an ob ein Block weder funktionsbereit noch eingeschaltet ist. Ist er es, so ist der Indikator 1, ansonsten 0.
-
-Variablen:
-* **blockcount**: Gibt die Anzahl an Blöcken aus.
-* **blockname**: Gibt den Namen des Blocks aus, bzw. den Namen der Gruppe, wenn es sich um eine solche handelt.
-* **isgroup**: Gibt "true" zurück, wenn es eine Gruppe ist, ansonsten "false".
-* **on**: Gibt die Anzahl der funktionsbereiten und eingeschalteten Blöcke aus.
-* **off**: Gibt die Anzahl an Blöcken aus die weder funktionsbereit noch eingeschaltet sind.
-* **onratio**: Gibt in Prozent an, wie viele Blöcke funktionsbereit und eingeschaltet sind.
-* **offration**: Gibt in Prozent an, welche Blöcke weder funktionsbereit noch eingeschaltet sind.
 
 ***
 ### Wasserstoff und Sauerstoff Tanks
