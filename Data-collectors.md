@@ -37,15 +37,19 @@ Interfaces:
 * **on**: Indicates whether a block is ready for operation and switched on. If it is, the indicator is 1, otherwise 0.
 * **off**: Indicates whether a block is neither ready for operation nor switched on. If it is, the indicator is 1, otherwise 0.
 
-But I would like to show some more here.
+To illustrate the whole thing once again, here are a few more examples:
 ```
 # Check the fill rate of your inventory
 graphic:bar:capacity
 check:inventory
 
 # Check the fill rate of your reactors
-graphic:list:capacity
-check:inventory:Reactors:true
+graphic:list:fuel
+check:reactor
+
+graphic:text:on
+check:battery
+text:Batteries on %on%
 
 # Check the power usage of your reactors
 graphic:icon:using
