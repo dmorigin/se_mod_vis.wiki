@@ -65,31 +65,10 @@ bgcolor  : color
 ```
 If a bargraph is to be displayed, it is necessary to set this configuration. Then the display is activated automatically. The individual parameters determine how the bar should be displayed. If the parameter "embedded" is set to "true", the bar is displayed behind the text instead of under the text. In this case the parameters "thickness" and "type" have no meaning. The parameter "style" defines how the bar should look like. The same styles are possible as described [here](https://github.com/dmorigin/se_mod_vis/wiki/Graphic-Bar#set-style). The parameter "thickness" defines the thickness of the bar. The parameter is not evaluated if "embedded" is set to "true". The parameter "type" indicates whether the specification of "thickness" is an absolute or relative specification. If it is relative, the thickness is determined by the text height. The last parameter "bgcolor" specifies the background color for the bar.
 
-### Show all
-```
-Syntax : visibility:operator:threshold
+### Set visibility
+The visibility of a graphic can be defined by the configuration ```visibility```. In the case of the list, however, the visibility of the whole list is not controlled, but only that of a single entry. All rules for controlling visibility should therefore be applied to a single entry in the list.
 
-visible   : bool
-operator  : (equal|==)|(unequal|!=)|(less|<)|(greater|>)|(lessequal)|(<=)|(greaterequal)|(>=)
-threashold: float
-```
-With this configuration you can define the condition from when an entry should be displayed and when not. The default setting is that all entries with an indicator greater than 0 (NULL) are displayed. The configuration is as follows:
-```visibility:greater:0.0```
-* **operator**: Determines how the indicator should be compared with the threshold value.
-* **threshold**: Determines the threshold value.
-
-At this point, something must be retrieved. The operator returns "True" or "False" as result. Whenever the operator returns "True", the entry is displayed. If the operator returns "False", the entry is not displayed. The indicator (value between -1.0 and +1.0) is always checked against the threshold value. This means that the indicator is always on the left side of the operator and the threshold value on the right side. A few examples:
-```
-# Show entry if indicator is greater 0.2
-visibility:greater:0.2
-
-# Show entry if indicator is equal 0.0
-visibility:equal:0.0
-
-# Show entry if indicator is less 0.9
-visibility:less:0.9
-```
-For example, if you would like to get a list that shows you which ores you still have to get, it could look something like this:
+For example, if you want to output a list showing which ores you have to get, it could look something like this:
 ```
 graphic:list:items
 check:inventory:::ore
