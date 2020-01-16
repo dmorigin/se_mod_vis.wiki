@@ -69,6 +69,7 @@ group    : bool
 ```
 With the first parameter "name" the collector is selected. With the second and third parameter certain blocks can be selected. Either an individual or a group. In smaller grids with few blocks, filtering is not mandatory here. However, if you have a larger installation, it is recommended to group them and give the group to the data collector.
 
+***
 ### Hydrogen and oxygen tanks
 Name: **hydrogen, oxygen**
 
@@ -80,6 +81,7 @@ Variables:
 * **fillration**: Specifies the fill level in percent.
 * **fillvalue**: Specifies the fill level in liters.
 
+***
 ### Fan
 Name: **airvent**
 
@@ -91,6 +93,7 @@ Variables:
 * **pressurizeable**: Gives access to the number of fans that can ventilate your room.
 * **oxygenlevel**: Indicates in percent how good the atmospheric level is.
 
+***
 ### Energy producers
 Name: **energyproducer, solar, windturbine, reactor, generator**
 
@@ -105,6 +108,7 @@ Variables:
 * **maxoutput**: Specifies maximum output in watts.
 * **currentoutput**: Specifies current output in watts.
 
+***
 ### Batteries
 Name: **battery**
 
@@ -122,6 +126,7 @@ Variables:
 * **currentinput**: Specifies how much energy is currently being stored in watts.
 * **currentcapacity**: Indicates how much power is currently being stored in watt-hours.
 
+***
 ### Inventory
 Name: **inventory**
 
