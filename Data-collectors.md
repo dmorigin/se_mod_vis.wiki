@@ -55,6 +55,10 @@ In addition to the above interface, there is also a second method for accessing 
 * **blockcount**: Outputs the number of blocks that are monitored.
 * **blockname**: Returns the name of the block being monitored. If it is a group, the group name is returned.
 * **isgroup**: Returns "true" as value if a group is monitored. Otherwise "false".
+* **on**: Outputs the number of blocks that are ready for operation and switched on.
+* **off**: Outputs the number of blocks that are neither functional nor switched on.
+* **onratio**: Indicates in percent how many blocks are ready for operation and switched on.
+* **offratio**: Indicates in percent which blocks are neither operational nor switched on.
 
 ## The data collectors
 
