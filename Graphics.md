@@ -133,6 +133,31 @@ This configuration determines which data collector the graphic should use for th
 
 The configuration can contain further values. These are dependent on the respective data collector.
 
+### Set visibility
+```
+Syntax : visibility:operator:threshold
+
+visible   : bool
+operator  : (equal|==)|(unequal|!=)|(less|<)|(greater|>)|(lessequal)|(<=)|(greaterequal)|(>=)
+threashold: float
+```
+With this configuration you can define the condition from when a graphic should be displayed and when not. By default, all graphics with an indicator greater than or equal to -1.0 (NULL) are displayed. The configuration is as follows:
+```visibility:greater:0.0```
+* **operator**: Determines how the indicator should be compared with the threshold value.
+* **threshold**: Determines the threshold value.
+
+At this point, something has to be struck out. The operator returns "True" or "False" as the result. Whenever the operator returns "True", the entry is displayed. If the operator returns "False", the graphic is not displayed. The indicator (value between -1.0 and +1.0) is always checked against the threshold value. This means that the indicator is always on the left side of the operator and the threshold value on the right side. A few examples:
+```
+# Show entry if indicator is greater 0.2
+visibility:greater:0.2
+
+# Show entry if indicator is equal 0.0
+visibility:equal:0.0
+
+# Show entry if indicator is less 0.9
+visibility:less:0.9
+```
+
 ## Available graphics
 
 * [Text](https://github.com/dmorigin/se_mod_vis/wiki/Graphic-Text)
