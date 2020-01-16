@@ -10,6 +10,7 @@ public abstract class DataAccessor
 {
 	public struct ListContainer
 	{
+                public string status;
 		public string name;
 		public ValueType min;
 		public ValueType max;
@@ -18,6 +19,7 @@ public abstract class DataAccessor
 		public MyItemType type;
 	}
 
+        public virtual string status() => "";
 	public abstract double indicator();
 	public abstract ValueType value();
 	public abstract ValueType min();
@@ -90,15 +92,19 @@ Variables:
 * **oxygenlevel**: Indicates in percent how good the atmospheric level is.
 
 ### Energy producers
-Name: **energyproducer, solar, reactor, generator**
+Name: **energyproducer, solar, windturbine, reactor, generator**
 
 The batteries are normally also included. However, since they are also an energy storage device, there is a separate data collector for them. The data collector "energyproducer" looks for all blocks that can generate or release electrical energy. The other three limit it to the corresponding category.
 
 Interfaces:
-* **using**: Gives access to the load data of the generators.
+* **usage**: Gives access to the load data of the generators.
+
+The two energy producers **generator** and **reactor** still have the following interface due to their dependence on one resource:
+
+* **fuel**: Indicates the amount of fuel stored in the generator itself.
 
 Variables:
-* **using**: Specifies in percent how heavy the load is.
+* **usage**: Specifies in percent how heavy the load is.
 * **maxoutput**: Specifies maximum output in watts.
 * **currentoutput**: Specifies current output in watts.
 
