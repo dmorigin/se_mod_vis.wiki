@@ -98,10 +98,7 @@ The batteries are normally also included. However, since they are also an energy
 
 Interfaces:
 * **usage**: Gives access to the load data of the generators.
-
-The two energy producers **generator** and **reactor** still have the following interface due to their dependence on one resource:
-
-* **fuel**: Indicates the amount of fuel stored in the generator itself.
+* **fuel**: Only available with **generator** and **reactor**! Indicates the amount of fuel stored in the generator itself.
 
 Variables:
 * **usage**: Specifies in percent how heavy the load is.
