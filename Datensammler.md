@@ -29,8 +29,15 @@ public abstract class DataAccessor
 ```
 Wir haben also nur die Daten in Form eines Namen, den niedrigsten "min" sowie höchsten "max" Wert, den aktuellen Wert "value" sowie eine relative Angabe, den Indikator "indicator". Welcher einen Wert zwischen -1.0 und +1.0 annehmen kann. Wobei 0.0 bzw. -1.0 dem minimalen Wert entspricht und 1.0 dem maximalen Wert. Mit "list" kann man sich eine List aller Blöcke geben lassen.
 
-Mit Hilfe dieser Grundlegenden Informationen können alle Grafiken die Daten darstellen. Welche Implementierungen es gibt, hängt davon ab, welchen Datensammler man ausgewählt hat. Die Auswahl der Schnittstelle erfolgt über die Konfiguration der Grafik selbst. Im Bereich der [Grafiken](https://github.com/dmorigin/se_mod_vis/wiki/Grafiken) gab es dazu einige Beispiele. Ich möchte hier jedoch noch einmal ein paar aufzeigen.
+Mit Hilfe dieser Grundlegenden Informationen können alle Grafiken die Daten darstellen. Welche Implementierungen es gibt, hängt davon ab, welchen Datensammler man ausgewählt hat. Die Auswahl der Schnittstelle erfolgt über die Konfiguration der Grafik selbst. Im Bereich der [Grafiken](https://github.com/dmorigin/se_mod_vis/wiki/Grafiken) gab es dazu einige Beispiele.
 
+Die im folgenden aufgeführten Schnittstellen Teilen sich alle Datensammler gleichermaßen. d.H. egal welchen man auch auswählt, diese können mit diesen genutzt werden.
+
+Schnittstellen:
+* **on**: Gibt an ob ein Block funktionsbereit und eingeschaltet ist. Ist er es, so ist der Indikator 1, ansonsten 0.
+* **off**: Gibt an ob ein Block weder funktionsbereit noch eingeschaltet ist. Ist er es, so ist der Indikator 1, ansonsten 0.
+
+Ich möchte hier jedoch noch einmal ein paar aufzeigen.
 ```
 # Check the fill rate of your inventory
 graphic:bar:capacity
@@ -47,6 +54,8 @@ icon:IconEnergy
 gradient:0.0:0,255,0
 gradient:0.9:255,0,0
 ```
+
+
 
 ## Variablen
 
