@@ -107,6 +107,9 @@ Variables:
 * **usage**: Specifies in percent how heavy the load is.
 * **maxoutput**: Specifies maximum output in watts.
 * **currentoutput**: Specifies current output in watts.
+* **maxfuel**: Only available with **generator** and **reactor**! Indicates the maximum amount of fuel stored.
+* **currentfuel**: Only available with **generator** and **reactor**! Indicates the current amount of stored fuel.
+* **fuelration**: Only available with **generator** and **reactor**! Indicates the amount of fuel in percent.
 
 ***
 ### Batteries
