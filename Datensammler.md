@@ -69,6 +69,7 @@ group    : bool
 ```
 Mit dem ersten Parameter "name" wird der Sammler gewählt. Mit dem zweiten und dritten Parameter können bestimmte Blöcke ausgewählt werden. Entweder einen einzelnen oder eine Gruppe. In kleineren Grids mit wenigen Blöcken muss hier nicht zwingend gefiltert werden. Wenn man jedoch eine größere Anlage hat, ist es empfehlenswert diese zu Gruppieren und die Gruppe dem Datensammler mit an die Hand zu geben.
 
+***
 ### Wasserstoff und Sauerstoff Tanks
 Name: **hydrogen, oxygen**
 
@@ -80,6 +81,7 @@ Variablen:
 * **fillration**: Gibt den Füllgrad in Prozent an.
 * **fillvalue**: Gibt den Füllgrad in Liter an.
 
+***
 ### Lüfter
 Name: **airvent**
 
@@ -91,6 +93,7 @@ Variablen:
 * **pressurizeable**: Gibt die Anzahl an Lüftern an die ihren Raum belüften können.
 * **oxygenlevel**: Gibt in Prozent an wie gut der Atmosphärengrad ist.
 
+***
 ### Energieproduzenten
 Name: **powerproducer, solar, windturbine, reactor, generator**
 
@@ -105,6 +108,7 @@ Variablen:
 * **maxoutput**: Gibt in Watt an wie viel maximal abgegeben werden kann.
 * **currentoutput**: Gibt in Watt an wie viel derzeit abgegeben wird.
 
+***
 ### Batterien
 Name: **battery**
 
@@ -122,6 +126,7 @@ Variablen:
 * **currentinput**: Gibt in Watt an wie viel Energie gerade gespeichert wird.
 * **currentcapacity**: Gibt in Wattstunden an wie viel Energie gerade gespeichert ist.
 
+***
 ### Inventar
 Name: **inventory**
 
