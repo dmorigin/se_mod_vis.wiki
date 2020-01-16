@@ -29,8 +29,15 @@ public abstract class DataAccessor
 ```
 So we only have the data in the form of a name, the lowest "min" and highest "max" value, the current value "value" and a relative indication, the indicator "indicator". Which can assume a value between -1.0 and +1.0. Where 0.0 or -1.0 corresponds to the minimum value and 1.0 to the maximum value. With "list" you can get a list of all blocks.
 
-With the help of this basic information all graphics can display the data. Which implementations are available depends on which data collector you have selected. The interface is selected by configuring the graphic itself. In the section [Graphics](https://github.com/dmorigin/se_mod_vis/wiki/Graphics) there were some examples. But I would like to show some more here.
+With the help of this basic information all graphics can display the data. Which implementations are available depends on which data collector you have selected. The interface is selected by configuring the graphic itself. In the section [Graphics](https://github.com/dmorigin/se_mod_vis/wiki/Graphics) there were some examples.
 
+The interfaces listed below are shared by all data collectors equally, i.e. no matter which one is selected, they can be used with them.
+
+Interfaces:
+* **on**: Indicates whether a block is ready for operation and switched on. If it is, the indicator is 1, otherwise 0.
+* **off**: Indicates whether a block is neither ready for operation nor switched on. If it is, the indicator is 1, otherwise 0.
+
+But I would like to show some more here.
 ```
 # Check the fill rate of your inventory
 graphic:bar:capacity
