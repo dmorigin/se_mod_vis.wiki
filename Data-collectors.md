@@ -10,7 +10,6 @@ public abstract class DataAccessor
 {
 	public struct ListContainer
 	{
-                public string status;
 		public string name;
 		public ValueType min;
 		public ValueType max;
@@ -19,7 +18,6 @@ public abstract class DataAccessor
 		public MyItemType type;
 	}
 
-        public virtual string status() => "";
 	public abstract double indicator();
 	public abstract ValueType value();
 	public abstract ValueType min();
