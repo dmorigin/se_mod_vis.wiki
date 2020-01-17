@@ -1,4 +1,4 @@
-In general it is the same as the [property list]() but with all the actions.
+In general it is the same as the [property list](https://github.com/dmorigin/se_mod_vis/wiki/List-of-properties) but with all the actions.
 
 ### Output
 * **MyObjectBuilder_BatteryBlock**
