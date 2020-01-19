@@ -8,7 +8,11 @@ The graphic Text is for the representation of any text. A text can consist of on
 
 ### Variables
 
-Texts allow the setting of variables in the text. Variables are set directly by the data collectors. Which ones are offered depends on the data collector used. The syntax for variables is simple `` %variablename% ``. The string "variablename" must be replaced by the name of the respective variable. The system then inserts the value of the variable at the relevant text position.
+Texts allow the setting of variables in the text. The syntax for variables is simply ```%variablename%```. The string "variablename" must be replaced by the name of the respective variable. The system then inserts the value of the variable at the relevant text position. Which variables exist depends on the data collector used. These can be found in the description of the respective [data collector](https://github.com/dmorigin/se_mod_vis/wiki/Data-collectors). You can also use the variables to query interface values. These are as follows:
+* **indicator**: Indicates in percent what the status is.
+* **min**: Specifies the smallest possible value.
+* **max**: Indicates the largest possible value.
+* **value**: Specifies the current value.
 
 ## Configuration
 
