@@ -189,4 +189,22 @@ Schnittstellen:
 * **capacity**: Erlaubt Zugriff auf den Füllstand der Inventare.
 * **items**: Erlaubt Zugriff auf die Liste der Gegenstände in den Inventaren.
 
+***
+### Sprungantrieb
+Name: **jumpdrive**
+
+Sammelt Informationen über die Sprungantriebe. Es wird festgehalten wie der Ladezustand ist, sowie den Status.
+
+Variablen:
+* **maxcapacity**: Maximal mögliche Menge an Energie in Wh.
+* **currentcapacity**: Aktueller Ladezustand in Wh.
+* **capacityratio**: Ladezustand in Prozent.
+* **amountcharging**: Anzahl an Sprungantrieben die gerade Laden.
+* **amountjumping**: Anzahl an Sprungantrieben die gerade einen Sprung ausführen.
+* **amountready**: Anzahl an Sprungantrieben die bereit für einen Sprung sind.
+
+Schnittstellen:
+* **capacity**: Erlaubt den Zugriff auf die gespeicherte Energie
+* **ready**: Erlaubt den Zugriff auf den Status
+
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Datensammler
