@@ -220,4 +220,18 @@ Variables:
 Interfaces:
 * **status**: Allows access to status.
 
+***
+### Connector
+Name: **connector**
+
+Determines the status of the connectors. A connector can have 3 states. Unconnected, Connected and Connectable. A value is assigned to the respective states. Connected has the value 1.0, Connectable has the value 0.5 and Disconnected has the value 0.0.
+
+Variables:
+* **connected**: Specifies how many connectors are connected.
+* **disconnected**: Indicates how many connectors are not connected.
+* **connectable**: **connectable**: Indicates how many connectors can connect.
+
+interface:
+* **status**: Gives access to status of connectors.
+
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) > Data collectors
