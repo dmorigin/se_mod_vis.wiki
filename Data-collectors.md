@@ -214,7 +214,7 @@ Name: **landinggear**
 Determines the status of the landing gear. There are 2 statuses. Locked and not locked. If a landing gear is locked, its value is 1; if it is not locked, the value is 0.
 
 Variables:
-* **connected**: Specifies the number of landing gears that are locked.
+* **locked**: Specifies the number of landing gears that are locked.
 * **ratio**: Indicates in percent how many landing gears are locked.
 
 Interfaces:
