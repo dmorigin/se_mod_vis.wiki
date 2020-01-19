@@ -207,4 +207,17 @@ Schnittstellen:
 * **capacity**: Erlaubt den Zugriff auf die gespeicherte Energie
 * **ready**: Erlaubt den Zugriff auf den Status
 
+***
+### Landefahrwerk
+Name: **landinggear**
+
+Ermittelt den Status der Fahrwerke. Dabei gibt es 2 Zustände. Gesperrt und nicht gesperrt. Wenn ein Fahrwerk gesperrt ist, dann ist dessen Wert 1. Ist es nicht gesperrt, so ist der Wert 0.
+
+Variablen:
+* **connected**: Gibt die Anzahl an Fahrwerken an die gesperrt sind.
+* **ratio**: Gibt in Prozent an wie viele Fahrwerke gesperrt sind.
+
+Schnittstellen:
+* **status**: Erlaubt den Zugriff auf den Status.
+
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Datensammler
