@@ -220,4 +220,18 @@ Variablen:
 Schnittstellen:
 * **status**: Erlaubt den Zugriff auf den Status.
 
+***
+### Verbinder
+Name: **connector**
+
+Ermittelt den Zustand der Verbinder. Ein Verbinder kann 3 Zustände annehmen. Unverbunden, Verbunden und Verbindbar. Den jeweiligen Zuständen wird dabei ein Wert beigemessen. Verbunden hat den Wert 1.0, Verbindbar den Wert 0.5 und Unverbunden den Wert 0.0.
+
+Variablen:
+* **connected**: Gibt an wie viele Verbinder verbunden sind.
+* **disconnected**: Gibt an wie viele Verbinder nicht verbunden sind.
+* **connectable**: Gibt an wie viele Verbinder sich verbinden können.
+
+Schnittstelle:
+* **status**: Gibt Zugriff auf Status der Verbinder.
+
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Datensammler
