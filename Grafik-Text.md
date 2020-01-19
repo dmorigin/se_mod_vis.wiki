@@ -8,7 +8,11 @@ Die Grafik Text ist für die Darstellung jeglichen Textes da. Ein Text kann aus 
 
 ### Variablen
 
-Texte erlauben das Setzen von Variablen im Text. Variablen werden von den Datensammlern direkt gesetzt. Welche angeboten werden ist vom verwendeten Datensammler abhängig. Die Syntax für Variablen ist einfach ``` %variablename% ```. Die Zeichenkette "variablename" ist durch den Namen der jeweiligen Variable zu ersetzen. Das System setzt dann an der jeweiligen Textstelle den Wert der Variable ein.
+Texte erlauben das Setzen von Variablen im Text. Die Syntax für Variablen ist einfach ``` %variablename% ```. Die Zeichenkette "variablename" ist durch den Namen der jeweiligen Variable zu ersetzen. Das System setzt dann an der jeweiligen Textstelle den Wert der Variable ein. Welche Variablen es gibt, ist vom verwendeten Datensammler abhängig. Diese sind der Beschreibung des jeweiligen [Datensammlers](https://github.com/dmorigin/se_mod_vis/wiki/Datensammler) zu entnehmen. Darüber hinaus können mit Hilfe der Variablen auch Werte der Schnittstelle abgefragt werden. Diese lauten wie folgt:
+* **indicator**: Gibt in Prozent an, wie der Status ist.
+* **min**: Gibt den kleinstmöglichen Wert an.
+* **max**: Gibt den größtmöglichen Wert an.
+* **value**: Gibt den aktuellen Wert an.
 
 ## Konfiguration
 
