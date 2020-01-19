@@ -14,6 +14,21 @@ Texte erlauben das Setzen von Variablen im Text. Die Syntax für Variablen ist e
 * **max**: Gibt den größtmöglichen Wert an.
 * **value**: Gibt den aktuellen Wert an.
 
+### Text im SE Text Block
+
+Ein SE Text Block ist ein Block in SE der aus nur einem Bildschirm besteht. Dies kann z.B. das "LCD Panel" oder der "Wide LCD Panel" sein. Diese erlauben es einen Text zu setzen. Entweder mit drücken auf die "F" (Default Tastenbelegung) oder wenn man diesen auf "Text and Images" stellt mit einem Druck auf den Knopf "Edit Text". Diesen Text kann man mit der gesonderten Variable ```%display_text_field%``` abrufen. Der enthaltene Text kann ebenfalls über weitere Variablen verfügen. Ausgenommen die hier angesprochene. Das mischen dieser Variablen mit anderen Variablen oder Text ist nicht erlaubt.
+```
+# Allowed
+graphic:text
+text:%display_text_field%
+text:Some other text
+
+# Disallowed
+graphic:text
+text:My text %display_text_field%
+```
+Leider ist die Handhabung in SE etwas merkwürdig. Wenn der Block auf "Script" gestellt wird und man dann die Edit Box mit einem Druck auf die "F" Taste öffnet, wird der Text zwar gesetzt, ist aber nicht Zugreifbar. Wird der Block dagegen erst auf "Text and Images" gestellt und dann der Text gesetzt, so wird er übernommen. Wieso dies so ist, kann ich nicht sagen. Ihr könnt das LCD Panel auch umstellen wenn das Script aktiv ist. Ihr dürft dann nur nicht vergessen das LCD Panel wieder zurück auf "Script" um zu stellen.
+
 ## Konfiguration
 
 Die Grafik Text enthält neben den Standardkonfigurationen noch die folgenden zusätzlichen Konfigurationsmöglichkeiten.
