@@ -189,4 +189,22 @@ Interfaces:
 * **capacity**: Allows access to the inventory level.
 * **items**: Allows access to the list of items in the inventories.
 
+***
+### Jump drive
+Name: **jumpdrive**
+
+Gather information on the jump drives. It records the state of charge and the status.
+
+Variables:
+* **maxcapacity**: Maximum possible amount of energy in Wh.
+* **currentcapacity**: Current state of charge in Wh.
+* **capacityratio**: State of charge in percent.
+* **amountcharging**: Number of jump drives currently charging.
+* **amountjumping**: number of jump drives currently executing a jump.
+* **amountready**: Number of jump drives ready to jump.
+
+Interfaces:
+* **capacity**: Allows access to stored energy
+* **ready**: Allows access to the status
+
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) > Data collectors
