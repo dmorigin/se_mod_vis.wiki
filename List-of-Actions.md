@@ -593,3 +593,20 @@ In general it is the same as the [property list](https://github.com/dmorigin/se_
   * Unlock: id=Unlock; icon=Textures\GUI\Icons\Actions\Toggle.dds
   * Switch lock: id=SwitchLock; icon=Textures\GUI\Icons\Actions\Toggle.dds
   * Autolock On/Off: id=Autolock; icon=Textures\GUI\Icons\Actions\Toggle.dds
+* **MyObjectBuilder_ShipConnector**
+  * Toggle block On/Off: id=OnOff; icon=Textures\GUI\Icons\Actions\Toggle.dds
+  * Toggle block On: id=OnOff_On; icon=Textures\GUI\Icons\Actions\SwitchOn.dds
+  * Toggle block Off: id=OnOff_Off; icon=Textures\GUI\Icons\Actions\SwitchOff.dds
+  * Show on HUD On/Off: id=ShowOnHUD; icon=Textures\GUI\Icons\Actions\Toggle.dds
+  * Show on HUD On: id=ShowOnHUD_On; icon=Textures\GUI\Icons\Actions\SwitchOn.dds
+  * Show on HUD Off: id=ShowOnHUD_Off; icon=Textures\GUI\Icons\Actions\SwitchOff.dds
+  * Throw Out On/Off: id=ThrowOut; icon=Textures\GUI\Icons\Actions\Toggle.dds
+  * Collect All On/Off: id=CollectAll; icon=Textures\GUI\Icons\Actions\Toggle.dds
+  * Trading Mode On/Off: id=Trading; icon=Textures\GUI\Icons\Actions\Toggle.dds
+  * Increase Autounlock Time: id=IncreaseAutoUnlockTime; icon=Textures\GUI\Icons\Actions\Increase.dds
+  * Decrease Autounlock Time: id=DecreaseAutoUnlockTime; icon=Textures\GUI\Icons\Actions\Decrease.dds
+  * Lock: id=Lock; icon=Textures\GUI\Icons\Actions\Toggle.dds
+  * Unlock: id=Unlock; icon=Textures\GUI\Icons\Actions\Toggle.dds
+  * Switch lock: id=SwitchLock; icon=Textures\GUI\Icons\Actions\Toggle.dds
+  * Increase Strength: id=IncreaseStrength; icon=Textures\GUI\Icons\Actions\Increase.dds
+  * Decrease Strength: id=DecreaseStrength; icon=Textures\GUI\Icons\Actions\Decrease.dds
