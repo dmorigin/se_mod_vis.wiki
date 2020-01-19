@@ -454,6 +454,7 @@ Me.CustomData = sb.ToString();
   * TargetStations: Boolean
   * TargetNeutrals: Boolean
   * UseConveyor: Boolean
+  * AmountAmmo: Single
 * **MyObjectBuilder_LargeMissileTurret**
   * OnOff: Boolean
   * ShowInTerminal: Boolean
@@ -489,6 +490,7 @@ Me.CustomData = sb.ToString();
   * TargetCharacters: Boolean
   * TargetStations: Boolean
   * TargetNeutrals: Boolean
+  * AmountAmmo: Single
 * **MyObjectBuilder_LandingGear**
   * OnOff: Boolean
   * ShowInTerminal: Boolean
@@ -497,3 +499,15 @@ Me.CustomData = sb.ToString();
   * Name: StringBuilder
   * ShowOnHUD: Boolean
   * Autolock: Boolean
+* **MyObjectBuilder_ShipConnector**
+  * OnOff: Boolean
+  * ShowInTerminal: Boolean
+  * ShowInInventory: Boolean
+  * ShowInToolbarConfig: Boolean
+  * Name: StringBuilder
+  * ShowOnHUD: Boolean
+  * ThrowOut: Boolean
+  * CollectAll: Boolean
+  * Trading: Boolean
+  * AutoUnlockTime: Single
+  * Strength: Single
