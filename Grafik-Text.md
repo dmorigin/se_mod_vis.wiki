@@ -15,8 +15,8 @@ Texte erlauben das Setzen von Variablen im Text. Die Syntax für Variablen ist e
 * **value**: Gibt den aktuellen Wert an.
 * **time_hhmmss**: Zeigt die aktuelle Zeit in Form von "14:56:02" an.
 * **time_hhmm**: Zeigt die aktuelle Zeit in Form von "14:56" an.
-* **date_tmy**: Zeigt das Datum in Form von "23.04.2020" an.
-* **date_mty**: Zeigt das Datum in Form von "04/23/2020" an.
+* **date_ttmmyyyy**: Zeigt das Datum in Form von "23.04.2020" an.
+* **date_mmttyyyy**: Zeigt das Datum in Form von "04/23/2020" an.
 
 ### Text im SE Text Block
 
