@@ -13,6 +13,10 @@ Texts allow the setting of variables in the text. The syntax for variables is si
 * **min**: Specifies the smallest possible value.
 * **max**: Indicates the largest possible value.
 * **value**: Specifies the current value.
+* **time_hhmmss** Displays the current time in the form of "14:56:02".
+* **time_hhmm**: Displays the current time in the form of "14:56".
+* **date_ttmmyyyy**: Displays the date in the form of "23.04.2020".
+* **date_mmttyyyy**: Displays the date in the form of "04/23/2020".
 
 ### Text in SE Text Blocks
 
