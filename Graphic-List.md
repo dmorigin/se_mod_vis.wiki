@@ -75,4 +75,21 @@ check:inventory:::ore
 visibility:less:0.2
 ```
 
+### Werte durch Text ersetzen
+```
+Syntax: replace:threshold:text
+
+threshold: float
+text     : string
+```
+With this configuration a value of an entry can be replaced. The definition of the threshold value follows the same rules as the threshold value for the gradient.
+
+```
+graphic:list:on
+check:reactor
+replace:0.0:Offline
+replace:0.9:Online
+```
+In the example a list of reactors is displayed. If the indicator is 0 (NULL), the text "Offline" is displayed instead of 0 (NULL). As soon as the indicator is greater than or equal to 0.9, the text "Online" is displayed.
+
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) > [Graphics](https://github.com/dmorigin/se_mod_vis/wiki/Graphics) > Graphic List
