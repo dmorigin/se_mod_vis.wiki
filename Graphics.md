@@ -160,6 +160,7 @@ visibility:less:0.9
 
 ## Available graphics
 
+* [Test](https://github.com/dmorigin/se_mod_vis/wiki/Graphic-Test)
 * [Text](https://github.com/dmorigin/se_mod_vis/wiki/Graphic-Text)
 * [Icon](https://github.com/dmorigin/se_mod_vis/wiki/Graphic-Icon)
 * [Bar](https://github.com/dmorigin/se_mod_vis/wiki/Graphic-Bar)
