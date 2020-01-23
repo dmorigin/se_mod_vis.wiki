@@ -66,7 +66,7 @@ bgcolor  : color
 Wenn eine Balkenanzeige angezeigt werden soll, ist es nötig diese Konfiguration zu setzen. Dann wird die Anzeige automatisch aktiviert. Mit den einzelnen Parametern wird festgelegt wie der Balken dargestellt werden soll. Wird der Parameter "embedded" auf "true" gesetzt wird der Balken hinter dem Text angezeigt, statt unter dem Text. In diesem Fall haben die Parameter "thickness" und "type" keine Bedeutung. Der Parameter "style" legt fest wie der Balken aussehen soll. Es sind die gleichen Stile möglich wie [hier](https://github.com/dmorigin/se_mod_vis/wiki/Grafik-Bar#stil-festlegen) beschrieben. Mit dem Parameter "thickness" wird die Dicke des Balkens angegeben. Der Parameter wird nicht ausgewertet wenn "embedded" auf "true" gesetzt wurde. Der Parameter "type" gibt an ob die Angabe von "thickness" eine absolute Angabe ist oder eine relative. Ist sie relativ, wird die Dicke anhand der Texthöhe festgelegt. Der letzte Parameter "bgcolor" gibt die Hintergrundfarbe für den Balken an.
 
 ### Sichtbarkeit festlegen
-Die Sichtbarkeit eines Grafik kann durch die Konfiguration ```visibility``` festgelegt werden. Im Falle der Liste wird dabei aber nicht die Sichtbarkeit der ganzen Liste geregelt, sondern nur die eines einzelnen Eintrages. Alle Regeln für die Steuerung der Sichtbarkeit sind daher auf einen einzelnen Eintrag in der Liste an zu wenden.
+Die Sichtbarkeit einer Grafik kann durch die Konfiguration ```visibility``` festgelegt werden. Im Falle der Liste wird dabei aber nicht die Sichtbarkeit der ganzen Liste geregelt, sondern nur die eines einzelnen Eintrages. Alle Regeln für die Steuerung der Sichtbarkeit sind daher auf einen einzelnen Eintrag in der Liste an zu wenden.
 
 Möchte man daher z.B. eine Liste ausgeben lasse die einem anzeigt welche Erze man noch zu besorgen hat, könnte dies in etwa so aussehen:
 ```
@@ -74,5 +74,22 @@ graphic:list:items
 check:inventory:::ore
 visibility:less:0.2
 ```
+
+### Werte durch Text ersetzen
+```
+Syntax: replace:threshold:text
+
+threshold: float
+text     : string
+```
+Durch diese Konfiguration kann ein Wert eines Eintrages ersetze werden. Die Festlegung des Schwellwertes folgt dabei den gleichen Regeln wie der Schwellwert beim Farbverlauf.
+
+```
+graphic:list:on
+check:reactor
+replace:0.0:Offline
+replace:0.9:Online
+```
+Im Beispiel wird eine Liste der Reaktoren ausgegeben. Wenn der Indikator 0 (NULL) ist, so wird statt der 0 (NULL) der Text "Offline" angezeigt. Sobald der Indikator größer oder gleich 0.9 ist, wird der Text "Online" angezeigt.
 
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > [Grafiken](https://github.com/dmorigin/se_mod_vis/wiki/Grafiken) > Grafik List
