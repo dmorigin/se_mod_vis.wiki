@@ -2,8 +2,6 @@ If you restart somewhere and build up a first small base, you have to solve seve
 
 In this example absolute position and size information is given. It uses the simple LCD panel, which is 1 block in size. First we make a small basic setting:
 
-Translated with www.DeepL.com/Translator (free version)
-
 ```
 display:0
 usetemplate:Default_BaseBlack
