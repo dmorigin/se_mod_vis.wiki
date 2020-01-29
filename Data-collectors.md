@@ -88,11 +88,13 @@ Name: **hydrogen, oxygen**
 
 Interfaces:
 * **capacity**: Gives access to the filling level of the hydrogen tanks.
+* **stockpile**: Gives access to the number of tanks that are set to stock.
 
 Variables:
 * **capacity**: Specifies the capacity in litres.
 * **fillration**: Specifies the fill level in percent.
 * **fillvalue**: Specifies the fill level in liters.
+* **stockpile**: Indicates the number that are set to stock.
 
 ***
 ### Fan
