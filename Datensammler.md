@@ -237,4 +237,19 @@ Variablen:
 Schnittstelle:
 * **status**: Gibt Zugriff auf Status der Verbinder.
 
+***
+### Produktionseinheiten
+Name: **production**, **assembler**, **refinery**
+
+Über die Produktionseinheiten können deren Aufträge überwacht werden. Dabei ist **production** eine allgemein gehaltene Version. Wohingegen **assembler** und **refinery** speziellerer Natur sind.
+
+Variablen:
+* **maxamount**: Gibt die Anzahl maximale Anzahl an Aufträgen an.
+* **currentamount**: Gibt die Anzahl der noch offenen Aufträge an.
+* **ratio**: Gibt in Prozent an wie viele Aufträge noch offen stehen.
+
+Schnittstellen:
+* **items**: Gewährt Zugriff auf die Einzelnen Gegenstände der Aufträge.
+* **overview**: Gewährt Zugriff auf den Status der einzelnen Produktionseinheiten.
+
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Datensammler
