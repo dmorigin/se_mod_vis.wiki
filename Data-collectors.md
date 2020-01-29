@@ -217,6 +217,7 @@ Determines the status of the landing gear. There are 2 statuses. Locked and not 
 
 Variables:
 * **locked**: Specifies the number of landing gears that are locked.
+* **unlocked**: Specifies the number of landing gears that are not locked.
 * **ratio**: Indicates in percent how many landing gears are locked.
 
 Interfaces:
