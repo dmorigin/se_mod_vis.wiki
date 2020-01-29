@@ -237,4 +237,19 @@ Variables:
 interface:
 * **status**: Gives access to status of connectors.
 
+***
+### Production units
+Name: **production, assembler, refinery**.
+
+Their orders can be monitored via the production units. **production** is a general version. Whereas **assembler** and **refinery** are more special.
+
+variables:
+* **maxamount**: Specifies the maximum number of jobs.
+* **currentamount**: Specifies the number of open orders.
+* **ratio**: Specifies the percentage of jobs that are still open.
+
+interfaces:
+* **items**: Gives access to the individual items of the orders.
+* **overview**: Gives access to the status of individual production units.
+
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) > Data collectors
