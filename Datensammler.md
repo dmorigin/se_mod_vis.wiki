@@ -88,11 +88,13 @@ Name: **hydrogen, oxygen**
 
 Schnittstellen:
 * **capacity**: Erteilt den Zugriff auf den Füllstand der Wasserstofftanks.
+* **stockpile**: Erteilt Zugriff auf die Anzahl an Tanks die auf Vorrat eingestellt sind.
 
 Variablen:
 * **capacity**: Gibt die Kapazität in Liter an.
 * **fillration**: Gibt den Füllgrad in Prozent an.
 * **fillvalue**: Gibt den Füllgrad in Liter an.
+* **stockpile**: Gibt die Anzahl an die auf Vorrat eingestellt sind.
 
 ***
 ### Lüfter
