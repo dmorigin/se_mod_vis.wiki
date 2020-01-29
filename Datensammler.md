@@ -217,6 +217,7 @@ Ermittelt den Status der Fahrwerke. Dabei gibt es 2 Zustände. Gesperrt und nich
 
 Variablen:
 * **locked**: Gibt die Anzahl an Fahrwerken an die gesperrt sind.
+* **unlocked**: Gibt die Anzahl an Fahrwerken an die nicht gesperrt sind.
 * **ratio**: Gibt in Prozent an wie viele Fahrwerke gesperrt sind.
 
 Schnittstellen:
