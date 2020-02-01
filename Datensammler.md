@@ -267,7 +267,7 @@ Variablen:
 * **retracting**: Gibt die Anzahl an Kolben an die gerade eingefahren werden.
 
 Schnittstellen:
-* **extent**: Gibt Zugriff auf die Poistionsdaten der Kolben.
+* **position**: Gibt Zugriff auf die Poistionsdaten der Kolben.
 * **extending**: Gibt Zugriff auf die Daten der Kolben ob diese gerade ausgefahren werden.
 * **retracting**: Gibt Zugriff auf die Daten der Kolben ob diese gerade eingefahren werden.
 
