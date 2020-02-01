@@ -252,4 +252,23 @@ Schnittstellen:
 * **items**: Gewährt Zugriff auf die Einzelnen Gegenstände der Aufträge.
 * **overview**: Gewährt Zugriff auf den Status der einzelnen Produktionseinheiten.
 
+***
+### Kolben
+Name: **piston**
+
+Überwacht den Status der Kolben. Wenn mehrere Kolben zeitgleich überwacht werden, werden die Reichweiten und Positionsdaten aufsummiert und nicht gemittelt.
+
+Variablen:
+* **minpos**: Gibt, in Meter, die minimale Reichweite an, die eingefahren werden kann.
+* **maxpos**: Gibt, in Meter, die maximale Reichweite an, die ausgefahren werden kann.
+* **currentpos**: Gibt, in Meter, den aktuellen Wert an, die der Kolben ausgefahren ist.
+* **ratiopos**: Gib, in Prozent, den aktuellen wert an, die der Kolben ausgefahren ist.
+* **extending**: Gibt die Anzahl an Kolben an die gerade ausgefahren werden.
+* **retracting**: Gibt die Anzahl an Kolben an die gerade eingefahren werden.
+
+Schnittstellen:
+* **extent**: Gibt Zugriff auf die Poistionsdaten der Kolben.
+* **extending**: Gibt Zugriff auf die Daten der Kolben ob diese gerade ausgefahren werden.
+* **retracting**: Gibt Zugriff auf die Daten der Kolben ob diese gerade eingefahren werden.
+
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Datensammler
