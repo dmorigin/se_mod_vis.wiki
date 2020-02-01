@@ -252,4 +252,23 @@ interfaces:
 * **items**: Gives access to the individual items of the orders.
 * **overview**: Gives access to the status of individual production units.
 
+***
+### Pistons
+Name: **piston**
+
+Monitors the status of the pistons. If several pistons are monitored at the same time, the ranges and position data are summed up and not averaged.
+
+Variables:
+* **minpos**: Specifies, in meters, the minimum range that can be retracted.
+* **maxpos**: Specifies, in meters, the maximum range that can be extended.
+* **currentpos**: Specifies, in meters, the current value that the piston is extended.
+* **ratiopos**: Specify, in percent, the current value that the piston has extended.
+* **extending**: Specifies, in meters, the number of pistons currently being extended.
+* **retracting**: Specifies the number of pistons being retracted.
+
+Interfaces:
+* **extending**: Gives access to the position data of the pistons.
+* **extending**: Gives access to the data of the pistons if they are currently being extended.
+* **retracting**: Gives access to the data of the pistons if they are currently being retracting.
+
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) > Data collectors
