@@ -213,7 +213,7 @@ Schnittstellen:
 ### Landefahrwerk
 Name: **landinggear**
 
-Ermittelt den Status der Fahrwerke. Dabei gibt es 2 Zustände. Gesperrt und nicht gesperrt. Wenn ein Fahrwerk gesperrt ist, dann ist dessen Wert 1. Ist es nicht gesperrt, so ist der Wert 0.
+Ermittelt den Status der Fahrwerke. Dabei gibt es 3 Zustände. Gesperrt, kann gesperrt werden und nicht gesperrt. Wenn ein Fahrwerk gesperrt ist, dann ist dessen Wert 1. Kann es gesperrt werden ist dessen Wert 0.5. Ist es nicht gesperrt, ist der Wert 0.
 
 Variablen:
 * **locked**: Gibt die Anzahl an Fahrwerken an die gesperrt sind.
