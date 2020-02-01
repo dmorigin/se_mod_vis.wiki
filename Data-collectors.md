@@ -267,7 +267,7 @@ Variables:
 * **retracting**: Specifies the number of pistons being retracted.
 
 Interfaces:
-* **extending**: Gives access to the position data of the pistons.
+* **position**: Gives access to the position data of the pistons.
 * **extending**: Gives access to the data of the pistons if they are currently being extended.
 * **retracting**: Gives access to the data of the pistons if they are currently being retracting.
 
