@@ -19,7 +19,7 @@ size:504,30:a
 text:Life System Support
 
 # Hydrogen
-graphic:bar
+graphic:bar:capacity
 position:271,50:a
 size:474,30:a
 style:simple:false
@@ -33,7 +33,7 @@ size:30,30:a
 icon:IconHydrogen
 
 # Oxygen
-graphic:bar
+graphic:bar:capacity
 position:271,85:a
 size:474,30:a
 style:simple:false
