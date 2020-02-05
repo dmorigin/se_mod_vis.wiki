@@ -24,11 +24,11 @@ name: string
 With this configuration a new template can be created which can be used for a screen. As value the name of the [Template](https://github.com/dmorigin/se_mod_vis/wiki/Templates) is expected. This configuration starts a new block in the hierarchy. In this block all configurations are possible which a [Template](https://github.com/dmorigin/se_mod_vis/wiki/Templates) allows.
 
 ***
-_**Hinweis:**_
+_**Note:**_
 The [Templates](https://github.com/dmorigin/se_mod_vis/wiki/Templates) are currently not fully implemented! For more information see the [Template](https://github.com/dmorigin/se_mod_vis/wiki/Templates) documentation.
 ***
 
-### Configuration: Console
+### Console
 ```
 Syntax: console:name
 
