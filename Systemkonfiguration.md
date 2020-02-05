@@ -27,4 +27,13 @@ _**Hinweis**_
 Die [Vorlagen](https://github.com/dmorigin/se_mod_vis/wiki/Vorlagen) sind derzeit nicht vollständig implementiert! Mehr dazu siehe einen Blick in die Dokumentation der [Vorlage](https://github.com/dmorigin/se_mod_vis/wiki/Vorlagen).
 ***
 
+### Konfiguration: Konsole
+```
+Syntax: console:name
+
+name: string
+```
+
+Mit Hilfe dieser Konfiguration können dies Ausgaben auf der Konsole zu einem anderen Bildschirm umgeleitet werden. Als Parameter wird der Name desjenigen Blocks erwartet der für die neue Ausgabe genutzt werden soll.
+
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Systemkonfiguration
