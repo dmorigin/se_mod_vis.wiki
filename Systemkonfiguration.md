@@ -2,7 +2,7 @@
 
 Die Systemkonfiguration bildet grundlegende Einstellungen ab, welche für das Script als ganzes gelten. Diese Konfiguration wird im Custom Data Feld des PB vorgenommen.
 
-### Konfiguration: Filter für Blöcke mit Bildschirmen
+### Filter für Blöcke mit Bildschirmen
 ```
 Syntax: displaytag:name
 Default: "[VIS]"
@@ -12,7 +12,7 @@ name: string
 
 Hier kann der Name festgelegt werden, anhand dessen das System nach verfügbaren Blöcken sucht. Es wird jeder Block aufgelistet welcher über min. einen Bildschirm verfügt. Enthält der Name eines solchen Blocks den hier angegebenen Wert wird er vom System verwendet.
 
-### Konfiguration: Neue Vorlage
+### Neue Vorlage
 ```
 Syntax: template:name
 
@@ -27,7 +27,7 @@ _**Hinweis**_
 Die [Vorlagen](https://github.com/dmorigin/se_mod_vis/wiki/Vorlagen) sind derzeit nicht vollständig implementiert! Mehr dazu siehe einen Blick in die Dokumentation der [Vorlage](https://github.com/dmorigin/se_mod_vis/wiki/Vorlagen).
 ***
 
-### Konfiguration: Konsole
+### Konsole
 ```
 Syntax: console:name
 
