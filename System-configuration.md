@@ -28,4 +28,13 @@ _**Hinweis:**_
 The [Templates](https://github.com/dmorigin/se_mod_vis/wiki/Templates) are currently not fully implemented! For more information see the [Template](https://github.com/dmorigin/se_mod_vis/wiki/Templates) documentation.
 ***
 
+### Configuration: Console
+```
+Syntax: console:name
+
+name: string
+```
+
+This configuration allows you to redirect this output on the console to another screen. The name of the block to be used for the new output is expected as parameter.
+
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) > System configuration
