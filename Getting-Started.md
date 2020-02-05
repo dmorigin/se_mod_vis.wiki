@@ -6,7 +6,7 @@ Let's go!
 
 ### step 1: Setting up the programmable block
 
-First subscribe to the script in the Steam Workshop (click). Then place a programmable block. Press "Edit" then "Browse Scripts" and search for "Visual Information System". Select it and press "Copy to Editor". Confirm with "OK" and the script will start. The screen of the programmable block should now show some activity. This screen is used as a console. If there are no red entries, everything should be clear.
+First subscribe to the script in the Steam Workshop ( [click](https://steamcommunity.com/sharedfiles/filedetails/?id=1984514349&tscn=1580932022]) ). Then place a programmable block. Press "Edit" then "Browse Scripts" and search for "Visual Information System". Select it and press "Copy to Editor". Confirm with "OK" and the script will start. The screen of the programmable block should now show some activity. This screen is used as a console. If there are no red entries, everything should be clear.
 ![](https://github.com/dmorigin/se_mod_vis/blob/master/graphics/doc_getting_started_01.jpg)
 ![](https://github.com/dmorigin/se_mod_vis/blob/master/graphics/doc_getting_started_02.jpg)
 ![](https://github.com/dmorigin/se_mod_vis/blob/master/graphics/doc_getting_started_03.jpg)
