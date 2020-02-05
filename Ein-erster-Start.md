@@ -6,7 +6,7 @@ Los gehts!
 
 ### Schritt 1: Einrichten des Programmierbaren Blocks
 
-Als erstes abonniert das Script im Steam Workshop (click). Dann platziert einen programmierbaren Block. Drückt auf "Edit" dann auf "Browse Scripts" und sucht nach "Visual Information System". Selektiert es und drückt auf "Copy to Editor". Bestätigt das ganze mit "OK" und schon startet das Script. Auf dem Bildschirm des programmierbaren Blocks sollte sich nun etwas tun. Dieser Bildschirm wird als Konsole genutzt. Wenn keine rote Einträge zu sehen sind, sollte alles klar sein.
+Als erstes abonniert das Script im Steam Workshop ( [click](https://steamcommunity.com/sharedfiles/filedetails/?id=1984514349&tscn=1580932022]) ). Dann platziert einen programmierbaren Block. Drückt auf "Edit" dann auf "Browse Scripts" und sucht nach "Visual Information System". Selektiert es und drückt auf "Copy to Editor". Bestätigt das ganze mit "OK" und schon startet das Script. Auf dem Bildschirm des programmierbaren Blocks sollte sich nun etwas tun. Dieser Bildschirm wird als Konsole genutzt. Wenn keine rote Einträge zu sehen sind, sollte alles klar sein.
 ![](https://github.com/dmorigin/se_mod_vis/blob/master/graphics/doc_getting_started_01.jpg)
 ![](https://github.com/dmorigin/se_mod_vis/blob/master/graphics/doc_getting_started_02.jpg)
 ![](https://github.com/dmorigin/se_mod_vis/blob/master/graphics/doc_getting_started_03.jpg)
