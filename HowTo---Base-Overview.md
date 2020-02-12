@@ -1,5 +1,7 @@
 If you restart somewhere and build up a first small base, you have to solve several problems. So it is nice to have an overview of the most important systems. In this little tutorial I would like to introduce such a small display to you. It shows the amount of hydrogen, oxygen and the supply of ice and of course a small overview of the energy.
 
+![](https://github.com/dmorigin/se_mod_vis/blob/master/graphics/howto_overview_base.jpg)
+
 In this example absolute position and size information is given. It uses the simple LCD panel, which is 1 block in size. First we make a small basic setting:
 
 ```
