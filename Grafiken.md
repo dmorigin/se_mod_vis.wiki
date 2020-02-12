@@ -63,15 +63,6 @@ Der Schwellwert kann auch negativ sein. Manche Datensammler können als Indikato
 
 Jede Grafik kommt mit einem Set an grundlegenden Konfigurationen. Diese werden hier näher betrachtet. Jegliche weitere Konfigurationsmöglichkeiten oder Modifikationen werden dann später für bei der jeweiligen Grafik erörtert.
 
-### Z Position
-```
-Syntax : zposition:value
-Default: 0
-
-value: int
-```
-Die Z Position ist eine spezielle Angabe. In einer grafischen Darstellung im 2D Bereich überlagern sich Grafiken. Welche Grafik von welcher überlagert wird, wird anhand eines Wertes festgelegt. Dies ist die Z Position. Mit Hilfe dieses Wertes kann die Reihenfolge geändert werden in der die Grafiken dargestellt werden. Der Wert 0 ist dabei das hinterste Element und der höchste Wert der vorderste. Grafiken gleicher Z Position werden in der Reihenfolge dargestellt in der sie konfiguriert werden.
-
 ### Position
 ```
 Syntax : position:coord:type
@@ -130,6 +121,19 @@ group    : bool
 Mit dieser Konfiguration wird festgelegt welchen Datensammler die Grafik für die Erhebung der Daten verwenden soll. Mit Wert "name" wird der Name des Datensammlers festgelegt. Welche Datensammler es gibt sowie nähere Informationen können [hier](https://github.com/dmorigin/se_mod_vis/wiki/Datensammler) nachgelesen werden. Mit dem Wert "blockname" wird festgelegt welche SE Blöcke für die Datenerhebung genutzt werden soll. Dieser Wert ist optional oder kann leer gelassen werden. Wird kein Blockname festgelegt werden alle passenden Blöcke für die Datenerhebung genutzt. Mit dem Wert "group" wird festgelegt ob der Wert "blockname" ein Gruppenname ist oder nicht. Ist der Wert "true" wird "blockname" als Gruppenname interpretiert.
 
 Die Konfiguration kann weitere Werte enthalten. Diese sind abhängig vom jeweiligen Datensammler.
+
+### Festlegung der Datenerhebung für Verbundene Grids
+```
+Syntax: checkremote:name:connector:blockname:group:(optional values)+
+Note  : Verfügbar ab Version 0.40
+
+name     : string
+connector: string
+blockname: string
+group    : bool
+```
+Diese Konfiguration arbeitet exakt genau so wie die Konfiguration ```check```. Mit einem kleinen Unterschied. Alle weiteren Angaben beziehen sich auf das Grid welches über den Verbinder verbunden ist. Über den Parameter ```connector``` kann der Name des Verbinders angegeben werden, welcher überwacht werden soll. Sobald ein Grid sich mit diesem Verbinder verbindet oder sich von diesem löst, wird der Datensammler neu konstruiert um sich auf die Veränderungen einzustellen. Auf diese weise können Blöcke in einem anderen Grid gezielt überwacht werden.
+Dies kann z.B. dann praktisch sein, wenn man an seiner Heimatbasis an einem Verbinder ein Raumschiff andockt und direkt am Dock sich z.B. die Treibstoffmenge anzeigen lassen möchte. Normalerweise müsste man dafür entweder außen am Raumschiff ein Bildschirm anbringen oder aber in das Raumschiff hinein gehen.
 
 ### Sichtbarkeit festlegen
 ```
