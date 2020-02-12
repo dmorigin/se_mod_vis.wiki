@@ -29,11 +29,12 @@ Die [Vorlagen](https://github.com/dmorigin/se_mod_vis/wiki/Vorlagen) sind derzei
 
 ### Konsole
 ```
-Syntax: console:name
+Syntax: console:name:index
 
-name: string
+name  : string
+index : intenger
 ```
-Mit Hilfe dieser Konfiguration können dies Ausgaben auf der Konsole zu einem anderen Bildschirm umgeleitet werden. Als Parameter wird der Name desjenigen Blocks erwartet der für die neue Ausgabe genutzt werden soll.
+Mit Hilfe dieser Konfiguration können dies Ausgaben auf der Konsole zu einem anderen Bildschirm umgeleitet werden. Als Parameter wird der Name desjenigen Blocks erwartet der für die neue Ausgabe genutzt werden soll. Der zweite Parameter gibt den Index des jeweiligen LCD Panels an. Der Standardwert ist 0 (NULL).
 
 ***
 
