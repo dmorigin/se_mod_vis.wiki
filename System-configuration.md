@@ -42,6 +42,7 @@ This configuration allows you to redirect this output on the console to another 
 ### Fix visible area
 ```
 Syntax: rtfixsize:typeid:index:size
+Note  : Available at v0.40
 
 typeid : string
 index  : integer
