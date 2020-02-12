@@ -1,10 +1,10 @@
-Im folgenden möchte ich eine Möglichkeit aufzeigen wie man z.B. eine Übersicht über die Lebenserhaltung erstellt. Zuerst einmal muss man sich wie immer Gedanken darüber machen was man dafür braucht. Zum einen wird Eis benötigt. Wir sollten also eine Anzeige für Eis haben. Der nächste Schritt ist der Vorrat an vorhandenem Sauerstoff. Als nächstes ist eine Übersicht Hilfreich über den Status der einzelnen Ventilatoren, die die jeweiligen Räume mit frischer Luft versorgen. All dass wollen wir nun in eine Anzeige bringen. Die im dann in etwa so aus sieht:
+In the following I would like to show a possibility how to e.g. create an overview of the life support. First of all you have to think about what you need for it. On the one hand you need ice. So we should have a display for ice. The next step is the supply of available oxygen. Next, an overview of the status of the individual fans that supply fresh air to the respective rooms is helpful. All this we now want to put into a display. Which looks something like this:
 
 ![](https://github.com/dmorigin/se_mod_vis/blob/master/graphics/howto_lifesystem.jpg)
 
-### Schritt 1
-Wir verwenden hier ein transparentes LCD Panel. Dafür habe ich bereits eine kleine Vorlage erstellt:
-```Default_Transparent```. Alle weiteren Einstellungen hängen daher von dieser Vorlage ab. Beginnen wir mit der Überschrift:
+### Step 1
+We use a transparent LCD panel here. I have already created a small template for this:
+```Default_Transparent```. All further settings therefore depend on this template. Let's start with the headline:
 ```
 graphic:text
 position:0.5,0.04:r
@@ -12,10 +12,10 @@ size:1.0,0.08:r
 alignment:c
 text:Life System
 ```
-Wir platzieren den Titel am oberen Rand, mittig. Die Position wird dabei auf der X-Achse auf 0.5 gestellt. Was exakt der Mitte auf dieser Achse entspricht. Die Ausrichtung der Schrift wird passend dazu auf ```c``` oder auch ```center``` gestellt. Somit ist unser Titel schön mittig ausgerichtet.
+We place the title at the top, in the middle. The position is set to 0.5 on the X axis. Which corresponds exactly to the center on this axis. The alignment of the title is set to ```c``` or also ```center```. Thus our title is nicely centered.
 
-### Schritt 2
-Schritt zwei ist die Anzeige des verfügbaren Sauerstoffs. Dazu überwachen wir die Sauerstofftanks. Die Anzeige selbst erfolgt über eine Fortschrittsanzeige die wir vertikal ausrichten.
+### Step 2
+Step two is to display the available oxygen. To do this, we monitor the oxygen tanks. The display itself is done by a progress indicator which we align vertically.
 ```
 # Oxygen capacity
 graphic:bar:capacity
@@ -36,10 +36,10 @@ size:0.1,0.1:r
 icon:IconOxygen
 color:0,88,151
 ```
-Als erstes wird die Fortschrittsanzeige erstellt. Als Schnittstelle wählen wir ```capacity```. Da wir den aktuellen Füllgrad haben wollen. Zu prüfen sind die Sauerstofftanks. Daher wählen wir hier für die Konfiguration ```check``` den Wert ```oxygen```. Weitere Angaben sind nicht nötig. Als nächstes wird nur noch das Aussehen der Grafik bestimmt. Als nächstes positionieren wir unter der Fortschrittsanzeige noch ein Symbol, damit wir auch Wissen was hier angezeigt werden soll. Dabei ist das Symbol ```IconOxygen``` Teil der verfügbaren Symbole die mit SE mitgeliefert werden.
+First the progress bar is created. As interface we choose ```capacity```. Since we want to have the current fill level. We have to check the oxygen tanks. Therefore we choose here for the configuration ```check``` the value ```oxygen```. Further specifications are not necessary. The next step is to determine only the appearance of the graphic. Next we position under the progress bar still another symbol, so that we also know what is to be indicated here. The symbol ```IconOxygen``` is part of the available symbols that come with SE.
 
-### Schritt 3
-Als nächstes kommt die Anzeige für die verfügbare Menge an Eis. Ich möchte dabei nur die Menge an Eis haben, welche sich auch in den Generatoren befindet. Daher wird hier selektiert.
+### Step 3
+Next comes the display for the available amount of ice. I only want to have the amount of ice that is in the generators. Therefore the selection is made here.
 ```
 # Ice capacity
 graphic:bar:capacity
@@ -60,12 +60,12 @@ size:0.1,0.1:r
 icon:MyObjectBuilder_Ore/Ice
 color:0,88,151
 ```
-Die Darstellung erfolgt ebenfalls über eine Fortschrittsanzeige. Eis wird in SE als Gegenstand behandelt, welcher sich in einem Inventar befindet. Deswegen verfügen Generatoren über ein Inventar. Sie ziehen das Eis aus einem Container und schieben es in ihr eigenes Inventar. Von wo aus es dann verarbeitet wird. Daher verwenden wir als Datensammler auch ```inventory```. Im Beispiel sind alle Komponenten die damit zusammen hängen in der Gruppe ```[FSP-301] H2O Systems``` zusammengefasst. Zusätzlich setzen wir noch den Filter ```ice```. Dies sorgt dafür dass alle Inventare die kein Eis beherbergen können aussortiert werden.
+A progress bar is also used to display the results. Ice is treated in SE as an item that is in an inventory. Therefore generators have an inventory. They pull the ice from a container and push it into their own inventory. From where it is then processed. Therefore we use ```inventory``` as a data collector. In the example, all components related to this are grouped together in the ```[FSP-301] H2O Systems```. Additionally we set the filter ```ice```. This ensures that all inventories that do not contain ice are sorted out.
 
-Zu guter letzt kommt noch ein Symbol unter die Fortschrittsanzeige. In diesem Fall gibt es für das Symbol jedoch kein explizites Symbol mit einem Namen wie in Schritt zwei. Wir müssen das Symbol für Eis direkt angeben. Daher ist hier die Angabe ```MyObjectBuilder_Ore/Ice```. In meinem verwendeten Spielstand sind die ganzen Symbole für die verfügbaren Gegenstände zugreifbar. Es kann sein, dass dies bei euch nicht funktioniert. In diesem Fall müsstet ihr es durch z.B. einen Text ersetzen.
+Last but not least there is a symbol below the progress bar. In this case there is no explicit symbol with a name like in step two. We have to specify the symbol for ice directly. Therefore, here is the specification ```MyObjectBuilder_Ore/Ice```. In my used savegame, all symbols are accessible for the available items. It may be that this does not work for you. In this case you would have to replace it with e.g. a text.
 
-### Schritt 4
-Als nächstes möchte ich noch eine kleine Anzeige über die Generatoren und die Menge an Eis in Zahlen haben. Und dies sieht wie folgt aus.
+### Step 4
+Next, I would like to have a small display about the generators and the amount of ice in numbers. And this looks like this.
 ```
 # Some text informations
 graphic:text:on
@@ -85,10 +85,10 @@ text:Generators
 text:Online
 text:Ice Amount
 ```
-Für eine Textanzeige müssen wir die Grafik ```text``` verwenden. Diese hat eine kleine Besonderheit. Denn sie unterstützt Variablen. Eine Variable wird mit dem Prozentzeichen '%' eingeklammert. Welche Variablen verfügbar sind, hängt vom jeweiligen Datensammler ab, den ihr gewählt habt. Hier wird die Anzeige in drei Zeilen angegeben, mit einer festen Schriftgröße. D.h. wir verwenden hier nicht die ```size``` Konfiguration. An dieser Stelle möchte ich euch auf die Ausrichtung des Textes aufmerksam machen. In der ersten Zeile wird die Variable ```%blockcount%``` verwendet. Diese ist eine allgemeine Variable und daher immer verfügbar. Sie speichert wie viele Blöcke gefunden werden. Ich nutze dabei als Filter das Inventar wie in Schritt drei. Dies hat keinen Einfluss auf die Leistung. Da Datensammler gleichen Typs und gleicher Einstellung nicht mehrfach erzeugt werden. Die zweite Variable ist ```%on%```. Sie speichert wie viele Generatoren gerade eingeschaltet sind. Und zu guter letzt die dritte Variable. In ```%currentitems%``` wird abgelegt wie viele Gegenstände sich in den Inventaren befinden. Daher ist die Angabe ```ice``` bei der Konfiguration wichtig. Da sie nicht nur als Filter für die verfügbaren Inventare fungiert, sondern zeitgleich auch einen Filter setzt für die Gegenstände welche man überwachen möchte.
+For a text display we have to use the graphic ```text```. This has a little special feature. Because it supports variables. A variable is bracketed with the percentage sign '%'. Which variables are available depends on the data collector you have chosen. Here the display is shown in three lines, with a fixed font size. This means that we do not use the ```size``` configuration here. At this point I would like to draw your attention to the alignment of the text. In the first line the variable ```%blockcount%``` is used. This is a general variable and therefore always available. It stores how many blocks are found. I use the inventory as filter like in step three. This has no effect on performance. Because data collectors of the same type and the same setting are not created multiple times. The second variable is ```%on%```. It stores how many generators are currently online. And finally the third variable. In ```%currentitems%`` it stores how many items are in the inventories. Therefore the ```ice``` is important for the configuration. Because it not only acts as a filter for the available inventories, but also sets a filter for the items you want to monitor.
 
-### Schritt 5
-Im letzten Schritt geht es um die Lüfter. Ich hätte gern eine Anzeige über den Status der Lüfter. Denn sie liefern einem den Hinweis ob ein Raum belüftet werden kann, oder nicht. Und wenn ja, wie ist der Stand der Belüftung. Die Anzeige erfolgt hier in Prozent.
+### Step 5
+The last step is about the fans. I'd like a readout on the status of the fans. Because they tell you whether a room can be ventilated or not. And if so, what is the status of the ventilation. The display here is in percent.
 
 ```
 # Airvent status
@@ -110,18 +110,18 @@ gradient:0.2:255,150,0
 gradient:0.4:255,255,0
 gradient:0.7:0,255,0
 ```
-Betrachtet wird hier nur die letzte der drei Grafiken. Da die anderen beiden lediglich einfache statische Elemente sind. Für die Anzeige nutzen wir hier eine Liste. Das macht uns die Sache einfacher als jeden Lüfter einzeln zu platzieren. Als Schnittstelle nehmen wir ```oxygenlevel```. Denn wir wollen den aktuellen Status über die Atmosphäre in den Räumen. Für Lüfter gibt es einen eigenen Datensammler ```airvent```. Diese wollen wir prüfen. Und wir wollen alle. Daher keine weitere Selektierung. Es reicht wenn wir eine reine Textanzeige haben. Allerdings mit einem kleinen Zusatz. Normalerweise wird immer der aktuelle Stand angezeigt sowie der Maximalwert. Das macht hier aber keinen Sinn. Es reicht wenn wir nur den aktuellen Wert sehen. Da der Maximalwert immer 100% ist. Daher gibt es hier den Zusatz ```minvalue``` (Sieht Hinweis!).
+Only the last of the three graphics is considered here. Since the other two are only simple static elements. For the display we use a list here. This makes things easier for us than placing each fan separately. As interface we take ```oxygenlevel```. Because we want the current status about the atmosphere in the rooms. For fans there is a separate data collector ```airvent```. We want to check this. And we want them all. Therefore no further selection. It is enough if we have a pure text display. However with a small addition. Normally always the current status and the maximum value is displayed. But this makes no sense here. It is enough if we only see the current value. Because the maximum value is always 100%. Therefore, there is the addition ```minvalue``` here (See note!).
 
-Die Anzahl an Zeilen, welche Zeitgleich sichtbar sind wird auf 12 gesetzt und der Abstand zwischen den Zeilen auf 2. Man kann diese Angabe auch weglassen. Ich habe mich allerdings dazu entschieden, da mann dann auch das Scrollen gleich auf 12 Zeilen einstellen kann.
+The number of lines which are visible at the same time is set to 12 and the distance between the lines to 2. You can also omit this specification. But I decided to do so, because then you can also set the scrolling to 12 lines.
 
 ***
-**Hinweis:**
-Die Angabe _minvalue_ ist irreführend und wird zukünftig durch _currentvalue_ ersetzt.
+**Note:**
+The specification _minvalue_ is misleading and will be replaced by _currentvalue_ in the future.
 ***
 
-### Die Vollständige Konfiguration
+### The full configuration
 
-Im folgenden die komplette Konfiguration aus dem Custom Data Block meines transparenten Bildschirmes. Dieser Bildschirm befindet sich auf eines meiner Schiffe der DMO Vegas FSP-301. Ich habe es mir zu eigen gemacht, die Gruppen entsprechend zu benennen. Daher fangen bei mir alle Gruppennamen mit ```[FSP-301]``` an.
+The following is the complete configuration from the custom data block of my transparent screen. This screen is located on one of my ships, the DMO Vega FSP-301, and I have made it my own to name the groups accordingly. Therefore all group names start with ```[FSP-301]```.
 
 ```
 display:0
