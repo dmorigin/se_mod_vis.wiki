@@ -30,12 +30,12 @@ The [Templates](https://github.com/dmorigin/se_mod_vis/wiki/Templates) are curre
 
 ### Console
 ```
-Syntax: console:name
+Syntax: console:name:index
 
-name: string
+name : string
+index: integer
 ```
-
-This configuration allows you to redirect this output on the console to another screen. The name of the block to be used for the new output is expected as parameter.
+This configuration allows you to redirect this output on the console to another screen. The name of the block to be used for the new output is expected as parameter. The second parameter specifies the index of the respective LCD panel. The default value is 0 (NULL).
 
 ***
 
