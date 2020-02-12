@@ -12,6 +12,11 @@ The information is given in pixels with the coordinates: x,y
 ***
 
 **Note:**
+At Version 0.40 it is possible to fix the visible size over the system configuration. At this point I startet to fix the SE Blocks, if it is needed inside the code. If you use some LCD Mods you can use this system to fix the size himself. See the [documentation](https://github.com/dmorigin/se_mod_vis/wiki/).
+
+***
+
+**Note:**
 The flight seat is rather small in scale and is not 100% correctly aligned. The texture size is 512x128. But the height of the viewing area is exactly 113 pixels high.
 
 ***
