@@ -33,7 +33,19 @@ Syntax: console:name
 
 name: string
 ```
-
 Mit Hilfe dieser Konfiguration können dies Ausgaben auf der Konsole zu einem anderen Bildschirm umgeleitet werden. Als Parameter wird der Name desjenigen Blocks erwartet der für die neue Ausgabe genutzt werden soll.
+
+***
+
+### Korrektur des Sichtbaren Bereichs
+```
+Syntax: rtfixsize:typeid:index:size
+Note  : Verfügbar ab v0.40
+
+typeid : string
+index  : integer
+size   : vec2
+```
+Mit Hilfe dieser Konfiguration ist es möglich den sichtbaren Bereich eines LCD Panels zu korrigieren. Der erste Parameter typeid gibt dabei die ID des Blocks an. Die ID besteht dabei aus zwei Teilen. Der erste Teil ist die Hauptgruppe und lautet in etwa so: ```MyObjectBuilder_TextPanel/```. Der zweite Teil ist die Untergruppe und beschreibt dabei den spezifischen Block. Z.B. ```LargeBlockCorner_LCD_1``` oder ```SmallBlockCorner_LCD_1```. Für die Adressierung eines spezifischen Blocks ist die Angabe beider ID's nötig. Im Beispiel also z.B. ```MyObjectBuilder_TextPanel/LargeBlockCorner_LCD_1``` oder ```MyObjectBuilder_TextPanel/SmallBlockCorner_LCD_1``` . Der zweite Parameter index gibt die ID des jeweiligen LCD Panels an. In der Regel ist dieser Wert 0 (NULL). Blöcke wie z.B. ein Cockpit verfügen jedoch über mehrere LCD Panels. Diese werden beginnend mit 0 (NULL) durchnummeriert. Der letzte Parameter gibt dann die Größe des sichtbaren Bereichs an. Es ist ein Vektor mit 2 Skalaren.
 
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Systemkonfiguration
