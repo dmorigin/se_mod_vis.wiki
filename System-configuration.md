@@ -37,4 +37,16 @@ name: string
 
 This configuration allows you to redirect this output on the console to another screen. The name of the block to be used for the new output is expected as parameter.
 
+***
+
+### Fix visible area
+```
+Syntax: rtfixsize:typeid:index:size
+
+typeid : string
+index  : integer
+size   : vec2
+```
+With this configuration it is possible to correct the visible area of an LCD panel. The first parameter typeid specifies the ID of the block. The ID consists of two parts. The first part is the main group and is something like this: ```MyObjectBuilder_TextPanel/```. The second part is the subgroup and describes the specific block. For example: ```LargeBlockCorner_LCD_1``` or ```SmallBlockCorner_LCD_1```. To address a specific block, both IDs must be specified. In the example e.g. ```MyObjectBuilder_TextPanel/LargeBlockCorner_LCD_1``` or ```MyObjectBuilder_TextPanel/SmallBlockCorner_LCD_1``` . The second parameter index specifies the ID of the respective LCD panel. Usually this value is 0 (NULL). However, blocks such as a cockpit have several LCD panels. These are numbered starting with 0 (NULL). The last parameter then indicates the size of the visible area. It is a vector with 2 scalars.
+
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) > System configuration
