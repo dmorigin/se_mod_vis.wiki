@@ -133,6 +133,19 @@ This configuration determines which data collector the graphic should use for th
 
 The configuration can contain further values. These are dependent on the respective data collector.
 
+### Definition of data collection for connected grids
+```
+Syntax: checkremote:name:connector:blockname:group:(optional values)+
+Note  : Available at 0.40
+
+name     : string
+connector: string
+blockname: string
+group    : bool
+```
+This configuration works exactly the same as the ```check``` configuration. With one small difference. All other specifications refer to the grid which is connected via the ship connector. The parameter ```connector``` can be used to specify the name of the connector to be monitored. As soon as a grid connects to or disconnects from this connector, the data collector is rebuilt to adapt to the changes. In this way, blocks in another grid can be monitored specifically.
+This can be useful, for example, if you dock a spaceship at your home base at a connector and want to display e.g. the amount of fuel directly at the dock. Normally you would either have to attach a screen to the outside of the spaceship or go inside the spaceship.
+
 ### Set visibility
 ```
 Syntax : visibility:operator:threshold
