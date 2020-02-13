@@ -37,12 +37,15 @@ Syntax : text:visible:style
 Default: true:normal
 
 visible: bool
-style : normal|onlyname|minvalue
+style : normal|onlyname|currentvalue
 ```
 Determines how and whether the text of a line should be displayed. If the parameter "visible" is set to "true", a text is displayed. Otherwise not. If the text is displayed, you can define what should be displayed. The following values are possible for the parameter "style":
 * **normal**: Is also the default value. Shows the name of the entry, together with the current value and the maximum value.
 * **onlyname**: Only the name of the entry is displayed.
-* **minvalue**: In addition to the name of the entry, the current value of the entry is displayed. But not its maximum value.
+* **currentvalue**: In addition to the name of the entry, the current value of the entry is displayed. But not its maximum value.
+
+**Note**
+The value _minvalue_ for the parameter _style_ is replaced by the new value _currentvalue_.
 
 ### Display symbols
 ```
