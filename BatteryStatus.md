@@ -32,7 +32,7 @@ gradient:0.2:0,255,0
 graphic:icon
 position:0.5,0.14:r
 size:1.0,0.01:r
-icon:Delimiter
+icon:SquareSimple
 
 graphic:battery
 position:0.5,0.575:r
