@@ -65,15 +65,6 @@ The threshold value can also be negative. Some data collectors can also provide 
 
 Each graphic comes with a set of basic configurations. These are examined in more detail here. Any further configuration options or modifications will be discussed later for each graphic.
 
-### Z Position
-```
-Syntax : zposition:value
-Default: 0
-
-value: int
-```
-The Z position is a special specification. In a graphical representation in the 2D area, graphics overlap. Which graphic is overlaid by which is determined by a value. This is the Z position. This value can be used to change the order in which the graphics are displayed. The value 0 is the rearmost element and the highest value the frontmost. Graphics of the same Z position are displayed in the order in which they are configured.
-
 ### Position
 ```
 Syntax : position:coord:type
