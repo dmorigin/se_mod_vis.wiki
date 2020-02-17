@@ -1,11 +1,11 @@
-Dies ist eine Beispielkonfiguration welche mit Kolben und Verbindern arbeitet. Die Konfiguration zeigt den Status der Kolben mit Symbolen und Fortschrittsbalken an. Die Verbinder werden mit ausgefüllten Kreisen dargestellt, welche die Farben entsprechend ihres Status ändern. Die Konfiguration wurde vom Benutzer [eFFecX](https://steamcommunity.com/id/effecxgaming) erstellt. Ich möchte mich an dieser Stelle herzlich für die Bereitstellung bedanken :)
+This is a sample configuration which works with pistons and connectors. The configuration shows the status of the pistons with icons and progress bars. The connectors are displayed with filled circles, which change color according to their status. The configuration was created by the user [eFFecX](https://steamcommunity.com/id/effecxgaming). I would like to take this opportunity to thank eFFecX for providing it :)
 
-Und so sieht das ganze dann aus
+And this is how it looks like
 ![](https://steamuserimages-a.akamaihd.net/ugc/770615928461542871/C08FB8A0FD6361CC1EB27388A37C80490F88B467/)
 
-#### Ein Beispiel für die Steuerung der Sichtbarkeit
+#### An example of visibility control
 
-Es wird neben Symbolen und Fortschrittsbalken auch mit der [Sichtbarkeit](https://github.com/dmorigin/se_mod_vis/wiki/Graphics#set-visibility) gearbeitet. Daher möchte ich zuerst darauf eingehen.
+Besides symbols and progress bars, the [visibility](https://github.com/dmorigin/se_mod_vis/wiki/Graphics#set-visibility) is also used. Therefore I would like to discuss this first.
 
 ```
 graphic:icon:position
@@ -16,11 +16,11 @@ position:0.21,0.22:r
 size:0.37,0.2:r
 icon:SquareHollow
 ```
-Hier wird ein Symbol gesetzt. Geprüft wird der [Kolben](https://github.com/dmorigin/se_mod_vis/wiki/Data-collectors#pistons) mit dem Namen ```Piston Medium Port 1```. Das Symbol soll nur angezeigt werden, wenn er voll ausgefahren ist. Bewerkstelligt wird dies durch die Zeile ```visibility:>=:0.98```. Mit Hilfe der Konfiguration ```visibility``` kann generell die Sichtbarkeit gesteuert werden. In diesem Fall wird das Symbol nur dann angezeigt, wenn der Indikator (welcher den Status des Kolben angibt) einen Wert größer oder gleich 0.98 hat. Es ist ratsam nicht direkt den Wert 1.0 anzugeben. Der Grund liegt darin dass bei der Berechnung von Fließkommazahlen eine Ungenauigkeit auftreten kann. Wodurch es vorkommen kann, dass der Wert 1.0 nicht erreicht werden kann. Der Indikator für die Schnittstelle ```position``` besagt dass wenn der Wert 0 (NULL) beträgt der Kolben komplett eingefahren ist. Wenn der Indikator den Wert 1.0 hat, ist er vollständig ausgefahren.
+A symbol is set here. The [piston](https://github.com/dmorigin/se_mod_vis/wiki/Data-collectors#pistons) with the name ```Piston Medium Port 1``` is checked. The symbol should only be displayed when it is fully extended. This is done by the line ```visibility:>=:0.98```. With the help of the configuration ```visibility``` you can generally control the visibility. In this case the symbol is only displayed if the indicator (which indicates the status of the piston) has a value greater than or equal to 0.98. It is advisable not to specify the value 1.0 directly. The reason is that an inaccuracy can occur when calculating floating point numbers. It can happen that the value 1.0 cannot be reached. The indicator for the interface ```position``` says that if the value is 0 (NULL) the piston is completely retracted. If the indicator has the value 1.0, the piston is fully extended.
 
-#### Der Status für die Verbinder
+#### The status for the connectors
 
-Das Script erlaubt es ebenfalls den Status der Verbinder zu prüfen. Im folgenden Beispiel wird der Status eines [Verbinders](https://github.com/dmorigin/se_mod_vis/wiki/Data-collectors#connector) mit Hilfe eines Kreises dargestellt.
+The script also allows to check the status of the connectors. In the following example the status of a [connector](https://github.com/dmorigin/se_mod_vis/wiki/Data-collectors#connector) is shown with the help of a circle.
 
 ```
 graphic:icon:status
@@ -32,12 +32,11 @@ gradient:0:255,0,0
 gradient:0.5:255,255,0
 gradient:1:0,255,0
 ```
-Dieses Beispiel zeigt wie mit Hilfe der Schnittstelle ```status``` und dem Farbverlauf der Status eines Verbinders angezeigt werden kann. Geprüft wird der Verbinder mit dem Namen ```Connector 1-M```. Die Schnittstelle besagt dass ein Verbinder nicht verbunden werden kann, wenn der Indikator den Wert 0.0 hat. Wenn eine Verbindung möglich ist, aber nicht vollzogen wurde, ist der Wert 0.5. Ist der Verbinder mit einem anderen Verbinder verbunden, so hat er den Wert 1.0. Diese Werte werden anhand des Status vom Script direkt gesetzt. Über den Farbverlauf kann nun der Status mit Farben angezeigt werden.
+This example shows how the status of a connector can be displayed using the ```status``` interface and the color gradient. The connector with the name ```Connector 1-M``` is checked. The interface says that a connector cannot be connected if the indicator has the value 0.0. If a connection is possible, but has not been completed, the value is 0.5. If the connector is connected to another connector, it has the value 1.0. These values are set directly by the script based on the status. The status can now be displayed with colors using the gradient.
 
+#### Use of variables
 
-#### Nutzung von Variablen
-
-Manchmal ist nicht 100% klar welche Werte wie gesetzt werden. Da hilft es sich die Werte direkt anzeigen zu lassen. Dies kann mit Hilfe von [Variablen](https://github.com/dmorigin/se_mod_vis/wiki/Graphic-Text#variables) bewerkstelligt werden.
+Sometimes it is not 100% clear which values are set how. It helps to display the values directly. This can be done with the help of [variables](https://github.com/dmorigin/se_mod_vis/wiki/Graphic-Text#variables).
 
 ```
 graphic:text
@@ -47,11 +46,11 @@ size:0.7,0.1:r
 alignment:left
 text:%ratiopos%
 ```
-In diesem Beispiel wird gezeigt wie ein Wert angezeigt werden kann. Variablen können nur von der Grafik [Text](https://github.com/dmorigin/se_mod_vis/wiki/Graphic-Text) angezeigt werden. Damit dies geschehen kann, braucht man einen Datensammler. Hier wird der [Kolben](https://github.com/dmorigin/se_mod_vis/wiki/Data-collectors#pistons) mit dem Namen ```Large Port Piston 2.1``` geprüft. Dieser setzt einige Variablen. Welche möglich sind ist der Beschreibung des jeweiligen Datensammlers zu entnehmen. In diesem Fall wird unter anderem die Variable ```%ratiopos%``` gesetzt. Sie speichert einen Wert zwischen 0.0 und 1.0. Welcher als Prozentwert angegeben wird. Die Ausgabe erfolgt mit der Zeile ```text:%ratiopos%```. Die Konfiguration ```text``` erlaubt die Angabe von Variablen. Variablen werden mit dem Prozentzeichen '%' umklammert.
+This example shows how a value can be displayed. Variables can only be displayed by the graphic [text](https://github.com/dmorigin/se_mod_vis/wiki/Graphic-Text). To do this, you need a data collector. Here the [piston](https://github.com/dmorigin/se_mod_vis/wiki/Data-collectors#pistons) with the name ```Large Port Piston 2.1``` is checked. This sets some variables. Which variables are possible can be found in the description of the respective data collector. In this case the variable ```%ratiopos%``` is set. It stores a value between 0.0 and 1.0, which is given as a percentage value. The output is done with the line ```text:%ratiopos%```. The configuration ```text``` allows the specification of variables. Variables are enclosed in brackets with the percentage sign '%'.
 
-### Die vollständige Konfiguration
+### The complete configuration
 
-Und nun die vollständige Konfiguration eines LCD Panels welche den obigen Screenshot generiert. Bei der Übernahme ist zu beachten, dass wenn ihr die Namen für eure Blöcke entsprechend anpasst.
+And now the complete configuration of an LCD panel which generates the screenshot above. Please note that if you change the names for your blocks accordingly.
 
 ```
 display:0
