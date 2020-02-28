@@ -124,7 +124,7 @@ Variablen:
 * **currentoutput**: Gibt in Watt an wie viel derzeit abgegeben wird.
 * **maxfuel**: Nur verfügbar mit **generator** und **reactor**! Gibt die maximale Menge des gelagerten Treibstoffes an.
 * **currentfuel**: Nur verfügbar mit **generator** und **reactor**! Gibt den aktuellen Menge des gelagerten Treibstoffes an.
-* **fuelration**: Nur verfügbar mit **generator** und **reactor**! Gibt in Prozent die Treibstoffmenge an.
+* **fuelratio**: Nur verfügbar mit **generator** und **reactor**! Gibt in Prozent die Treibstoffmenge an.
 
 ***
 ### Batterien
