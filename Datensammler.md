@@ -67,7 +67,7 @@ Neben der obigen Schnittstelle gibt es auch noch eine zweite Methode für den Zu
 * **on**: Gibt die Anzahl der funktionsbereiten und eingeschalteten Blöcke aus.
 * **off**: Gibt die Anzahl an Blöcken aus die weder funktionsbereit noch eingeschaltet sind.
 * **onratio**: Gibt in Prozent an, wie viele Blöcke funktionsbereit und eingeschaltet sind.
-* **offration**: Gibt in Prozent an, welche Blöcke weder funktionsbereit noch eingeschaltet sind.
+* **offratio**: Gibt in Prozent an, welche Blöcke weder funktionsbereit noch eingeschaltet sind.
 
 ## Die Datensammeler
 
