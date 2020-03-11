@@ -50,4 +50,16 @@ position: vec2
 ```
 Mit Hilfe dieser Konfiguration ist es möglich den sichtbaren Bereich eines LCD Panels zu korrigieren. Der erste Parameter typeid gibt dabei die ID des Blocks an. Die ID besteht dabei aus zwei Teilen. Der erste Teil ist die Hauptgruppe und lautet in etwa so: ```MyObjectBuilder_TextPanel/```. Der zweite Teil ist die Untergruppe und beschreibt dabei den spezifischen Block. Z.B. ```LargeBlockCorner_LCD_1``` oder ```SmallBlockCorner_LCD_1```. Für die Adressierung eines spezifischen Blocks ist die Angabe beider ID's nötig. Im Beispiel also z.B. ```MyObjectBuilder_TextPanel/LargeBlockCorner_LCD_1``` oder ```MyObjectBuilder_TextPanel/SmallBlockCorner_LCD_1``` . Der zweite Parameter index gibt die ID des jeweiligen LCD Panels an. In der Regel ist dieser Wert 0 (NULL). Blöcke wie z.B. ein Cockpit verfügen jedoch über mehrere LCD Panels. Diese werden beginnend mit 0 (NULL) durchnummeriert. Der dritte Parameter gibt die Größe des sichtbaren Bereichs an. Es ist ein Vektor mit 2 Skalaren. Mit dem letzten Parameter wird die Position des sichtbaren Bereichs angelegt. Dieser Parameter kann auch weggelassen werden. In diesem Fall wird er auf den Wert 0,0 gesetzt. Er ist nur notwendig, wenn der Bereich nicht an der oberen linken Kante beginnt.
 
+***
+### Maximale Geschwindigkeit
+```
+Syntax : maxspeed:value
+Note   : Verfügbar ab v0.42
+Default: 100
+
+value: float
+```
+
+Über diese Konfiguration kann die maximal mögliche Geschwindigkeit angegeben werden, welche Schiffe fliegen können. Der Standardwert ist 100m/s. Leider ist mir derzeit keine Möglichkeit bekannt diesen Wert automatisch zu ermitteln. Da es jedoch einige Speed Mods gibt, welche die maximale Geschwindigkeit anheben, wurde diese Konfiguration als Work around eingesetzt.
+
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Systemkonfiguration
