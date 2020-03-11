@@ -172,12 +172,15 @@ check:inventory:::component:handtool
 
 # Override the default max amount
 graphic:list:items
-check:inventory:::ore:500000:ice:1000000
+check:inventory:::ore:500000:Ore/Ice:1000000
 
 # Override the fallback for max amount
 graphic:list:items
 check:inventory:::30000:component
 ```
+
+_**Notice: **_
+Starting with version 0.42 the prefix ```MyObjectBuilder_``` is no longer necessary!
 
 Variables:
 * **maxitems**: Maximum possible number of items in total.
