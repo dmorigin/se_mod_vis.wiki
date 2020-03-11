@@ -62,4 +62,32 @@ value: float
 
 Über diese Konfiguration kann die maximal mögliche Geschwindigkeit angegeben werden, welche Schiffe fliegen können. Der Standardwert ist 100m/s. Leider ist mir derzeit keine Möglichkeit bekannt diesen Wert automatisch zu ermitteln. Da es jedoch einige Speed Mods gibt, welche die maximale Geschwindigkeit anheben, wurde diese Konfiguration als Work around eingesetzt.
 
+***
+### Maximale Anzahl eines Gegenstandes
+```
+Syntax : itemamount:item:value
+Note   : Verfügbar ab v0.42
+
+item : string
+value: int
+```
+
+Für die Anzeige eines Fortschrittsbalkens oder die Anzeige bei Listen bedarf es eines Maximalwertes. Gegenstände haben einen solchen nicht. Jedoch möchte man generell eine gewisse Menge an Material auf Lager haben. Damit dies nicht jedes mal einzeln festgelegt werden muss, gibt es einen Standardwert für diese Gegenstände, oder deren Gruppen. Mit Hilfe dieser Konfiguration kann genau dieser Standardwert verändert werden.
+
+Sofern nicht bei der ```check``` Konfiguration beim Datensammler ```inventory``` etwas anderes angegeben wurde, wird immer genau dieser Wert herangezogen.
+
+Mit dem ersten Parameter ```item``` wird der Name des jeweiligen Gegenstandes erwartet. Eine Liste möglicher Gegenstände kann [hier](https://github.com/dmorigin/se_mod_vis/wiki/Show-all-Available-Icons) eingesehen werden. Es kann sowohl ein einzelner Gegenstand angegeben werden als auch eine Gruppe. Der zweite Parameter ```value``` gibt die Menge an, welches als Maximalwert herangezogen werden soll.
+
+Einige Beispiele:
+```
+# Change Default for all Components
+itemamount:Component/:4000
+
+# Change Default for uranium
+itemamount:Ingot/Uranium:2000
+```
+
+_**Hinweis:**_
+Es ist nicht notwendig den Präfix ```MyObjectBuilder_``` anzugeben.
+
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Systemkonfiguration
