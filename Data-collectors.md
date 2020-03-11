@@ -277,9 +277,10 @@ Name : **shipcontroller**
 
 Available from version 0.42. Various information about the ship can be queried via the ship controller. If a group has been specified, the system checks if one of the controllers is occupied by a person or if it has been marked as main station. This person is then selected as reference.
 
-*Note:*
-
-Please note that this implementation is still in beta stage. Especially the calculation of the mass of the ship still has problems, because the API function does not work correctly. Also there is no possibility to query the maximum airspeed. If you use a speed mod you can set the maximum speed with this configuration.
+***
+_**Note:**_
+Please note that this implementation is still in beta stage. Especially the calculation of the mass of the ship still has problems, because the API function does not work correctly. Also there is no possibility to query the maximum airspeed. If you use a speed mod you can set the maximum speed with [this](https://github.com/dmorigin/se_mod_vis/wiki/System-configuration#maximum-speed) configuration.
+***
 
 Variables:
 * **maxspeed**: Stores the maximum speed in m/s.
