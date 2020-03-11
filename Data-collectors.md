@@ -271,4 +271,29 @@ Interfaces:
 * **extending**: Gives access to the data of the pistons if they are currently being extended.
 * **retracting**: Gives access to the data of the pistons if they are currently being retracting.
 
+***
+### Ship controller
+Name : **shipcontroller**
+
+Available from version 0.42. Various information about the ship can be queried via the ship controller. If a group has been specified, the system checks if one of the controllers is occupied by a person or if it has been marked as main station. This person is then selected as reference.
+
+*Note:*
+
+Please note that this implementation is still in beta stage. Especially the calculation of the mass of the ship still has problems, because the API function does not work correctly. Also there is no possibility to query the maximum airspeed. If you use a speed mod you can set the maximum speed with this configuration.
+
+Variables:
+* **maxspeed**: Stores the maximum speed in m/s.
+* **currentspeed**: Stores the current speed in m/s.
+* **speedratio**: Saves the current speed as a percentage.
+* **shipmass**: Saves the mass of the ship without inventory.
+* **totalmass**: Saves the mass of the ship including inventory.
+* **inventorymass**: Saves the mass of the inventory.
+* **massratio**: Stores a relative value between the mass of the ship with and without inventory.
+* **pgravity**: Stores the gravity through planets.
+* **gravity**: Stores the gravity through generator.
+
+Interfaces:
+* **speed**: Gives access to velocity readings.
+* **gravity**: Gives access to ship's weight data.
+
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) > Data collectors
