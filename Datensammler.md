@@ -277,8 +277,9 @@ Name     : **shipcontroller**
 
 Verfügbar ab Version 0.42. Über den Schiff Controller können verschiedene Informationen über das Schiff abgefragt werden. Wenn eine Gruppe angegeben wurde, wird geprüft ob einer der Controller mit einer Person besetzt ist oder als Hauptstation markiert wurde. Diese wird dann als Reference ausgewählt.
 
-```Hinweis:
-Zu beachten ist, dass diese Implementation noch im Beta Stadium ist. Insbesondere bei der Berechnung der Masse des Schiffes gibt es noch Probleme, da die API Funktion nicht fehlerfrei arbeitet. Auch gibt es keine Möglichkeit die maximale Fluggeschwindigkeit abfragen zu können. Wenn ihr einen Speed Mod benutzt könnt ihr daher die maximale Geschwindigkeit über diese Konfiguration festlegen.```
+*Hinweis:*
+
+Zu beachten ist, dass diese Implementation noch im Beta Stadium ist. Insbesondere bei der Berechnung der Masse des Schiffes gibt es noch Probleme, da die API Funktion nicht fehlerfrei arbeitet. Auch gibt es keine Möglichkeit die maximale Fluggeschwindigkeit abfragen zu können. Wenn ihr einen Speed Mod benutzt könnt ihr daher die maximale Geschwindigkeit über diese Konfiguration festlegen.
 
 Variablen:
 * **maxspeed**: Speichert die maximale Geschwindigkeit in m/s.
