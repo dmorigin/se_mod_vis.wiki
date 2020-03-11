@@ -179,7 +179,7 @@ graphic:list:items
 check:inventory:::30000:component
 ```
 
-_**Notice: **_
+_**Notice:**_
 Starting with version 0.42 the prefix ```MyObjectBuilder_``` is no longer necessary!
 
 Variables:
