@@ -63,6 +63,32 @@ value: float
 
 This configuration allows you to specify the maximum possible speed which ships can fly. The default value is 100m/s. Unfortunately I don't know of any possibility to determine this value automatically. But there are some speed mods which increase the maximum speed, so this configuration was used as a work around.
 
-Translated with www.DeepL.com/Translator (free version)
+***
+### Maximum quantity of an object
+```
+Syntax : itemamount:item:value
+Note   : Verfügbar ab v0.42
+
+item : string
+value: int
+```
+
+A maximum value is required for the display of a progress bar or the display in lists. Objects do not have such a maximum value. However, you generally want to have a certain amount of material in stock. So that this does not have to be determined individually each time, there is a default value for these objects or their groups. You can use this configuration to change exactly this default value.
+
+Unless otherwise specified in the ```check``` configuration of the data collector ```inventory```, this value is always used.
+
+With the first parameter ```item``` the name of the respective item is expected. A list of possible items can be viewed [here](https://github.com/dmorigin/se_mod_vis/wiki/Show-all-Available-Icons). You can specify a single item as well as a group. The second parameter ```value``` specifies the amount which is to be used as maximum value.
+
+Some examples:
+```
+# Change Default for all Components
+itemamount:Component/:4000
+
+# Change Default for uranium
+itemamount:Ingot/Uranium:2000
+```
+
+_**Note:**_
+It is not necessary to specify the prefix ```MyObjectBuilder_```.
 
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) > System configuration
