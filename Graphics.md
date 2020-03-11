@@ -162,6 +162,17 @@ visibility:equal:0.0
 visibility:less:0.9
 ```
 
+Starting with version 0.42 a second condition can be specified additionally. You can also specify the relationship between the two conditions. This allows a greater variation in the display. A few examples:
+```
+# Show entry if indicator is between 0.2 and 0.8
+visibility:greater:0.2:and:less:0.8
+
+# Show entry if indicator is outside 0.2 and 0.8
+visibility:less:0.2:or:greater:0.8
+```
+
+The second condition is always optional!
+
 ## Available graphics
 
 * [Test](https://github.com/dmorigin/se_mod_vis/wiki/Graphic-Test)
