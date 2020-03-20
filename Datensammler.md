@@ -34,6 +34,7 @@ Die im folgenden aufgeführten Schnittstellen Teilen sich alle Datensammler glei
 Schnittstellen:
 * **on**: Gibt an ob ein Block funktionsbereit und eingeschaltet ist. Ist er es, so ist der Indikator 1, ansonsten 0.
 * **off**: Gibt an ob ein Block weder funktionsbereit noch eingeschaltet ist. Ist er es, so ist der Indikator 1, ansonsten 0.
+* **functional**: Gibt an ob ein Block functionsfähig ist oder nicht. Ist er es, so ist der Indikator 1, ansonsten 0. Verfügbar ab v0.43b.
 
 Um das ganze noch einmal etwas zu veranschaulichen, hier noch einmal ein paar Beispiele:
 ```
@@ -68,6 +69,9 @@ Neben der obigen Schnittstelle gibt es auch noch eine zweite Methode für den Zu
 * **off**: Gibt die Anzahl an Blöcken aus die weder funktionsbereit noch eingeschaltet sind.
 * **onratio**: Gibt in Prozent an, wie viele Blöcke funktionsbereit und eingeschaltet sind.
 * **offratio**: Gibt in Prozent an, welche Blöcke weder funktionsbereit noch eingeschaltet sind.
+* **functional**: Gibt die Anzahl an Blöcken an welche functionsfähig sind. Verfügbar ab v0.43b.
+* **functionalratio**: Gibt in Prozent an, wieviele Blöcke functionsfähig sind. Verfügbar ab v0.43b.
+
 
 ## Die Datensammeler
 
