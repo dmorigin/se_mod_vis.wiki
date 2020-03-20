@@ -34,6 +34,7 @@ The interfaces listed below are shared by all data collectors equally, i.e. no m
 Interfaces:
 * **on**: Indicates whether a block is ready for operation and switched on. If it is, the indicator is 1, otherwise 0.
 * **off**: Indicates whether a block is neither ready for operation nor switched on. If it is, the indicator is 1, otherwise 0.
+* **funcational**: Specifies whether a block is functional or not. If it is, the indicator is 1, otherwise 0. Available from v0.43b.
 
 To illustrate the whole thing once again, here are a few more examples:
 ```
@@ -68,6 +69,8 @@ In addition to the above interface, there is also a second method for accessing 
 * **off**: Outputs the number of blocks that are neither functional nor switched on.
 * **onratio**: Indicates in percent how many blocks are ready for operation and switched on.
 * **offratio**: Indicates in percent which blocks are neither operational nor switched on.
+* **functional**: Specifies the number of blocks that are functional. Available from v0.43b.
+* **functionalratio**: Indicates in percent how many blocks are functional. Available from v0.43b.
 
 ## The data collectors
 
