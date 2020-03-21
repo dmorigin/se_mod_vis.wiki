@@ -1,28 +1,21 @@
 If you want to work with the VIS with absolute instead of relative coordinates, it is necessary to know how big different screens are. Therefore here are some screens that are often used, with their sizes. In each case the size is given by the size of the view, not the texture size. Because some screens only show a section of the respective texture.
 
-The information is given in pixels with the coordinates: x,y
-* Text Panel: 512x307
-* LCd Panel: 512x512
-* Wide LCD Panel: 1024x512
-* Transparent LCD: 512x512
-* Control Station: 512x307
-* Flight Seat: 512x113
-* All Cornder LCD'S: 512x512
+The simples way to find out the size of the visible area is to use the following configuration:
+```
+display:0
+
+graphic:test
+```
 
 ***
 
 **Note:**
-At Version 0.40 it is possible to fix the visible size over the system configuration. At this point I startet to fix the SE Blocks, if it is needed inside the code. If you use some LCD Mods you can use this system to fix the size himself. See the [documentation](https://github.com/dmorigin/se_mod_vis/wiki/System-configuration).
+At Version 0.40 it is possible to fix the visible size over the system configuration. If you use some LCD Mods you can use this system to fix the size himself. See the [documentation](https://github.com/dmorigin/se_mod_vis/wiki/System-configuration).
 
 ***
 
 **Note:**
 The flight seat is rather small in scale and is not 100% correctly aligned. The texture size is 512x128. But the height of the viewing area is exactly 113 pixels high.
-
-***
-
-**Note**
-All corner LCD's are set incorrectly. The size is 512x512. But this is completely wrong. The width is OK with 512, but the height does not fit at all. You cannot work with relative values here. Otherwise the display is completely wrong. Such errors can also occur with screens from Mod Packs.
 
 ***
 
