@@ -27,10 +27,11 @@ Legt den Stil der Bar fest. Der Parameter "name" gibt den Namen des Stils an. De
 tileCount    : int
 tileSpace    : float
 tileSpaceType: relative|r|absolute|a
+tileName     : string
 
-Example: style:tiles:false:20:4.0:absolute
+Example: style:tiles:false:20:4.0:absolute:SquareSimple
 ```
-Mit "tileCount" kann angegeben werden aus wie vielen Blöcken der Balken bestehen soll und mit "tileSpace" wird angegeben welchem Abstand die Blöcke zueinander einhalten sollen.
+Mit "tileCount" kann angegeben werden aus wie vielen Blöcken der Balken bestehen soll und mit "tileSpace" wird angegeben welchem Abstand die Blöcke zueinander einhalten sollen. Ab Version 0.43b kann zusätzlich mit "tileName" der Name des Sprites angegeben werden, welcher für die Anzeige der Teilstücke genutzt werden kann. Erlaubt sind alle Namen welche von SE als Sprite bereitgestellt werden.
 
 Die Liste der möglichen Stile
 * **simple**: Darstellung einer einfachen Bar mit einem Balken. Der Balken wird entweder einfarbig angegeben oder bei einem Farbverlauf linear zwischen den Schwellwerten interpoliert.
