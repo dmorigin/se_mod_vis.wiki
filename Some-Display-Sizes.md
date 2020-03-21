@@ -1,6 +1,6 @@
 If you want to work with the VIS with absolute instead of relative coordinates, it is necessary to know how big different screens are. Therefore here are some screens that are often used, with their sizes. In each case the size is given by the size of the view, not the texture size. Because some screens only show a section of the respective texture.
 
-The simples way to find out the size of the visible area is to use the [test](https://github.com/dmorigin/se_mod_vis/wiki/Graphic-Test] screen:
+The simples way to find out the size of the visible area is to use the [test](https://github.com/dmorigin/se_mod_vis/wiki/Graphic-Test) screen:
 ```
 display:0
 
