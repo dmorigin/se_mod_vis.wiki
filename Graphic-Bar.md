@@ -24,13 +24,14 @@ vertical: bool
 ```
 Defines the style of the bar. The "name" parameter specifies the name of the style. The second parameter "vertical" specifies whether the bar is aligned vertically or horizontally. For the style "tiles" there are the following additional options.
 ```
-tileCount : int
-tileSpace : float
+tileCount    : int
+tileSpace    : float
 tileSpaceType: relative|r|absolute|a
+tileName     : string
 
-Example: style:tiles:false:20:4.0:absolute
+Example: style:tiles:false:20:4.0:absolute:SquareSimple
 ```
-With "tileCount" you can specify how many blocks the bar should consist of and with "tileSpace" you can specify the distance between the blocks.
+With "tileCount" you can specify how many blocks the bar should consist of and with "tileSpace" you can specify the distance between the blocks. Starting with version 0.43b, "tileName" can be used to specify the name of the sprite, which can be used to display the sections. All names which are provided by SE as sprites are allowed.
 
 The list of possible styles
 * **simple**: Representation of a simple bar with a single bar. The bar is either displayed in a single color or, in the case of a gradient, interpolated linearly between the threshold values.
