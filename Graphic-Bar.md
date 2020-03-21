@@ -19,7 +19,7 @@ The Graphic Bar contains the following additional configuration options in addit
 Syntax : style:name:vertical:(options)+
 Default: simple:true
 
-name : string
+name    : string
 vertical: bool
 ```
 Defines the style of the bar. The "name" parameter specifies the name of the style. The second parameter "vertical" specifies whether the bar is aligned vertically or horizontally. For the style "tiles" there are the following additional options.
@@ -43,8 +43,8 @@ The list of possible styles
 Syntax : border:size:sizeType:color
 Default: 0.0:relative:179,237,255
 
-size : float
-color : color
+size    : float
+color   : color
 sizeType: relative|r|absolute|a
 ```
 Defines the size of the border. If the border has a size value of 0, no border is displayed.
