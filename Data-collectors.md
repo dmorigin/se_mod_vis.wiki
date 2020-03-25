@@ -71,6 +71,7 @@ In addition to the above interface, there is also a second method for accessing 
 * **offratio**: Indicates in percent which blocks are neither operational nor switched on.
 * **functional**: Specifies the number of blocks that are functional. Available from v0.43b.
 * **functionalratio**: Indicates in percent how many blocks are functional. Available from v0.43b.
+* **gridname**: Returns the custom name of the reference grid. Available from 0.43d.
 
 ## The data collectors
 
