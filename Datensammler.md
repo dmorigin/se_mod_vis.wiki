@@ -71,6 +71,7 @@ Neben der obigen Schnittstelle gibt es auch noch eine zweite Methode für den Zu
 * **offratio**: Gibt in Prozent an, welche Blöcke weder funktionsbereit noch eingeschaltet sind.
 * **functional**: Gibt die Anzahl an Blöcken an welche functionsfähig sind. Verfügbar ab v0.43b.
 * **functionalratio**: Gibt in Prozent an, wieviele Blöcke functionsfähig sind. Verfügbar ab v0.43b.
+* **gridname**: Gibt den Benutzerdefinierten Namen des Referenz Grid. Verfügbar ab v0.43d.
 
 
 ## Die Datensammeler
