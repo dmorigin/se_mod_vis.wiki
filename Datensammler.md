@@ -305,4 +305,61 @@ Schnittstellen:
 * **speed**: Gibt Zugriff auf die Geschwindigkeitswerte.
 * **mass**: Gibt Zugriff auf die Gewichtsdaten des Schiffes.
 
+***
+### Triebwerke
+Name     : **thruster**
+
+Der Datensammler ist ab Version 0.44 verfügbar. Mit ihm kann der Status der Triebwerke abgefragt werden. Wenn mehrere Triebwerke aufgelistet werden, wird der Schub immer als Summe aufgeführt. Dies gilt für den Aktuellen Schub als auch den Maximalen. Zu beachten ist dass Ionen Triebwerke innerhalb einer Atmosphäre nur eingeschränkt funktionieren. Daher wird immer nur der Effektive Schub genommen. Dies gilt nicht, wenn die automatische Schubkontrolle überschrieben wurde.
+
+Um die jeweiligen Triebwerke einfacher selektieren zu können gibt es mehrere Filter die der Konfiguration ```check``` mitgegeben werden können. Damit diese Filter jedoch funktionieren, ist eine Referenz notwendig. Daher kann der Name eines Cockpits angegeben werden. Wird kein Cockpit angegeben wird automatisch nach dem Hauptcockpit gesucht. Ist auch dieses nicht vorhanden, wird jenes Cockpit verwendet, welches derzeit unter Kontrolle eines Spielers ist.
+
+Es wird empfohlen entweder ein Hauptcockpit fest zu legen oder aber den Namen eines Cockpits anzugeben. Die Suche nach dem entsprechenden Cockpit erfolgt in der Konstruktion des Datensammlers. Welches in der Regel nur alle 30sec statt findet. Anhand dieses Cockpits wird festgelegt wo beim Schiff vorne und wo hinten ist.
+
+```
+Syntax: check:name:blockname:group:reference(optional):filter+
+
+name     : string
+blockname: string
+group    : bool
+reference: string
+filter   : lift|lower|break|accelerate|left|right|ion|atmos|hydrogen
+```
+
+Der Parameter ```reference``` ist optional und kann alternativ für die Festlegung eines Hauptcockpits genutzt werden. Der Name des Cockpits wird, wenn genutzt, immer als erster zusätzlicher Parameter erwartet. Danach folgen die Filter. Die Filter unterteilen sich in zwei Kategorien. Zum ersten die Art des Triebwerks ```ion, atmos, hydrogen```. Die zweite Kategorie beschreibt die Richtung in die die Triebwerke das Schiff bewegen ```lift|lower|break|accelerate|left|right```. *Nicht* jedoch in die Richtung in die sie schauen.
+
+Beispiele:
+```
+# All Thrusters with named cockpit
+graphic:bar:thrust
+check:::Main Cockpit
+
+# Select only break thrusters with named cockpit
+graphic:icon:on
+check:::Main Cockpit:break
+
+# Select only break thrusters using active main cockpit
+graphic:icon:on
+check:::break
+
+# Select only thrusters for lift off
+graphic:icon:on
+check:::Main Cockpit:lift:hydrogen:atmos
+
+# Select all ion thrusters
+graphic:icon:on
+check:::ion
+```
+
+Variablen:
+* **currentthrust**: Gibt in Newton den aktuellen Schub an.
+* **maxthrust**: Gibt in Newton den maximalen Schub an.
+* **thrustrate**: Gibt in Prozent den aktuellen Schub an.
+* **currentoverride**: Gibt in Newton den aktuell manuellen Schub an.
+* **maxoverride**: Gibt in Newton den maximalen manuellen Schub an.
+* **overriderate**: Gibt in Prozent den aktuellen manuellen Schub an.
+
+Schnittstellen:
+* **thrust**: Erlaubt Zugriff auf die automatische Schubkontrolle.
+* **override**: Erlaubt Zugriff auf die Manuelle Schubkontrolle.
+
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Datensammler
