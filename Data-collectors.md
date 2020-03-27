@@ -304,4 +304,61 @@ Interfaces:
 * **speed**: Gives access to velocity readings.
 * **gravity**: Gives access to ship's weight data.
 
+***
+### Thrusters
+Name     : **thruster**
+
+The data collector is available from version 0.44. With it the status of the engines can be queried. If several engines are listed, the thrust is always listed as a sum. This applies to the current thrust as well as the maximum. Please note that ion engines within an atmosphere are limited. Therefore only the Effective Thrust is taken. This does not apply if the automatic thrust control is overwritten.
+
+To make the selection of the engines easier there are several filters which can be added to the configuration ```check```. But for these filters to work, a reference is necessary. Therefore the name of a cockpit can be specified. If no cockpit is specified, the main cockpit is searched automatically. If no cockpit is available, the cockpit which is currently under control of a player will be used.
+
+It is recommended to either specify a main cockpit or to enter the name of a cockpit. The search for the corresponding cockpit is done in the construction of the data collector. Which usually takes place only every 30sec. This cockpit is used to determine where the front and back of the ship is.
+
+```
+Syntax: check:name:blockname:group:reference(optional):filter+
+
+name     : string
+blockname: string
+group    : bool
+reference: string
+filter   : lift|lower|break|accelerate|left|right|ion|atmos|hydrogen
+```
+
+The parameter ```reference``` is optional and can alternatively be used to define a main cockpit. The name of the cockpit, if used, is always expected as the first additional parameter. After that the filters follow. The filters are divided into two categories. First the type of engine ```ion,atmos,hydrogen```. The second category describes the direction in which the engines move the ship ```lift,lower,break,accelerate,left,right```. *Not* but in the direction they are looking.
+
+Examples:
+```
+# All Thrusters with named cockpit
+graphic:bar:thrust
+check:::Main Cockpit
+
+# Select only break thrusters with named cockpit
+graphic:icon:on
+check:::Main Cockpit:break
+
+# Select only break thrusters using active main cockpit
+graphic:icon:on
+check:::break
+
+# Select only thrusters for lift off
+graphic:icon:on
+check:::Main Cockpit:lift:hydrogen:atmos
+
+# Select all ion thrusters
+graphic:icon:on
+check:::ion
+```
+
+Variables:
+* **currentthrust** Specifies the current thrust in Newton.
+* **maxthrust**: Specifies the maximum thrust in Newton.
+* **thrustrustrate**: Specifies the current thrust in percent.
+* **currentoverride**: Specifies the current manual thrust in Newton.
+* **maxoverride**: Specifies the maximum manual thrust in Newton.
+* **overriderate**: Specifies the current manual thrust in percent.
+
+Interfaces:
+* **thrust**: Allows access to the automatic thrust control.
+* **override**: Allows access to the manual thrust control.
+
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) > Data collectors
