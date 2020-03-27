@@ -28,6 +28,7 @@
     * [Production Units](https://github.com/dmorigin/se_mod_vis/wiki/Data-collectors#production-units)
     * [Pistons](https://github.com/dmorigin/se_mod_vis/wiki/Data-collectors#pistons)
     * [Ship Controller](https://github.com/dmorigin/se_mod_vis/wiki/Data-collectors#ship-controller)
+    * [Thrusters](https://github.com/dmorigin/se_mod_vis/wiki/Data-collectors#thrusters)
 * [Deutsch](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation)
   * [Ein erster Start](https://github.com/dmorigin/se_mod_vis/wiki/Ein-erster-Start)
   * [Konfiguration und Syntax](https://github.com/dmorigin/se_mod_vis/wiki/Konfiguration-und-Syntax)
