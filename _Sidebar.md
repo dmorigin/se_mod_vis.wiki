@@ -56,3 +56,4 @@
     * [Produktionseinheiten](https://github.com/dmorigin/se_mod_vis/wiki/Datensammler#produktionseinheiten)
     * [Kolben](https://github.com/dmorigin/se_mod_vis/wiki/Datensammler#kolben)
     * [Schiff Controller](https://github.com/dmorigin/se_mod_vis/wiki/Datensammler#schiff-controller)
+    * [Triebwerke](https://github.com/dmorigin/se_mod_vis/wiki/Datensammler#triebwerke)
