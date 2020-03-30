@@ -94,8 +94,8 @@ text:%ratiopos%
 graphic:bar:position
 check:piston:Piston Medium Port 1
 position:0.59,0.22:r
-size:0.35,0.1:r
-style:tiles:false:8:0.1:r
+size:0.1,0.35:r
+style:tiles:90:8:0.1:r
 border:0.05:r:0,88,151
 bgcolor:0,0,0
 gradient:0.0:255,0,0
@@ -138,8 +138,8 @@ text:%ratiopos%
 graphic:bar:position
 check:piston:Large Port Piston 2.1
 position:0.59,0.43:r
-size:0.35,0.1:r
-style:tiles:false:8:0.1:r
+size:0.1,0.35:r
+style:tiles:90:8:0.1:r
 border:0.05:r:0,88,151
 bgcolor:0,0,0
 gradient:0.0:255,0,0
@@ -182,8 +182,8 @@ text:%ratiopos%
 graphic:bar:position
 check:piston:Piston Small Port 3
 position:0.59,0.64:r
-size:0.35,0.1:r
-style:tiles:false:8:0.1:r
+size:0.1,0.35:r
+style:tiles:90:8:0.1:r
 border:0.05:r:0,88,151
 bgcolor:0,0,0
 gradient:0.0:255,0,0
@@ -235,8 +235,8 @@ text:%ratiopos%
 graphic:bar:position
 check:piston:Large Port Piston 4.1
 position:0.59,0.85:r
-size:0.35,0.1:r
-style:tiles:false:8:0.1:r
+size:0.1,0.35:r
+style:tiles:90:8:0.1:r
 border:0.05:r:0,88,151
 bgcolor:0,0,0
 gradient:0.0:255,0,0
