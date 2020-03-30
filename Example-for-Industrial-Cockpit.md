@@ -130,7 +130,7 @@ graphic:bar:capacity
 position:236,70:a
 size:30,130:a
 check:hydrogen
-style:segments:true
+style:segments
 gradient:0.0:241,238,246
 gradient:0.3:166,189,219
 gradient:0.7:43,140,190
@@ -151,7 +151,7 @@ graphic:bar:capacity
 position:201,70:a
 size:30,130:a
 check:battery
-style:segments:true
+style:segments
 gradient:0.0:255,237,160
 gradient:0.3:254,178,76
 gradient:0.7:240,59,32
@@ -179,10 +179,10 @@ icon:DecorativeBracketRight
 
 graphic:bar:speed
 position:128,32:a
-size:172,16:a
+size:16,172:a
 check:shipcontroller
 dcrefresh:1.0
-style:simple:false
+style:simple:90
 
 graphic:text:speed
 position:128,48:a
@@ -194,10 +194,10 @@ text:%currentspeed%
 
 graphic:bar:mass
 position:128,80:a
-size:172,16:a
+size:16,172:a
 check:shipcontroller
 dcrefresh:1.0
-style:simple:false
+style:simple:90
 
 graphic:text:mass
 position:128,96:a
