@@ -23,8 +23,8 @@ text:Life System Support
 # Hydrogen
 graphic:bar:capacity
 position:271,50:a
-size:474,30:a
-style:simple:false
+size:30,474:a
+style:simple:90
 check:hydrogen
 gradient:0.0:255,0,0
 gradient:1.0:0,255,0
@@ -37,8 +37,8 @@ icon:IconHydrogen
 # Oxygen
 graphic:bar:capacity
 position:271,85:a
-size:474,30:a
-style:simple:false
+size:30,474:a
+style:simple:90
 check:oxygen
 gradient:0.0:255,0,0
 gradient:0.0:0,255,0
@@ -51,8 +51,8 @@ icon:IconOxygen
 # Ice
 graphic:bar:capacity
 position:271,120:a
-size:474,30:a
-style:simple:false
+size:30,474:a
+style:simple:90
 check:inventory:O2/H2 Generator:false:ice
 gradient:0.0:255,0,0
 gradient:0.0:0,255,0
