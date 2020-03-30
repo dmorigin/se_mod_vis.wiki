@@ -22,7 +22,7 @@ graphic:bar:capacity
 position:0.1,0.5:r
 size:0.1,0.7:r
 check:oxygen
-style:tiles:true:20:5:a
+style:tiles::20:5:a
 border:0.05:r:0,88,151
 bgcolor:0,0,0
 gradient:0.0:255,0,0
@@ -46,7 +46,7 @@ graphic:bar:capacity
 position:0.25,0.5:r
 size:0.1,0.7:r
 check:inventory:[FSP-301] H2O Systems:true:ice
-style:tiles:true:20:5:a
+style:tiles::20:5:a
 border:0.05:r:0,88,151
 bgcolor:0,0,0
 gradient:0.0:255,0,0
@@ -138,7 +138,7 @@ graphic:bar:capacity
 position:0.1,0.5:r
 size:0.1,0.7:r
 check:oxygen
-style:tiles:true:20:5:a
+style:tiles::20:5:a
 border:0.05:r:0,88,151
 bgcolor:0,0,0
 gradient:0.0:255,0,0
@@ -157,7 +157,7 @@ graphic:bar:capacity
 position:0.25,0.5:r
 size:0.1,0.7:r
 check:inventory:[FSP-301] H2O Systems:true:ice
-style:tiles:true:20:5:a
+style:tiles::20:5:a
 border:0.05:r:0,88,151
 bgcolor:0,0,0
 gradient:0.0:255,0,0
