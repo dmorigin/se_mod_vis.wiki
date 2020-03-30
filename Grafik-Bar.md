@@ -10,19 +10,29 @@ Dies ist keine Bar an der man Getränke bekommt, sondern ein Balken der für ein
 
 Es ist möglich für die Darstellung der Bar verschiedene Stile aus zu wählen. Der jeweilige Stil, welchen man auswählt, hat bestimmte Optionen die dieser benötigt. Diese müssen bei der Konfiguration mit angegeben werden. Wenn kein Stil angegeben wird, wird eine einfache Bar mit vertikaler Ausrichtung dargestellt.
 
+### Größe festlegen
+
+Mit Version 0.45 kann der Fortschrittsbalken frei rotiert werden. Dies hat einen direkten Einfluss auf die Größenangaben. Normalerweise wird hier der Rahmen festgelegt der angibt wie groß eine Grafik sein soll. Durch die freie Rotation ändert sich dies. Für Fortschrittsbalken gilt, dass die X-Achse die Dicke (oder auch Breite) angibt. Die Y-Achse gibt dagegen die Länge des Fortschrittsbalkens an.
+
 ## Konfiguration
 
 Die Grafik Bar enthält neben den Standardkonfigurationen noch die folgenden zusätzlichen Konfigurationsmöglichkeiten.
 
 ### Stil festlegen
 ```
-Syntax : style:name:vertical:(options)+
+Syntax : style:name:rotation:(options)+
 Default: simple:true
 
 name    : string
-vertical: bool
+rotation: float
 ```
-Legt den Stil der Bar fest. Der Parameter "name" gibt den Namen des Stils an. Der zweite Parameter "vertical" legt fest ob die Bar vertikal oder horizontal ausgerichtet ist. Für den Stil "tiles" gibt es zudem die folgenden zusätzlichen Optionen.
+Legt den Stil der Bar fest. Der Parameter ```name``` gibt den Namen des Stils an. Über den zweite Parameter ```rotation``` kann die Rotation des Fortschrittsbalken festgelegt werden. Die Angabe erfolgt in Grad. Ist der Wert 0° (Ist Standard) steht der Fortschrittsbalken vertikal und der Balken bewegt sich von unten nach oben. Für den Stil "tiles" gibt es zudem die folgenden zusätzlichen Optionen.
+
+***
+**Hinweis:**
+Ab Version 0.45 kann der Fortschrittsbalken frei rotiert werden. Daher hat sich der zweite Parameter verändert. Alle älteren Versionen erwarten hier einen booleschen Wert. Der Angibt ob der Fortschrittsbalken vertikal (true) oder horizontal (false) ausgerichtet werden soll.
+***
+
 ```
 tileCount    : int
 tileSpace    : float
