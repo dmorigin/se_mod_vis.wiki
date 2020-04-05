@@ -194,6 +194,8 @@ Variablen:
 * **maxvolume**: Maximales Volumen in Summe als Liter Angabe.
 * **currentvolume**: Aktuell genutztes Volumen in Summe als Liter Angabe.
 * **volumeratio**: Aktuell genutztes Volumen in Summe als Prozentwert.
+* **inventories**: Anzahl an Inventaren.
+* **itemtypes**: Anzahl an gesetzten Filtern.
 
 Schnittstellen:
 * **capacity**: Erlaubt Zugriff auf den Füllstand der Inventare.
