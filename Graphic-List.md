@@ -78,7 +78,7 @@ check:inventory:::ore
 visibility:less:0.2
 ```
 
-### Werte durch Text ersetzen
+### Replace values with text
 ```
 Syntax: replace:threshold:text
 
