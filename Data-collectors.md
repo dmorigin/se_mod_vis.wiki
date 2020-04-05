@@ -193,6 +193,8 @@ Variables:
 * **maxvolume**: Maximum volume in total as liters.
 * **currentvolume**: Current volume used in total as liters.
 * **volumeratio**: Current volume used in total as a percentage value.
+* **inventories**: Amount of inventories. Available from v0.45b-rc3.
+* **itemtypes**: Amount of used filters. Available from v0.45b-rc3.
 
 Interfaces:
 * **capacity**: Allows access to the inventory level.
