@@ -19,7 +19,7 @@
   * [Data collectors](https://github.com/dmorigin/se_mod_vis/wiki/Data-collectors)
     * [Hydrogen / Oxygene Tanks](https://github.com/dmorigin/se_mod_vis/wiki/Data-collectors#hydrogen-and-oxygen-tanks)
     * [Fan](https://github.com/dmorigin/se_mod_vis/wiki/Data-collectors#fan)
-    * [Energy Producers](https://github.com/dmorigin/se_mod_vis/wiki/Data-collectors#energy-producers)
+    * [Power Producers](https://github.com/dmorigin/se_mod_vis/wiki/Data-collectors#power-producers)
     * [Batteries](https://github.com/dmorigin/se_mod_vis/wiki/Data-collectors#batteries)
     * [Inventory](https://github.com/dmorigin/se_mod_vis/wiki/Data-collectors#inventory)
     * [Jump Drive](https://github.com/dmorigin/se_mod_vis/wiki/Data-collectors#jump-drive)
