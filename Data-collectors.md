@@ -113,10 +113,10 @@ Variables:
 * **oxygenlevel**: Indicates in percent how good the atmospheric level is.
 
 ***
-### Energy producers
-Name: **energyproducer, solar, windturbine, reactor, generator**
+### Power producers
+Name: **powerproducer, solar, windturbine, reactor, generator**
 
-The batteries are normally also included. However, since they are also an energy storage device, there is a separate data collector for them. The data collector "energyproducer" looks for all blocks that can generate or release electrical energy. The other three limit it to the corresponding category.
+The batteries are normally also included. However, since they are also an energy storage device, there is a separate data collector for them. The data collector ```powerproducer``` looks for all blocks that can generate or release electrical energy. The other three limit it to the corresponding category.
 
 Interfaces:
 * **usage**: Gives access to the load data of the generators.
