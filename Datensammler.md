@@ -117,7 +117,7 @@ Variablen:
 ### Energieproduzenten
 Name: **powerproducer, solar, windturbine, reactor, generator**
 
-Die Batterien gehören normal auch dazu. Da diese aber auch ein Energiespeicher sind, gibt es für diese einen gesonderten Datensammler. Der Datensammler "energyproducer" schaut nach allen Blöcken die elektrische Energie generieren bzw. abgeben können. Die drei anderen begrenzen das ganze auf die entsprechende Kategorie.
+Die Batterien gehören normal auch dazu. Da diese aber auch ein Energiespeicher sind, gibt es für diese einen gesonderten Datensammler. Der Datensammler ```powerproducer``` schaut nach allen Blöcken die elektrische Energie generieren bzw. abgeben können. Die drei anderen begrenzen das ganze auf die entsprechende Kategorie.
 
 Schnittstellen:
 * **usage**: Gibt Zugriff auf die Belastungsdaten der Generatoren.
