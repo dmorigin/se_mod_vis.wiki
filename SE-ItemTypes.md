@@ -55,7 +55,7 @@ The following code is a simple example of how to output the ID's. _Please note! 
 ```
 Simply copy this code on a test platform in a programmable block. It then searches out any inventories and generates a list of all available types. This list is then stored in the ```CustomData``` field. 
 
-On one of my test platforms with 2 inventories this will result in the list below. This list makes no claim to completeness. It varies with the items used and the available inventories.
+On one of my test platforms with 2 inventories this will result in the list below. This list makes no claim to completeness. It varies with used mods and the available inventories.
 
 ```
 MyObjectBuilder_Ore/Stone
