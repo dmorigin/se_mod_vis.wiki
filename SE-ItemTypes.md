@@ -6,7 +6,7 @@ It is very simple. When it comes to inventory, this ID automatically comes into 
 
 ### Syntax
 
-The ID's follow a certain syntax. At least the ones that are important for us here. One. All ID's start with the string "MyObjectBuilder_". Then follows the name of the group. This can be for example "Ore", "Ingot" or "Component". The ID is terminated with a slash "/". _This is important!_. If you leave it out, there will be an error. The group ID is now ready. If you want to address a certain item, which is part of the group, directly, then the name of this item must follow the slash. For example "SteelPlate", "Motor", "Ice", "Stone" or "ZoneChip".
+The ID's follow a certain syntax. At least the ones that are important for us here. One. All ID's start with the string "MyObjectBuilder_". Then follows the name of the group. This can be for example "Ore", "Ingot" or "Component". The ID is terminated with a slash "/". _Note!_. The prefix ```MyObjectBuilder_``` is no longer necessary for this script. The group ID is now ready. If you want to address a certain item, which is part of the group, directly, then the name of this item must follow the slash. For example "SteelPlate", "Motor", "Ice", "Stone" or "ZoneChip".
 
 ### Possibility for the output of a list
 
