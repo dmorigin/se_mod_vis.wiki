@@ -67,4 +67,25 @@ graphic:bar
 check:oxygen
 ```
 
+## Variablen
+
+Mit Version v0.5 ist es möglich innerhalb einer Konfiguration Variablen fest zu legen. Variablen können überall definiert werden und man kann ihnen jegliche Werte zuweisen. Eine Variable besteht aus einem Key-Value Paar. Angeführt mit einem ```$``` Dollar Zeichen. Die Variable kann dann überall in der Konfiguration genutzt werden. Der Wert dem man der Variable zugewiesen hat, wird dann als Konfigurationsparameter genutzt.
+
+Im folgenden Beispiel wird gezeigt wie eine Variable mit unterschiedlichen Werten angelegt werden kann.
+```
+display:0
+$bcount:Block Count %blockcount%
+$white:255,255,255
+```
+Wenn ein Schlüssel mit einem Dollar Zeichen beginnt, wird dieser Schlüssel als Variablennamen interpretiert. Auf dem Dollar Zeichen folgt ohne weitere Zeichen der Name der Variablen. Der Wert der Variable wird über den Doppelpunkt vom Schlüssel getrennt.
+
+Im nächsten Beispiel wird gezeigt wie eine Variable benutzt werden kann.
+```
+graphic:text:on
+font:::$(white)
+check:thruster:::break
+text:$(bcount)
+```
+Um eine Variable zu nutzen wird der Name der Variablen in Runden Klammern gesetzt. Das ganze wird auch hier wieder mit einem Dollar Zeichen eingeleitet. Wie auch bei der Definition.
+
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Konfiguration und Syntax
