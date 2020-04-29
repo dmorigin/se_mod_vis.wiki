@@ -67,4 +67,25 @@ graphic:bar
 check:oxygen
 ```
 
+## Variables
+
+With version v0.50 it is possible to define variables within a configuration. Variables can be defined everywhere and you can assign any value to them. A variable consists of a key-value pair. Leading with a ```$``` Dollar sign. The variable can then be used anywhere in the configuration. The value assigned to the variable is then used as the configuration parameter.
+
+The following example shows how to create a variable with different values.
+```
+display:0
+$bcount:Block Count %blockcount%
+$white:255,255,255
+```
+If a key starts with a dollar sign, this key is interpreted as a variable name. The dollar character is followed by the name of the variable without any other characters. The value of the variable is separated from the key by a colon.
+
+The next example shows how a variable can be used.
+```
+graphic:text:on
+font:::$(white)
+check:thruster:::break
+text:$(bcount)
+```
+To use a variable, the name of the variable is put in round brackets. The whole thing is again introduced with a dollar sign. As with the definition.
+
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) > Configuration and syntax
