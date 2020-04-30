@@ -17,7 +17,7 @@ position:1.0,0.065:r
 size:0.3,0.09:r
 alignment:r
 check:battery
-text:%currentstored%
+text:%currentcapacity%
 
 graphic:slider:InOut
 position:0.5,0.11:r
