@@ -382,4 +382,17 @@ Im Beispiel wird eine Liste aller Blöcke ausgegeben und geprüft ob diese An- o
 Schnittstellen:
 * **value**: Erlaubt Zugriff auf den Werte der Eigenschaft.
 
+***
+### An / Aus
+Name     : **onoff**
+
+Dieser Datensammler ist eine variation des Datensammlers ```Eigenschaften```. Er nutzt die vollständige Implementation, setzt jedoch die Eigenschaft ```OnOff``` automatisch.
+
+```
+graphic:list:on
+check:onoff
+replace:0.0:Offline
+replace:1.0:Online
+```
+
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Datensammler
