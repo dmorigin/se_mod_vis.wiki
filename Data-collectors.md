@@ -363,4 +363,22 @@ Interfaces:
 * **thrust**: Allows access to the automatic thrust control.
 * **override**: Allows access to the manual thrust control.
 
+***
+### Properties
+Name     : **property**
+
+The data collector is available from version 0.50. This is a general data collector which can be used to read out the properties of a block. All properties that have either a boolean or numerical value are supported. Strings are not supported. All blocks are checked for the property. Blocks that do not support this property are ignored.
+
+A small example:
+```
+graphic:list:value
+check:property:::OnOff
+replace:0.0:Offline
+replace:1.0:Online
+```
+In the example, a list of all blocks is output and a check is made whether they are switched on or off. The property ```OnOff``` is used for this. Which properties are available depends on the respective block. You can find out more [here](https://github.com/dmorigin/se_mod_vis/wiki/List-of-properties). In SE blocks have properties and actions. There is a difference between both. Only the properties can be queried. But not the possible actions.
+
+Interfaces:
+* **value**: Allows access to the values of the property.
+
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) > Data collectors
