@@ -381,4 +381,17 @@ In the example, a list of all blocks is output and a check is made whether they 
 Interfaces:
 * **value**: Allows access to the values of the property.
 
+***
+### On / Off
+Name     : **onoff**
+
+This data collector is a variation of the data collector ```Properties```. It uses the full implementation, but sets the ```OnOff``` property automatically.
+
+```
+graphic:list:on
+check:onoff
+replace:0.0:Offline
+replace:1.0:Online
+```
+
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) > Data collectors
