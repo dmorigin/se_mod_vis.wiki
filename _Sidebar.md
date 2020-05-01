@@ -30,6 +30,7 @@
     * [Ship Controller](https://github.com/dmorigin/se_mod_vis/wiki/Data-collectors#ship-controller)
     * [Thrusters](https://github.com/dmorigin/se_mod_vis/wiki/Data-collectors#thrusters)
     * [Properties](https://github.com/dmorigin/se_mod_vis/wiki/Data-collectors#properties)
+    * [On/Off](https://github.com/dmorigin/se_mod_vis/wiki/Data-collectors#on--off)
 * [Deutsch](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation)
   * [Ein erster Start](https://github.com/dmorigin/se_mod_vis/wiki/Ein-erster-Start)
   * [Konfiguration und Syntax](https://github.com/dmorigin/se_mod_vis/wiki/Konfiguration-und-Syntax)
@@ -59,3 +60,4 @@
     * [Schiff Controller](https://github.com/dmorigin/se_mod_vis/wiki/Datensammler#schiff-controller)
     * [Triebwerke](https://github.com/dmorigin/se_mod_vis/wiki/Datensammler#triebwerke)
     * [Eigenschaften](https://github.com/dmorigin/se_mod_vis/wiki/Datensammler#eigenschaften)
+    * [An/Aus](https://github.com/dmorigin/se_mod_vis/wiki/Datensammler#an--aus)
