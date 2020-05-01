@@ -364,4 +364,22 @@ Schnittstellen:
 * **thrust**: Erlaubt Zugriff auf die automatische Schubkontrolle.
 * **override**: Erlaubt Zugriff auf die Manuelle Schubkontrolle.
 
+***
+### Eigenschaften
+Name     : **property**
+
+Der Datensammler ist ab Version 0.50 verfügbar. Dies ist ein allgemein gehaltener Datensammler mit dessen Hilfe sich die Eigenschaften eines Blocks auslesen lässt. Unterstützt werden dabei alle Eigenschaften die entweder ein Boolschen oder Zahlenwert haben. Zeichenketten werden nicht unterstützt. Dabei werden alle Blöcke auf die Eigenschaft geprüft. Blöcke die diese Eigenschaft nicht unterstützen werden ignoriert.
+
+Ein kleines Beispiel:
+```
+graphic:list:value
+check:property:::OnOff
+replace:0.0:Offline
+replace:1.0:Online
+```
+Im Beispiel wird eine Liste aller Blöcke ausgegeben und geprüft ob diese An- oder Ausgeschaltet sind. Genutzt wird dabei die Eigenschaft ```OnOff```. Welche Eigenschaften verfügbar sind, hängt vom jeweiligen Block ab. Mehr dazu erfahrt ihr [hier](https://github.com/dmorigin/se_mod_vis/wiki/List-of-properties). In SE haben Blöcke Eigenschaft und Aktionen. Zwischen beiden wird unterschieden. Abfragbar sind nur die Eigenschaften. Nicht jedoch die möglichen Aktionen.
+
+Schnittstellen:
+* **value**: Erlaubt Zugriff auf den Werte der Eigenschaft.
+
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Datensammler
