@@ -241,11 +241,16 @@ Ermittelt den Zustand der Verbinder. Ein Verbinder kann 3 Zustände annehmen. Un
 
 Variablen:
 * **connected**: Gibt an wie viele Verbinder verbunden sind.
-* **disconnected**: Gibt an wie viele Verbinder nicht verbunden sind.
+* **unconnected**: Gibt an wie viele Verbinder nicht verbunden sind.
 * **connectable**: Gibt an wie viele Verbinder sich verbinden können.
+
+_**Hinweis**_:
+Die Variable ```disconnected``` wurde in Version 0.52 umbenannt in ```unconnected```.
 
 Schnittstelle:
 * **status**: Gibt Zugriff auf Status der Verbinder.
+* **connected**: Verfügbar ab v0.52. Gibt Zugriff auf die Anzahl Verbinder die verbunden sind.
+* **unconnected**: Verfügbar ab v0.52. Gibt Zugriff auf die Anzahl Verbinder die nicht verbunden sind.
 
 ***
 ### Produktionseinheiten
