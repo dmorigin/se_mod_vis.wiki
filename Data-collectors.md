@@ -240,11 +240,16 @@ Determines the status of the connectors. A connector can have 3 states. Unconnec
 
 Variables:
 * **connected**: Specifies how many connectors are connected.
-* **disconnected**: Indicates how many connectors are not connected.
+* **unconnected**: Indicates how many connectors are not connected.
 * **connectable**: **connectable**: Indicates how many connectors can connect.
+
+_**Note**_:
+The variable ```disconnected``` has been renamed to ```unconnected``` in version 0.52.
 
 interface:
 * **status**: Gives access to status of connectors.
+* **connected**: Available from v0.52. Gives access to the number of connectors that are connected.
+* **unconnected**: Available from v0.52. Gives access to the number of connectors that aren't connected.
 
 ***
 ### Production units
