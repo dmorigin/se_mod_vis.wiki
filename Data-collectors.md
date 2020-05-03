@@ -246,7 +246,7 @@ Variables:
 _**Note**_:
 The variable ```disconnected``` has been renamed to ```unconnected``` in version 0.52.
 
-interface:
+Interfaces:
 * **status**: Gives access to status of connectors.
 * **connected**: Available from v0.52. Gives access to the number of connectors that are connected.
 * **unconnected**: Available from v0.52. Gives access to the number of connectors that aren't connected.
@@ -257,12 +257,12 @@ Name: **production, assembler, refinery**.
 
 Their orders can be monitored via the production units. **production** is a general version. Whereas **assembler** and **refinery** are more special.
 
-variables:
+Variables:
 * **maxamount**: Specifies the maximum number of jobs.
 * **currentamount**: Specifies the number of open orders.
 * **ratio**: Specifies the percentage of jobs that are still open.
 
-interfaces:
+Interfaces:
 * **items**: Gives access to the individual items of the orders.
 * **overview**: Gives access to the status of individual production units.
 
