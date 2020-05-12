@@ -90,4 +90,15 @@ itemamount:Ingot/Uranium:2000
 _**Hinweis:**_
 Es ist nicht notwendig den Präfix ```MyObjectBuilder_``` anzugeben.
 
+***
+### Intervall für die Rekonstruktion der Datensammler
+```
+Syntax : recointerval:seconds
+Note   : Verfügbar ab v0.52c
+
+seconds : float
+```
+
+Die Rekonstruktion der Datensammler wird in Intervallen ausgeführt. Es sorgt dafür dass das Script auf Veränderungen reagieren kann. Dies kann z.B. sein wenn man einen entsprechenden Block hinzugefügt hat, oder aber auch ein Block durch Beschuss zerstört wurde. Mit Hilfe dieser Konfiguration kann die Zeitspanne festgelegt werden, ab dem eine solche Rekonstruktion für die Datensammler erfolgen soll. Der Standardwert liegt bei 30sec. Ein kürzeres Intervall sorgt für eine schnellere Reaktion auf Veränderungen. Jedoch auch für eine höhere Belastung. Ein größerer Abstand sorgt für weniger Belastung, jedoch dauert es länger bis das Script Veränderungen bemerkt.
+
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Systemkonfiguration
