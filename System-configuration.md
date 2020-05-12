@@ -91,4 +91,15 @@ itemamount:Ingot/Uranium:2000
 _**Note:**_
 It is not necessary to specify the prefix ```MyObjectBuilder_```.
 
+***
+### Interval for data collector reconstruction
+```
+Syntax : recointerval:seconds
+Note : Available from v0.52c
+
+seconds : float
+```
+
+The reconstruction of the data collectors is performed at intervals. It ensures that the script can react to changes. This can be e.g. if you have added a block or if a block was destroyed by fire. With the help of this configuration you can define the time span after which such a reconstruction of the data collectors should take place. The default value is 30sec. A shorter interval ensures a faster reaction to changes. But also for a higher load. A larger interval ensures less load, but it takes longer for the script to notice changes.
+
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) > System configuration
