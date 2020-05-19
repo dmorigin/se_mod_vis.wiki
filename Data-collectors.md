@@ -363,6 +363,8 @@ Variables:
 * **currentoverride**: Specifies the current manual thrust in Newton.
 * **maxoverride**: Specifies the maximum manual thrust in Newton.
 * **overriderate**: Specifies the current manual thrust in percent.
+* **maxaccel**: Available from v0.52d. Specifies the maximum acceleration in m/s².
+* **curraccel**: Available from v0.52d. Specifies the current acceleration in m/s².
 
 Interfaces:
 * **thrust**: Allows access to the automatic thrust control.
