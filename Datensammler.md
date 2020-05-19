@@ -364,6 +364,8 @@ Variablen:
 * **currentoverride**: Gibt in Newton den aktuell manuellen Schub an.
 * **maxoverride**: Gibt in Newton den maximalen manuellen Schub an.
 * **overriderate**: Gibt in Prozent den aktuellen manuellen Schub an.
+* **maxaccel**: Verfügbar ab v0.52d. Gibt in m/s² die maximale Beschl. an.
+* **curraccel**: Verfügbar ab v0.52d. Gibt in m/s² die aktuelle Beschl. an.
 
 Schnittstellen:
 * **thrust**: Erlaubt Zugriff auf die automatische Schubkontrolle.
