@@ -1,3 +1,8 @@
+**Hinweis:**
+With version 0.5 variables can be used in the configuration. More about variables can be found [here](https://github.com/dmorigin/se_mod_vis/wiki/Configuration-and-syntax#variables). I have adapted the complete list below accordingly.
+
+***
+
 In the following I would like to show a possibility how to e.g. create an overview of the life support. First of all you have to think about what you need for it. On the one hand you need ice. So we should have a display for ice. The next step is the supply of available oxygen. Next, an overview of the status of the individual fans that supply fresh air to the respective rooms is helpful. All this we now want to put into a display. Which looks something like this:
 
 ![](https://github.com/dmorigin/se_mod_vis/blob/master/graphics/howto_lifesystem.jpg)
@@ -124,6 +129,8 @@ The specification _minvalue_ is misleading and will be replaced by _currentvalue
 The following is the complete configuration from the custom data block of my transparent screen. This screen is located on one of my ships, the DMO Vega FSP-301, and I have made it my own to name the groups accordingly. Therefore all group names start with ```[FSP-301]```.
 
 ```
+$lifesystem:[FSP-301] H2O Systems
+
 display:0
 usetemplate:Default_Transparent
 
@@ -156,7 +163,7 @@ color:0,88,151
 graphic:bar:capacity
 position:0.25,0.5:r
 size:0.1,0.7:r
-check:inventory:[FSP-301] H2O Systems:true:ice
+check:inventory:$(lifesystem):true:ice
 style:tiles::20:5:a
 border:0.05:r:0,88,151
 bgcolor:0,0,0
@@ -175,7 +182,7 @@ color:0,88,151
 graphic:text:on
 position:0.99,0.21:r
 font::0.8:0,88,151
-check:inventory:[FSP-301] H2O Systems:true:ice
+check:inventory:$(lifesystem):true:ice
 alignment:right
 text:%blockcount%
 text:%on%
