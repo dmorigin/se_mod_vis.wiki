@@ -511,3 +511,9 @@ Me.CustomData = sb.ToString();
   * Trading: Boolean
   * AutoUnlockTime: Single
   * Strength: Single
+* **MyObjectBuilder_CargoContainer**
+  * ShowInTerminal: Boolean
+  * ShowInInventory: Boolean
+  * ShowInToolbarConfig: Boolean
+  * Name: StringBuilder
+  * ShowOnHUD: Boolean
