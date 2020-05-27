@@ -150,9 +150,11 @@ Variables:
 
 ***
 ### Inventory
-Name: **inventory**
+Name: **inventory**, **cargo**
 
 The data collector for the inventory tries to collect all data of an inventory. If no further data is provided, every possible item in every possible inventory is observed. It is therefore strongly recommended to give the data collector further information. When to give more information depends on the number of inventories. The problem is that many blocks have an inventory. Therefore a good grouping can be sufficient here.
+
+With version 0.53 there is the additional possibility to limit the blocks which should be considered. By specifying ```cargo``` instead of ```inventory``` only the containers are automatically taken into account instead of any blocks that have an inventory.
 
 The inventory allows further values for the "check" configuration. You can set filters based on the item types and specify a quantity for each item. This indicates the maximum number of pieces you want to have of the respective item. The syntax for the extension of the "check" configuration looks as follows:
 ```
