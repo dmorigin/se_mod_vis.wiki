@@ -151,9 +151,11 @@ Variablen:
 
 ***
 ### Inventar
-Name: **inventory**
+Name: **inventory**, **cargo**
 
 Der Datensammler für das Inventar versucht alle Daten eines Inventars zu erheben. Werden keine weiteren Angaben geliefert, wird jeder mögliche Gegenstand in jedem möglichen Inventar beobachtet. Es wird daher dringend empfohlen dem Datensammler hier weitere angaben mit zu geben. Ab wann man weitere Angaben machen sollte hängt stark von der Anzahl an Inventaren ab. Das Problem, sehr viele Blöcke haben ein Inventar. Daher kann eine gute Gruppierung hier schon ausreichend sein.
+
+Mit Version 0.53 gibt es zusätzlich die Möglichkeit die Blöcke, welche berücksichtigt werden sollen zu begrenzen. Mit der Angabe ```cargo``` statt ```inventory``` werden automatisch nur die Container berücksichtigt, statt jegliche Blöcke die über ein Inventar verfügen.
 
 Das Inventar erlaubt für die "check" Konfiguration weitere Werte. So können anhand der Gegenstandstypen Filter gesetzt werden sowie für jeden Gegenstand eine Mengenangabe angegeben werden. Welcher angibt wie viele Stücke man von dem jeweiligen Gegenstand maximal haben möchte. Die Syntax für die Erweiterung der "check" Konfiguration sieht wie folgt aus:
 ```
