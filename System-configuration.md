@@ -4,7 +4,7 @@ The system configuration maps basic settings that apply to the script as a whole
 
 ## Configurations:
 
-### Filter for blocks with screens
+### Filter for blocks with displays
 ```
 Syntax : displaytag:name
 Default: "[VIS]"
