@@ -56,7 +56,7 @@ Diese Entscheidung wurde getroffen da eine Konfiguration in einem einzigen Feld 
 
 ## Kommentare
 
-Die Konfiguration erlaubt es Kommentare zu verwenden. Auch hier gilbt das obige Prinzip. Eine einzelne Zeile kann immer nur einen Kommentar oder eine Konfiguration enthalten. Niemals jedoch beides gleichzeitig. Ein Kommentar beginnt mit dem Rauten Symbol "#". Es muss am Anfang einer Zeile platziert werden. Die gesamte Zeile wird von da an ignoriert.
+Die Konfiguration erlaubt es Kommentare zu verwenden. Auch hier gilt das obige Prinzip. Eine einzelne Zeile kann immer nur einen Kommentar oder eine Konfiguration enthalten. Niemals jedoch beides gleichzeitig. Ein Kommentar beginnt entweder mit dem Raute Symbol "#" oder zwei Schrägstrichen "//". Es muss am Anfang einer Zeile platziert werden. Die gesamte Zeile wird von da an ignoriert.
 
 ```
 # First display
