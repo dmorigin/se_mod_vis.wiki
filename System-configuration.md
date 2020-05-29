@@ -103,6 +103,32 @@ seconds : float
 The reconstruction of the data collectors is performed at intervals. It ensures that the script can react to changes. This can be e.g. if you have added a block or if a block was destroyed by fire. With the help of this configuration you can define the time span after which such a reconstruction of the data collectors should take place. The default value is 30sec. A shorter interval ensures a faster reaction to changes. But also for a higher load. A larger interval ensures less load, but it takes longer for the script to notice changes.
 
 ***
+### Share custom data field with other mod/script
+```
+Syntax : shareconfig:value
+Note : Available from v0.60
+
+value : true|false
+```
+Some mods or scripts also use the Custom Data field. In this case you can tell this script that this is so. If you set the value to ``true'' the script assumes that there is another configuration included. This means that the configuration of this script must be bracketed. This is done with the lines ```---//VIS``` and ```---```. An example:
+
+```
+# VIS Start config
+---//VIS
+display:0
+
+graphic:text
+font:DEBUG:0:0,0
+alignment:center
+text:Hello World
+
+# VIS configuration ends here
+---
+```
+
+All entries outside the two lines ```---//VIS``` and ```---``` are completely ignored. However, this configuration has no effect on the custom data field of the Programmable Block that executes this script.
+
+***
 ### Configure block
 ```
 Syntax : blockconfig:block
