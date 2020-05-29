@@ -102,4 +102,27 @@ seconds : float
 
 The reconstruction of the data collectors is performed at intervals. It ensures that the script can react to changes. This can be e.g. if you have added a block or if a block was destroyed by fire. With the help of this configuration you can define the time span after which such a reconstruction of the data collectors should take place. The default value is 30sec. A shorter interval ensures a faster reaction to changes. But also for a higher load. A larger interval ensures less load, but it takes longer for the script to notice changes.
 
+***
+### Configure block
+```
+Syntax : blockconfig:block
+Syntax : blockend
+Note   : Available from v0.60
+
+block  : string
+```
+
+With version v0.60 it is possible to place the configuration of an LCD display directly into the ```Custom Data``` field of the programmable block. This may be necessary if another script or mod collides with this script. This configuration is initiated with ```blockconfig```. The name of the block to be configured is expected as a parameter. From the next line on, this block will be configured normally as if you would write the configuration into the custom data field of the block. To finish the configuration you have to close the whole thing with ```blockend```.
+
+A small example:
+```
+blockconfig:Fighter Cockpit
+display:0
+graphic:text
+font:DEBUG:0.8:0,0,0
+alignment:center
+text:Hello World
+blockend
+```
+
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) > System configuration
