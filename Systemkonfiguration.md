@@ -111,7 +111,7 @@ Note   : Verfügbar ab v0.60
 block  : string
 ```
 
-Mit Version v0.60 ist es möglich die Anzeige eines LCD Bildschirms direkt in das ```Custom Data``` Feld des programmierbaren Blocks zu platzieren. Dies kann nötig sein, wenn ein anderes Script oder Mod mit diesem Script kollidiert. Diese Konfiguration wird mit ```blockconfig``` eingeleitet. Als Parameter wird der Name des Blocks erwartet welcher konfiguriert werden soll. Ab der nächsten Zeile wird dann dieser Block ganz normal konfiguriert als wenn man die Konfiguration in das ```Custom Data``` Feld des jeweiligen Blocks hineinschreiben würde. Um die Konfiguration abzuschließen muss das ganze mit ```blockend``` abgeschlossen werden.
+Mit Version v0.60 ist es möglich die Konfiguration eines LCD Bildschirms direkt in das ```Custom Data``` Feld des programmierbaren Blocks zu platzieren. Dies kann nötig sein, wenn ein anderes Script oder Mod mit diesem Script kollidiert. Diese Konfiguration wird mit ```blockconfig``` eingeleitet. Als Parameter wird der Name des Blocks erwartet welcher konfiguriert werden soll. Ab der nächsten Zeile wird dann dieser Block ganz normal konfiguriert als wenn man die Konfiguration in das ```Custom Data``` Feld des jeweiligen Blocks hineinschreiben würde. Um die Konfiguration abzuschließen muss das ganze mit ```blockend``` abgeschlossen werden.
 
 Ein kleines Beispiel:
 ```
