@@ -101,4 +101,27 @@ seconds : float
 
 Die Rekonstruktion der Datensammler wird in Intervallen ausgeführt. Es sorgt dafür dass das Script auf Veränderungen reagieren kann. Dies kann z.B. sein wenn man einen entsprechenden Block hinzugefügt hat, oder aber auch ein Block durch Beschuss zerstört wurde. Mit Hilfe dieser Konfiguration kann die Zeitspanne festgelegt werden, ab dem eine solche Rekonstruktion für die Datensammler erfolgen soll. Der Standardwert liegt bei 30sec. Ein kürzeres Intervall sorgt für eine schnellere Reaktion auf Veränderungen. Jedoch auch für eine höhere Belastung. Ein größerer Abstand sorgt für weniger Belastung, jedoch dauert es länger bis das Script Veränderungen bemerkt.
 
+***
+### Block konfigurieren
+```
+Syntax : blockconfig:block
+Syntax : blockend
+Note   : Verfügbar ab v0.60
+
+block  : string
+```
+
+Mit Version v0.60 ist es möglich die Anzeige eines LCD Bildschirms direkt in das ```Custom Data``` Feld des programmierbaren Blocks zu platzieren. Dies kann nötig sein, wenn ein anderes Script oder Mod mit diesem Script kollidiert. Diese Konfiguration wird mit ```blockconfig``` eingeleitet. Als Parameter wird der Name des Blocks erwartet welcher konfiguriert werden soll. Ab der nächsten Zeile wird dann dieser Block ganz normal konfiguriert als wenn man die Konfiguration in das ```Custom Data``` Feld des jeweiligen Blocks hineinschreiben würde. Um die Konfiguration abzuschließen muss das ganze mit ```blockend``` abgeschlossen werden.
+
+Ein kleines Beispiel:
+```
+blockconfig:Fighter Cockpit
+display:0
+graphic:text
+font:DEBUG:0.8:0,0,0
+alignment:center
+text:Hello World
+blockend
+```
+
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Dokumentation](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation) > Systemkonfiguration
