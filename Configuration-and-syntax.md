@@ -56,7 +56,7 @@ This decision was made because a configuration in a single field quickly becomes
 
 ## Comments
 
-The configuration allows to use comments. The above principle applies here as well. A single line can only contain one comment or configuration at a time. But never both at the same time. A comment starts with the diamond symbol "#". It must be placed at the beginning of a line. The whole line is ignored from then on.
+The configuration allows to use comments. The above principle applies here as well. A single line can only contain one comment or configuration at a time. But never both at the same time. A comment starts either with the hash symbol "#" or two slashes "//". It must be placed at the beginning of a line. The whole line is ignored from then on.
 
 ```
 # First display
