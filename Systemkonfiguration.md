@@ -102,6 +102,32 @@ seconds : float
 Die Rekonstruktion der Datensammler wird in Intervallen ausgeführt. Es sorgt dafür dass das Script auf Veränderungen reagieren kann. Dies kann z.B. sein wenn man einen entsprechenden Block hinzugefügt hat, oder aber auch ein Block durch Beschuss zerstört wurde. Mit Hilfe dieser Konfiguration kann die Zeitspanne festgelegt werden, ab dem eine solche Rekonstruktion für die Datensammler erfolgen soll. Der Standardwert liegt bei 30sec. Ein kürzeres Intervall sorgt für eine schnellere Reaktion auf Veränderungen. Jedoch auch für eine höhere Belastung. Ein größerer Abstand sorgt für weniger Belastung, jedoch dauert es länger bis das Script Veränderungen bemerkt.
 
 ***
+### Custom Data Feld mit anderem Mod/Script teilen
+```
+Syntax : shareconfig:value
+Note   : Verfügbar ab v0.60
+
+value  : true|false
+```
+Einige Mods oder Scripte benutzen das Custom Data Feld ebenfalls. In diesem Fall kann man diesem Script mitteilen das dies so ist. Setzt man den Wert auf ```true``` so geht das Script davon aus, dass noch eine andere Konfiguration enthalten ist. D.h. dass die Konfiguration dieses Scripts eingeklammert werden muss. Dies erfolgt mit den Zeilen ```---//VIS``` und ```---```. Ein Beispiel:
+
+```
+# VIS Start config
+---//VIS
+display:0
+
+graphic:text
+font:DEBUG:0:0,0,0
+alignment:center
+text:Hello World
+
+# VIS configuration ends here
+---
+```
+
+Alle Angaben außerhalb der beiden Zeilen ```---//VIS``` und ```---``` werden vollständig ignoriert. Diese Konfiguration hat allerdings keinen Effekt auf das Custom Data Feld des Programmierbaren Blocks welches dieses Script ausführt.
+
+***
 ### Block konfigurieren
 ```
 Syntax : blockconfig:block
