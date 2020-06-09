@@ -1,4 +1,4 @@
-**Hinweis:**
+**Note:**
 With version 0.5 variables can be used in the configuration. More about variables can be found [here](https://github.com/dmorigin/se_mod_vis/wiki/Configuration-and-syntax#variables). I have adapted the complete list below accordingly.
 
 ***
