@@ -2,6 +2,8 @@ Industrial Cockpit - Small Grid
 
 Ship Overview + Console
 
+![](https://github.com/dmorigin/se_mod_vis/blob/master/graphics/quick_example_1x1sg_induscockpit.jpg)
+
 
 ***
 Configuration for the cockpit. Below there is a little modification of the system settings, to reroute the console output.
