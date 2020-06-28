@@ -6,13 +6,13 @@ A screen is considered a virtual screen. All graphics are displayed on this virt
 
 Screens are implemented as texture. A screen that you see in the game is a graphic model on which a texture is placed in one place, which contains the content you have defined. A block can also have several screens. For the administration such a block contains a SurfaceProvider. The individual screens can be obtained from the SurfaceProvider. The individual screens are addressed via an index. The first screen has the index 0 (NULL). Every other screen has an index > 0.
 
-## Grouping screens
+## Grouping LCD panels
 
-It is possible to combine several screens into one large screen. For this to work it is necessary to observe one condition. All individual screens must be identical. In general it is possible to mix screens. However, this can lead to unpredictable effects. In general it is important that the grouped screens have the same display area. If two different blocks have identical settings for the screen, they may well function together as one large screen.
+It is possible to combine several LCD panels into one large screen. For this to work it is necessary to observe one condition. All individual screens must be identical. In general it is possible to mix screens. However, this can lead to unpredictable effects. In general it is important that the grouped lcd panels have the same display area. If two different blocks have identical settings for the screen, they may well function together as one large screen.
 
-The screens can be grouped by assigning them to a group. A group consists only of a name. The first screen that the system sees and contains a group also creates the group. All other screens with the same group name are then added to this group.
+The screens can be grouped by assigning them to a group. A group consists only of a name. The first LCD panel that the system sees and contains a group also creates the group. All other LCD panels with the same group name are then added to this group.
 
-The last thing you need to do is to tell the system where each screen is located within the group. This is done by specifying a vector (x,y). The coordinate 0,0 is the upper left corner. The group is then expanded in the direction of the lower right corner.
+The last thing you need to do is to tell the system where each LCD panel is located within the group. This is done by specifying a vector (x,y). The coordinate 0,0 is the upper left corner. The group is then expanded in the direction of the lower right corner.
 
 A few small examples
 ```
