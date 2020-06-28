@@ -2,6 +2,8 @@ Simple Clock with Date
 
 Display and block size is variable.
 
+![](https://github.com/dmorigin/se_mod_vis/blob/master/graphics/quick_example_1x1vg_clock.jpg)
+
 ```
 display:0
 usetemplate:Default_BaseBlack
