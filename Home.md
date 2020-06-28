@@ -38,6 +38,7 @@ Space Engineers is a Game developed by Keen Software House. You can find more de
 * [Single Hydrogen Tank Overview - 1x1 Small Grid](https://github.com/dmorigin/se_mod_vis/wiki/Single-Hydrogen-Tank-Overview-1x1-Small-Grid)
 * [Remote Grid Name - 1x1 Corner LCD Small Grid](https://github.com/dmorigin/se_mod_vis/wiki/Remote-Grid-Name---1x1-Corner-LCD-Small-Grid)
 * [Ship Overview - Industrial Cockpit Small Grid](https://github.com/dmorigin/se_mod_vis/wiki/Ship-Overview---Industrial-Cockpit---Small-Grid)
+* [Simple Clock with Date](https://github.com/dmorigin/se_mod_vis/wiki/Simple-Clock-with-Date)
 
 ### Gradient
 
