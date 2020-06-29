@@ -63,6 +63,13 @@ check:onoff:$(blockname):$(isgroup)
 text:%blockname%
 color:$(fontheader)
 
+# === Background ===
+graphic:icon
+position:128,121:a
+size:256,142:a
+icon:Grid
+color:224,220,63
+
 # === Description ===
 graphic:text
 position:128,96:a
@@ -72,23 +79,41 @@ color:$(descriptioncolor)
 
 # === On / Off State ===
 graphic:text:on
-position:118,157:a
+position:118,150:a
 check:onoff:$(blockname):$(isgroup)
 alignment:right
 text:$(texton)
 gradient:0.0:$(greycolor)
 gradient:1.0:$(coloron)
 
+graphic:icon:on
+position:100,175:a
+size:40,40:a
+check:onoff:$(blockname):$(isgroup)
+icon:AH_BoreSight
+rotation:-90
+visibility:==:1
+color:$(coloron)
+
 graphic:text
-position:128,157:a
+position:128,150:a
 text:/
 alignment:center
 
 graphic:text:off
-position:138,157:a
+position:138,150:a
 check:onoff:$(blockname):$(isgroup)
 alignment:left
 text:$(textoff)
 gradient:0.0:$(greycolor)
 gradient:1.0:$(coloroff)
+
+graphic:icon:off
+position:156,175:a
+size:40,40:a
+check:onoff:$(blockname):$(isgroup)
+icon:AH_BoreSight
+rotation:-90
+visibility:==:1
+color:$(coloroff)
 ```
