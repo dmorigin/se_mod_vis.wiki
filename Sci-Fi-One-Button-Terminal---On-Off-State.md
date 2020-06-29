@@ -2,6 +2,8 @@ Sci-Fi One-Button Terminal
 
 Display On/Off State
 
+![](https://github.com/dmorigin/se_mod_vis/blob/master/graphics/quick_example_1x1lg_sf1btn.jpg)
+
 ```
 // ****************************
 //
