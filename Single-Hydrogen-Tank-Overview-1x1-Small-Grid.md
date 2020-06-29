@@ -44,7 +44,7 @@ graphic:text
 size:496,52:a
 position:256,35:a
 alignment:center
-check:oxygen:$(blockname):$(isgroup)
+check:hydrogen:$(blockname):$(isgroup)
 text:%blockname%
 color:$(fontheader)
 
