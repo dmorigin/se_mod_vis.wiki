@@ -1,7 +1,6 @@
 [Home](https://github.com/dmorigin/se_mod_vis/wiki)
 
-**Documentations**
-* [English](https://github.com/dmorigin/se_mod_vis/wiki/Documentation)
+* [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation)
   * [Getting Started](https://github.com/dmorigin/se_mod_vis/wiki/Getting-Started)
   * [Configuration and syntax](https://github.com/dmorigin/se_mod_vis/wiki/Configuration-and-syntax)
   * [Data types](https://github.com/dmorigin/se_mod_vis/wiki/Data-types)
