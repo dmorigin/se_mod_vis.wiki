@@ -5,11 +5,6 @@ This is a script for the programmable block (PB) in Space Engineers (SE). With t
 ### Space Engineers
 Space Engineers is a Game developed by Keen Software House. You can find more details about Keen Software House at his official Web Site at [https://www.keenswh.com/](https://www.keenswh.com/). Or visit his forum directly at [https://forums.keenswh.com/](https://forums.keenswh.com/).
 
-### Documentation
-
-* [English](https://github.com/dmorigin/se_mod_vis/wiki/Documentation)
-* [Deutsch](https://github.com/dmorigin/se_mod_vis/wiki/Dokumentation)
-
 ### Miscellaneous
 
 * [Available Icons](https://github.com/dmorigin/se_mod_vis/wiki/Show-all-Available-Icons)
