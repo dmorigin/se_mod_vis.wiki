@@ -14,6 +14,8 @@ The screens can be grouped by assigning them to a group. A group consists only o
 
 The last thing you need to do is to tell the system where each LCD panel is located within the group. This is done by specifying a vector (x,y). The coordinate 0,0 is the upper left corner. The group is then expanded in the direction of the lower right corner.
 
+![](https://github.com/dmorigin/se_mod_vis/blob/master/graphics/doc_screen_coords.jpg)
+
 A few small examples
 ```
 # Display group with 2 panels
