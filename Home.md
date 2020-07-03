@@ -2,6 +2,8 @@
 
 This is a script for the programmable block (PB) in Space Engineers (SE). With this script it is possible to show different information on a display in different ways.
 
+Read the [documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) for detailed informations or read the [starter guide](https://github.com/dmorigin/se_mod_vis/wiki/Getting-Started) for a quick start.
+
 ### Space Engineers
 Space Engineers is a Game developed by Keen Software House. You can find more details about Keen Software House at his official Web Site at [https://www.keenswh.com/](https://www.keenswh.com/). Or visit his forum directly at [https://forums.keenswh.com/](https://forums.keenswh.com/).
 
