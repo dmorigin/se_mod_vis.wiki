@@ -1,8 +1,8 @@
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) > System configuration
 
-The system configuration maps basic settings that apply to the script as a whole. This configuration is made in the Custom Data field of the PB.
+The system configuration maps basic settings that apply to the script as a whole. This configuration is made in the ```Custom Data``` field of the PB.
 
-## Configurations:
+## Settings:
 
 ### Filter for blocks with displays
 ```
