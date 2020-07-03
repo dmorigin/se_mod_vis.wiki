@@ -91,13 +91,13 @@ To use a variable, the name of the variable is put in round brackets. The whole 
 
 ## Data Types
 
-|Data Type|Example|Description|
-|------------|------------|------------|
-|Boolean|true, false|This data type knows only two states. True or False. In the configuration it is therefore represented with the two keywords "true" and "false". In the documentation the data type is specified with "bool".|
-|Integers|-10, 9|Integers are displayed exactly as they are known. They may only contain the characters 0 to 9 and the hyphen at the beginning if the value is to be negative. In the documentation, the data type is specified as "int".|
-|Floating point|3.932|Floating point numbers are an approximate representation of a real number. The set of floating point numbers is a subset of the rational numbers. It may only contain the characters 0 to 9 and the period '.' to separate the decimal places and the hyphen at the beginning for a negative value. In the documentation, the data type is specified as "float".|
-|Strings|Hello|Strings are a collection of arbitrary characters. Almost. Currently not allowed are the colon ':' and '\n' ( New Line ). Since they are part of the syntax. It is planned to allow strings to be enclosed in double quotes to remove the restriction with the colon. In the documentation the data type is specified with "string".|
-|Vector|1.0,2.0,3.0|Vectors consist of at least 2 scalars (floating point number). They are mainly used to give coordinates. Vectors with 2 to 4 axes are supported. The scalars are separated with a comma ';'. The axes are named as follows: x,y,z,w. In the documentation, the data type is specified with "vec2|vec3|vec4".|
-|Color|255,255,255|The color model used here is the RGB model with integers. Here, the values for the colors red, green and blue are given with an integer value between 0 and 255. The value 0 is the smallest illumination and 255 the maximum. Optionally, an alpha value can also be specified. The individual colors are separated with a comma, as with vectors. In the documentation the data type is specified with "color".|
+|Data Type|Short|Example|Description|
+|------------|------------|------------|------------|
+|Boolean|bool|true, false|This data type knows only two states. True or False. In the configuration it is therefore represented with the two keywords "true" and "false". In the documentation the data type is specified with "bool".|
+|Integers|int|-10, 9|Integers are displayed exactly as they are known. They may only contain the characters 0 to 9 and the hyphen at the beginning if the value is to be negative. In the documentation, the data type is specified as "int".|
+|Floating point|float|3.932|Floating point numbers are an approximate representation of a real number. The set of floating point numbers is a subset of the rational numbers. It may only contain the characters 0 to 9 and the period '.' to separate the decimal places and the hyphen at the beginning for a negative value. In the documentation, the data type is specified as "float".|
+|Strings|string|Hello|Strings are a collection of arbitrary characters. Almost. Currently not allowed are the colon ':' and '\n' ( New Line ). Since they are part of the syntax. It is planned to allow strings to be enclosed in double quotes to remove the restriction with the colon. In the documentation the data type is specified with "string".|
+|Vector|vec2,vec3,vec4|1.0,2.0,3.0|Vectors consist of at least 2 scalars (floating point number). They are mainly used to give coordinates. Vectors with 2 to 4 axes are supported. The scalars are separated with a comma ';'. The axes are named as follows: x,y,z,w. In the documentation, the data type is specified with "vec2|vec3|vec4".|
+|Color|color|255,255,255|The color model used here is the RGB model with integers. Here, the values for the colors red, green and blue are given with an integer value between 0 and 255. The value 0 is the smallest illumination and 255 the maximum. Optionally, an alpha value can also be specified. The individual colors are separated with a comma, as with vectors. In the documentation the data type is specified with "color".|
 
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) > Configuration and syntax
