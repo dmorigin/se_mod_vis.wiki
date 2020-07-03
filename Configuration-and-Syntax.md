@@ -16,7 +16,7 @@ key2:option1:option2
 
 A configuration can be structured in a hierarchy. This means that some settings allow further settings that are only valid if they are under this setting. Here is a small example. If you want to configure a screen you have to do this with the keyword ```screen```. Any configuration of graphics is only allowed below the setting of a ```screen```.
 
-![](https://github.com/dmorigin/se_mod_vis/blob/master/graphics/syntax_structure.jpg)
+![](https://github.com/dmorigin/se_mod_vis/blob/master/graphics/doc_syntax_structure.jpg)
 
 ```
 screen:0
