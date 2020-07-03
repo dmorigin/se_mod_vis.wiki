@@ -2,7 +2,7 @@
 
 * [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation)
   * [Getting Started](https://github.com/dmorigin/se_mod_vis/wiki/Getting-Started)
-  * [Configuration and syntax](https://github.com/dmorigin/se_mod_vis/wiki/Configuration-and-syntax)
+  * [Configuration and Syntax](https://github.com/dmorigin/se_mod_vis/wiki/Configuration-and-Syntax)
   * [Data types](https://github.com/dmorigin/se_mod_vis/wiki/Data-types)
   * [System configuration](https://github.com/dmorigin/se_mod_vis/wiki/System-configuration)
   * [Templates](https://github.com/dmorigin/se_mod_vis/wiki/Templates)
