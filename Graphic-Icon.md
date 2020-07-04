@@ -9,7 +9,7 @@ With this graphic various symbols can be placed on a screen. There are two types
 ### Implemented symbols
 
 * VIS_Icon_Delimiter: Places a rounded line there.
-* VIS_Icon_Border: Places a border.
+* VIS_Icon_BorderSimple: Places a border.
 
 ## Configuration
 
