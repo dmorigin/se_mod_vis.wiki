@@ -56,9 +56,10 @@ A graphic is always displayed exactly when the expression of ```visibility``` is
 The lower monitor also has 2 special features. Not much is displayed there. But here is played with the interval and the data collector ```shipcontroller``` is used. On this monitor we want to show the current speed and the current weight. For the display of the speed an interval of 5sec (default) for the update is not helpful. Therefore we will change the whole thing a bit.
 
 ```
-display:3
+screen:3
 refresh:1.05
-usetemplate:Default_Base
+font:debug:0.8:179,237,255
+bgcolor:0,88,151
 ```
 The interval for the monitor is set here to every 1.05sec with the configuration ```refresh:1.05```. In general it is not recommended to set the interval too low. In most cases this is not necessary. In this case however, the default value is too high. This makes the speed display look inconsistent. But you should consider when to shorten the interval. If you do, it is recommended to keep the number of graphics low for this display. Because the whole display is always redrawn.
 
@@ -86,8 +87,9 @@ And last but not least. The complete configuration of all monitors for the cockp
 # Display used for console output
 
 # <=== DISPLAY: Top Middle ===>
-display:1
-usetemplate:Default_Base
+screen:1
+font:debug:0.8:179,237,255
+bgcolor:0,88,151
 
 graphic:text
 position:128,10:a
@@ -108,8 +110,9 @@ check:inventory:[DS-02] Storage:true
 icon:true
 
 # <=== DISPLAY: Top Right ===>
-display:2
-usetemplate:Default_Base
+screen:2
+font:debug:0.8:179,237,255
+bgcolor:0,88,151
 
 graphic:curvedbar:capacity
 position:85,85:a
@@ -163,9 +166,10 @@ icon:IconEnergy
 color:240,59,32
 
 # <=== DISPLAY: Bottom ===>
-display:3
+screen:3
 refresh:1.05
-usetemplate:Default_Base
+font:debug:0.8:179,237,255
+bgcolor:0,88,151
 
 graphic:icon
 position:21,64:a
