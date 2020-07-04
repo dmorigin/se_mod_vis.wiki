@@ -53,8 +53,9 @@ This example shows how a value can be displayed. Variables can only be displayed
 And now the complete configuration of an LCD panel which generates the screenshot above. Please note that if you change the names for your blocks accordingly.
 
 ```
-display:0
-usetemplate:Default_Transparent
+screen:0
+font:debug:0.8:0,88,151
+bgcolor:0,0,0
 
 #Header
 graphic:text
