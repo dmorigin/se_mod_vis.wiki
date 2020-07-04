@@ -45,7 +45,7 @@ $greycolor:45,53,53
 // Begin Display Config
 //
 // =============================
-display:0
+screen:0
 font:$(font):$(fontsize):$(fontcolor)
 bgcolor:$(bgcolor)
 
