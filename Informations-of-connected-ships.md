@@ -64,8 +64,9 @@ $coloryellow:206,198,58
 $colorgreen:33,151,55
 $colorborder:255,255,255
 
-display:0:$(name):0,0
-usetemplate:Default_BaseBlack
+screen:0:$(name):0,0
+font:debug:0.8:255,255,255
+bgcolor:0,0,0
 
 # == Title
 graphic:text
