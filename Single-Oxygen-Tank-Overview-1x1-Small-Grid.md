@@ -28,7 +28,7 @@ $isgroup:false
 // Begin Display Config
 //
 // =============================
-display:0
+screen:0
 font:$(font):$(fontsize):$(fontcolor)
 bgcolor:$(bgcolor)
 
