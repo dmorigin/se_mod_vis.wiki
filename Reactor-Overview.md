@@ -9,7 +9,8 @@ With version 0.50 variables are also allowed in the configuration. I'm going to 
 // Variables
 // Use this section to configure this display
 // ********************************************
-$template:Default_Transparent
+$font:DEBUG
+$fontsize:0.8
 $title:Reactors
 
 # colors
@@ -62,7 +63,8 @@ Finally, as always, the complete configuration of the screen. Copy the content a
 // Variables
 // Use this section to configure this display
 // ********************************************
-$template:Default_Transparent
+$font:DEBUG
+$fontsize:0.8
 $title:Reactors
 
 # colors
@@ -74,9 +76,9 @@ $bgcolor:0,0,0
 // ********************************************
 // Display Settings
 // ********************************************
-display:0
-usetemplate:$(template)
-font:::$(textcolor)
+screen:0
+font:$(font):$(fontsize):$(textcolor)
+bgcolor:$(bgcolor)
 
 graphic:text
 position:0.5,0.04:r
