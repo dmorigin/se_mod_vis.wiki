@@ -3,8 +3,9 @@ Some time ago I revised the old script BatteryStatus. More information about thi
 Here I give a small view on how to get a similar display as with BatteryStatus.
 
 ```
-display:0
-usetemplate:Default_Transparent
+screen:0
+font:debug:0.8:0,88,151
+bgcolor:0,0,0
 
 graphic:text
 position:0.0,0.05:r
