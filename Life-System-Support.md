@@ -133,8 +133,9 @@ The following is the complete configuration from the custom data block of my tra
 ```
 $lifesystem:[FSP-301] H2O Systems
 
-display:0
-usetemplate:Default_Transparent
+screen:0
+font:debug:0.8:0,88,151
+bgcolor:0,0,0
 
 graphic:text
 position:0.5,0.04:r
