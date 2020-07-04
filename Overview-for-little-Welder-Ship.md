@@ -53,7 +53,7 @@ Next, the lines of the list are changed. Generally, the graphic ```list``` tries
 ***
 In the following the complete configuration.
 ```
-display:0
+screen:0
 
 graphic:bar:capacity
 position:25,134:a
