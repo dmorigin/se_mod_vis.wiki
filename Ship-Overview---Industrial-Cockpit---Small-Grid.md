@@ -35,7 +35,7 @@ $inventorygrp:true
 # Display used for console output
 
 # <=== DISPLAY: Top Middle ===>
-display:1
+screen:1
 font:$(font):$(fontsize):$(fontcolor)
 bgcolor:$(bgcolor)
 
@@ -59,7 +59,7 @@ check:inventory:[DS-02] Storage:true
 icon:true
 
 # <=== DISPLAY: Top Right ===>
-display:2
+screen:2
 font:$(font):$(fontsize):$(fontcolor)
 bgcolor:$(bgcolor)
 
@@ -115,7 +115,7 @@ icon:IconEnergy
 color:240,59,32
 
 # <=== DISPLAY: Bottom ===>
-display:3
+screen:3
 refresh:1.05
 font:$(font):$(fontsize):$(fontcolor)
 bgcolor:$(bgcolor)
