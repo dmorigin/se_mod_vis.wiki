@@ -5,9 +5,9 @@ If you restart somewhere and build up a first small base, you have to solve seve
 In this example absolute position and size information is given. It uses the simple LCD panel, which is 1 block in size. First we make a small basic setting:
 
 ```
-display:0
-usetemplate:Default_BaseBlack
+screen:0
 font:debug:0.0:0,88,151
+bgcolor:0,0,0
 ```
 First we use the standard template for the black background. It usually uses a white font. This is overwritten with a nice shade of blue.
 
