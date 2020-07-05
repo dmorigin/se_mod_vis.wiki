@@ -4,12 +4,12 @@
 
 To understand all the following configurations a few words in advance. Before we can really get started. The structure of the configuration follows 2 principles.
 1. It is line based. This means that there is always exactly one setting per line.
-2. It is key & options based. This means that a single setting always consists of a keyword and the associated options. The key and options are separated by the colon ":". How many options a setting allows depends on the setting itself.
+2. It is key & parameter based. This means that a single setting always consists of a keyword and the associated options. The key and parameters are separated by the colon ":". How many parameters a setting allows depends on the setting itself.
 
 A small example:
 ```
-key1:option1
-key2:option1:option2
+key1:parameter1
+key2:parameter1:parameter2
 ```
 
 ## Hierarchy
@@ -69,7 +69,7 @@ check:oxygen
 
 ## Variables
 
-With version v0.50 it is possible to define variables within a configuration. Variables can be defined everywhere and you can assign any value to them. A variable consists of a key-value pair. Leading with a ```$``` Dollar sign. The variable can then be used anywhere in the configuration. The value assigned to the variable is then used as the option parameter.
+With version v0.50 it is possible to define variables within a configuration. Variables can be defined everywhere and you can assign any value to them. A variable consists of a key-value pair. Leading with a ```$``` Dollar sign. The variable can then be used anywhere in the configuration. The value assigned to the variable is then used as the value parameter.
 
 The following example shows how to create a variable with different values.
 ```
