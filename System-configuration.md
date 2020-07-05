@@ -7,21 +7,26 @@ The system configuration maps basic settings that apply to the script as a whole
 ### Filter for blocks with screens
 ```
 Syntax : displaytag:name
-Default: "[VIS]"
-
-name: string
 ```
 
 Here you can define the name that the system uses to search for available blocks. Each block is listed which has at least one screen. If the name of such a block contains the value specified here, the system uses it.
 
+|Parameter|Type|Default|Description|
+|----------|----------|----------|----------|
+|name|string|[VIS]|Speficies the name of the tag that you want to use.|
+
+***
+
 ### Console
 ```
 Syntax: console:name:index
-
-name : string
-index: integer
 ```
-This configuration allows you to redirect the console output to another screen. The name of the block to be used for the new output is expected as parameter. The second parameter specifies the index of the respective LCD panel. The default value is 0 (NULL).
+This setting allows you to redirect the console output to another screen. 
+
+|Parameter|Type|Optional|Default|Description|
+|----------|----------|----------|----------|----------|
+|name|string|No|Empty|The name of the block to be used for the new output.|
+|index|int|Yes|0|specifies the index of the respective LCD panel.|
 
 ***
 
@@ -41,32 +46,35 @@ With this setting it is possible to correct the visible area of an LCD panel.
 |position|vec2|0,0|set the position of the visible area. This parameter can also be omitted. In this case it is set to the value 0.0. It is only necessary if the range does not start at the upper left corner.|
 
 ***
+
 ### Maximum speed
 ```
-Syntax : maxspeed:value
+Syntax : maxspeed:speed
 Note   : Available at v0.42
-Default: 100
-
-value: float
 ```
 
-This setting allows you to specify the maximum possible speed which ships can fly. The default value is 100m/s. Unfortunately I don't know of any possibility to determine this value automatically. But there are some speed mods which increase the maximum speed, so this configuration was used as a workaround.
+This setting allows you to specify the maximum possible speed which ships can fly. The default value is 100m/s. Unfortunately I don't know of any possibility to determine this value automatically. But there are some speed mods which increase the maximum speed, so this setting was used as a workaround.
+
+|Parameter|Type|Default|Description|
+|----------|----------|----------|----------|
+|speed|float|100.0|The new maximum speed in your environment. The value is in m/s.|
 
 ***
+
 ### Maximum quantity of an object
 ```
-Syntax : itemamount:item:value
+Syntax : itemamount:item:amount
 Note   : Verfügbar ab v0.42
-
-item : string
-value: int
 ```
 
-A maximum value is required for the display of a progress bar or the display in lists. Objects do not have such a maximum value. However, you generally want to have a certain amount of material in stock. So that this does not have to be determined individually each time, there is a default value for these objects or their groups. You can use this configuration to change exactly this default value.
+A maximum value is required for the display of a progress bar or the display in lists. Items do not have such a maximum value. However, you generally want to have a certain amount of material in stock. So that this does not have to be determined individually each time, there is a default value for these items or their groups. You can use this setting to change exactly this default value.
 
 Unless otherwise specified in the ```check``` setting of the data collector ```inventory```, this value is always used.
 
-With the first parameter ```item``` the name of the respective item is expected. A list of possible items can be viewed [here](https://github.com/dmorigin/se_mod_vis/wiki/Show-all-Available-Icons). You can specify a single item as well as a group. The second parameter ```value``` specifies the amount which is to be used as maximum value.
+|Parameter|Type|Default|Description|
+|----------|----------|----------|----------|
+|item|string|Empty|The name of the respective item is expected. A list of possible items can be viewed [here](https://github.com/dmorigin/se_mod_vis/wiki/Show-all-Available-Icons). You can specify a single item as well as a group.|
+|amount|int|0|Specifies the amount which is to be used as maximum value.|
 
 Some examples:
 ```
@@ -85,13 +93,16 @@ It is not necessary to specify the prefix ```MyObjectBuilder_```.
 ```
 Syntax : recointerval:seconds
 Note : Available from v0.52c
-
-seconds : float
 ```
 
 The reconstruction of the data collectors is performed at intervals. It ensures that the script can react to changes. This can be e.g. if you have added a block or if a block was destroyed by fire. With the help of this setting you can define the time span after which such a reconstruction of the data collectors should take place. The default value is 30sec. A shorter interval ensures a faster reaction to changes. But also for a higher load. A larger interval ensures less load, but it takes longer for the script to notice changes.
 
+|Parameter|Type|Default|Description|
+|----------|----------|----------|----------|
+|seconds|float|30.0|Specifies the interval in seconds.|
+
 ***
+
 ### Share custom data field with other mod/script
 ```
 Syntax : shareconfig:value
