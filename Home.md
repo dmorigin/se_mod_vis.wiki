@@ -26,7 +26,7 @@ Space Engineers is a Game developed by Keen Software House. You can find more de
 * [Overview for a little Welder Ship](https://github.com/dmorigin/se_mod_vis/wiki/Overview-for-little-Welder-Ship)
 * [Example for Industrial Cockpit](https://github.com/dmorigin/se_mod_vis/wiki/Example-for-Industrial-Cockpit)
 * [Informations of connected ships](https://github.com/dmorigin/se_mod_vis/wiki/Informations-of-connected-ships)
-* [Create a display group](https://github.com/dmorigin/se_mod_vis/wiki/Zwei-Bildschirme-verbinden)
+* [Create a display group](https://github.com/dmorigin/se_mod_vis/wiki/Connect-to-Screens)
 
 ### Quick Examples
 
