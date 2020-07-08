@@ -1,4 +1,4 @@
-[Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) > Display
+[Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) > Screens
 
 A screen is considered a virtual screen. All graphics are displayed on this virtual screen, but not on the actual screen. This allows us to combine several screens into a group. This allows all graphics to be extended over all screens in the group. Therefore we always speak of a virtual screen and a physical screen.
 
@@ -130,4 +130,4 @@ With this setting a new graphic is started. Which graphics are available can you
 
 Further parameters can be assigned to the setting. However, these are dependent on the graphic used.
 
-[Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) > Display
+[Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) > Screens
