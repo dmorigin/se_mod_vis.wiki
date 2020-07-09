@@ -40,28 +40,40 @@ The graphic Text contains the following additional configuration options in addi
 ### Font
 ```
 Syntax: font:name:size:color
-
-name : string
-size : float
-color: color
 ```
-Normally the font configuration is used by the template. However, it can be set individually for this text. This is done with this specification. With the first value "name" the font is selected. The second value "size" specifies the size of the font. This value is special. If the value is 0 (NULL), the size of the font is determined automatically using the "size" configuration.
+
+|Parameter|Type|Optional|Default|Description|
+|----------|----------|----------|----------|----------|
+|name|string|Yes|DEBUG|Specifies the name of the font.|
+|size|float|Yes|0.0|The size of the font. The size isn't pixel based.|
+|color|color|Yes|179, 237, 255|The color of the font.|
+
+This setting can be used to override the setting set for the screen. The default value for the font size is zero. If this remains at zero, either the font size is taken from the screen setting or it is determined automatically. The font size can only be determined automatically if a specific size has been set for the graphic.
+
+***
 
 ### Alignment
 ```
-Syntax : alignment:value
-Default: left
-
-value: left|l|center|c|right|r
+Syntax: alignment:value
 ```
-Specifies the alignment of the font. This is important when positioning the font. If the alignment is centered, the font is displayed in the middle of the specified position. If the alignment is left, the position is the beginning of the text. If it is right-aligned, the position is the end of the text. If this configuration is not set, the value of the template is used.
+
+|Parameter|Type|Default|Description|
+|----------|----------|----------|----------|
+|value|enum(center,c,left,l,right,r)|left|Specifies the alignment of the font.|
+
+Specifies the alignment of the font. This is important when positioning the font. If the alignment is centered, the font is displayed in the middle of the specified position. If the alignment is left, the position is the beginning of the text. If it is right-aligned, the position is the end of the text. If this configuration is not set, the value of the screen setting is used.
+
+***
 
 ### Add text line
 ```
 Syntax: text:value
-
-value: string
 ```
-A single line of text can be defined here. If you want to have a multiline text, you can simply specify this configuration multiple times.
+
+|Parameter|Type|Default|Description|
+|----------|----------|----------|----------|
+|text|string|Empty|Specifies the text for a single line.|
+
+A single line of text can be defined here. If you want to have a multi line text, you can simply specify this configuration multiple times.
 
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) > [Graphics](https://github.com/dmorigin/se_mod_vis/wiki/Graphics) > Graphic Text
