@@ -48,6 +48,8 @@ The list of possible styles
 * **segments**: Representation is made by a bar which is divided into individual segments. The segments are contiguous, where each segment has the color of the gradient that was specified.
 * **tiles**: The bar is represented by separate blocks. The number of blocks can be specified, as well as the distance between the blocks. The color of each block is interpolated linearly between the thresholds.
 
+***
+
 ### Border
 ```
 Syntax : border:size:sizeType:color
@@ -59,6 +61,10 @@ sizeType: relative|r|absolute|a
 ```
 Defines the size of the border. If the border has a size value of 0, no border is displayed.
 
+**Notice: This setting is moved to the general graphic settings! See [here](https://github.com/dmorigin/se_mod_vis/wiki/Graphics#border)**
+
+***
+
 ### Background color
 ```
 Syntax : bgcolor:value
@@ -67,5 +73,7 @@ Default: 179,237,255,50
 value: color
 ```
 Specifies the color of the background. The background is the part that is displayed behind the actual bar. It always fills the entire bar.
+
+**Notice: Setting is deprecated! Use the [https://github.com/dmorigin/se_mod_vis/wiki/Graphics#background](background) setting instead!**
 
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) > [Graphics](https://github.com/dmorigin/se_mod_vis/wiki/Graphics) > Graphic Bar
