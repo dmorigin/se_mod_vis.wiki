@@ -74,6 +74,6 @@ value: color
 ```
 Specifies the color of the background. The background is the part that is displayed behind the actual bar. It always fills the entire bar.
 
-**Notice: Setting is deprecated! Use the [https://github.com/dmorigin/se_mod_vis/wiki/Graphics#background](background) setting instead!**
+**Notice: Setting is deprecated! Use the [background](https://github.com/dmorigin/se_mod_vis/wiki/Graphics#background) setting instead!**
 
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) > [Graphics](https://github.com/dmorigin/se_mod_vis/wiki/Graphics) > Graphic Bar
