@@ -1,6 +1,6 @@
 [Home](https://github.com/dmorigin/se_mod_vis/wiki) > [Documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentation) > [Graphics](https://github.com/dmorigin/se_mod_vis/wiki/Graphics) > Graphic Bar
 
-This is not a bar where you can get drinks, but a bar that stands for a value. This value is either between 0.0 and 1.0 or between -1.0 and +1.0. As soon as the minimum value is negative, the bar becomes double sided.
+This is not a bar where you can get drinks, but a progress bar that stands for a value. This value is either between 0.0 and 1.0 or between -1.0 and +1.0. As soon as the minimum value is negative, the progress bar becomes double sided.
 
 **This graphic allows all data collectors.**
 
@@ -8,11 +8,11 @@ This is not a bar where you can get drinks, but a bar that stands for a value. T
 
 ### Different styles
 
-It is possible to select different styles for the bar display. The style you choose has certain options that are required for the bar. These must be specified during configuration. If no style is specified, a simple bar with vertical alignment will be displayed.
+It is possible to select different styles for the bar display. The style you choose has certain options that are required for the bar. These must be specified during configuration. If no style is specified, a simple bar will be displayed.
 
 ### Set size
 
-With version 0.45 the progress bar can be rotated freely. This has a direct influence on the size specifications. Normally the frame is defined here, which indicates how large a graphic should be. The free rotation changes this. For progress bars, the X-axis indicates the thickness (or width). The Y-axis on the other hand indicates the length of the progress bar.
+With version 0.45 the progress bar can be rotated freely. This has a direct influence on the size setting. Normally the frame is defined here, which indicates how large a graphic should be. The free rotation changes this. For progress bars, the X-axis indicates the thickness (or width). The Y-axis on the other hand indicates the length of the progress bar.
 
 ## Configuration
 
