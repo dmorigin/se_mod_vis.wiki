@@ -5,7 +5,7 @@ This graphic is a bit special. It does not support any data collectors. It doesn
 ![](https://github.com/dmorigin/se_mod_vis/blob/master/graphics/doc_graphic_test.jpg)
 
 ```
-display:0
+screen:0
 
 graphic:test
 ```
