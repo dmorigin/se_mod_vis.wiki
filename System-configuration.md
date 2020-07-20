@@ -4,7 +4,7 @@ The system configuration maps basic settings that apply to the script as a whole
 
 ## Settings:
 
-### Filter for blocks with screens
+### Tag blocks with screens
 ```
 Syntax : displaytag:name
 ```
