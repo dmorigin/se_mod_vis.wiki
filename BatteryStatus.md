@@ -1,11 +1,31 @@
-Some time ago I revised the old script BatteryStatus. More information about this script can be found [here](https://github.com/dmorigin/se_mod_battery_status). I had planned to write this script completely new. Because it still uses the old method for displaying graphics. This form has some disadvantages. But this has never happened. The reason is this script here. Because it allows a similar display as the old script. There are a lot of additional configuration possibilities. Because you can set and display everything possible in VIS.
+1x1 LCD-Panel Large Grid
 
-Here I give a small view on how to get a similar display as with BatteryStatus.
+Battery Status
+
+![](https://i.imgur.com/VxsVmV1.jpg)
 
 ```
+// =============================
+//
+// Variables
+//
+// =============================
+$font:DEBUG
+$fontsize:0.8
+$fontcolor:255,255,255
+
+$textcolor:0,88,151
+$bgcolor:0,0,0
+
+// =============================
+//
+// Begin Display Config
+//
+// =============================
 screen:0
-font:debug:0.8:0,88,151
-bgcolor:0,0,0
+font:$(font):$(fontsize):$(fontcolor)
+alignment:left
+bgcolor:$(bgcolor)
 
 graphic:text
 position:0.0,0.05:r
@@ -33,6 +53,7 @@ gradient:0.2:0,255,0
 graphic:icon
 position:0.5,0.14:r
 size:1.0,0.01:r
+color:$(textcolor)
 icon:SquareSimple
 
 graphic:battery
@@ -41,7 +62,3 @@ size:1.0,0.85:r
 check:battery
 margin:10
 ```
-
-The version is for a transparent LCD. Since the background is black, this version can also be used for any other screen. The whole thing looks something like this:
-
-![](https://i.imgur.com/VxsVmV1.jpg)
