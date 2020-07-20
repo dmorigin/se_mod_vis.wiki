@@ -19,7 +19,6 @@ Space Engineers is a Game developed by Keen Software House. You can find more de
 
 * [BatteryStatus](https://github.com/dmorigin/se_mod_vis/wiki/BatteryStatus)
 * [Base Overview](https://github.com/dmorigin/se_mod_vis/wiki/HowTo---Base-Overview)
-* [Jump Drive Overview](https://github.com/dmorigin/se_mod_vis/wiki/Jump-Drives-Overview)
 * [Docking System with Pistons](https://github.com/dmorigin/se_mod_vis/wiki/Docking-System-with-Pistons)
 * [Overview for a little Welder Ship](https://github.com/dmorigin/se_mod_vis/wiki/Overview-for-little-Welder-Ship)
 * [Example for Industrial Cockpit](https://github.com/dmorigin/se_mod_vis/wiki/Example-for-Industrial-Cockpit)
@@ -37,6 +36,7 @@ Space Engineers is a Game developed by Keen Software House. You can find more de
 * [Sci-Fi One-Button Terminal- OnOff State](https://github.com/dmorigin/se_mod_vis/wiki/Sci-Fi-One-Button-Terminal---On-Off-State)
 * [Reactor Overview - 1x1 LCD-Panel Large Grid](https://github.com/dmorigin/se_mod_vis/wiki/Reactor-Overview-1x1-LCD-Panel-Large-Grid)
 * [Life System Support - 1x1 LCD-Panel Large Grid](https://github.com/dmorigin/se_mod_vis/wiki/Life-System-Support)
+* [Jump Drive Overview - 1x1 LCD-Panel Large Grid](https://github.com/dmorigin/se_mod_vis/wiki/Jump-Drives-Overview)
 
 ### Gradient
 
