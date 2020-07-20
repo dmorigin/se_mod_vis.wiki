@@ -32,7 +32,7 @@ This setting allows you to redirect the console output to another screen.
 
 ***
 
-### Setup the PB Update Frequency
+### PB Update Frequency
 ```
 Syntax : updatefrequency:value
 Note   : Available from v0.71c
