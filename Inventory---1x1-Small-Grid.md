@@ -2,7 +2,7 @@
 
 Inventory Overview
 
-
+![](https://github.com/dmorigin/se_mod_vis/blob/master/graphics/quick_example_1x1sg_inventory.jpg)
 
 ```
 // =============================
