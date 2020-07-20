@@ -38,6 +38,7 @@ Space Engineers is a Game developed by Keen Software House. You can find more de
 * [Life System Support - 1x1 LCD-Panel Large Grid](https://github.com/dmorigin/se_mod_vis/wiki/Life-System-Support)
 * [Jump Drive Overview - 1x1 LCD-Panel Large Grid](https://github.com/dmorigin/se_mod_vis/wiki/Jump-Drives-Overview)
 * [Hydrogen Overview - 1x1 LCD-Panel Large Grid](https://github.com/dmorigin/se_mod_vis/wiki/Hydrogen-Overview)
+* [Weapon Overview - 1x1 LCD-Panel Large Grid](https://github.com/dmorigin/se_mod_vis/wiki/Weapon-Overview)
 
 ### Gradient
 
