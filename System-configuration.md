@@ -32,6 +32,26 @@ This setting allows you to redirect the console output to another screen.
 
 ***
 
+### Setup the PB Update Frequency
+```
+Syntax : updatefrequency:value
+Note   : Available from v0.71c
+```
+
+|Parameter|Type|Default|Description|
+|----------|----------|----------|----------|
+|value|enum(fast,normal,slow)|normal|Speficies the how fast VIS is processing jobs.|
+
+This setting can be used to define the interval at which the PB is to be called. This has a direct influence on how fast everything is processed. In the server environment it makes sense not to set the value to 'fast'. This can have a negative effect on the performance of the server.
+
+|Value|Tick Interval|
+|----------|----------|
+|fast|Update every 1 tick|
+|normal|Update every 10 ticks|
+|slow|Update every 100 ticks|
+
+***
+
 ### Fix visible area
 ```
 Syntax: rtfixsize:typeid:index:size:position
