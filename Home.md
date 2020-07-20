@@ -19,7 +19,6 @@ Space Engineers is a Game developed by Keen Software House. You can find more de
 
 * [Base Overview](https://github.com/dmorigin/se_mod_vis/wiki/HowTo---Base-Overview)
 * [Docking System with Pistons](https://github.com/dmorigin/se_mod_vis/wiki/Docking-System-with-Pistons)
-* [Overview for a little Welder Ship](https://github.com/dmorigin/se_mod_vis/wiki/Overview-for-little-Welder-Ship)
 * [Example for Industrial Cockpit](https://github.com/dmorigin/se_mod_vis/wiki/Example-for-Industrial-Cockpit)
 * [Informations of connected ships](https://github.com/dmorigin/se_mod_vis/wiki/Informations-of-connected-ships)
 * [Create a display group](https://github.com/dmorigin/se_mod_vis/wiki/Connect-to-Screens)
@@ -40,6 +39,7 @@ Space Engineers is a Game developed by Keen Software House. You can find more de
 * [Weapon Overview - 1x1 LCD-Panel Large Grid](https://github.com/dmorigin/se_mod_vis/wiki/Weapon-Overview)
 * [Ship Overview - 1x1 Control Seat Large Grid](https://github.com/dmorigin/se_mod_vis/wiki/1x1-Control-Seat---Large-Grid---Ship-Overview)
 * [BatteryStatus - 1x1 LCD-Panel Large Grid](https://github.com/dmorigin/se_mod_vis/wiki/BatteryStatus)
+* [Welder Ship Overview - Open Seat Sall Grid](https://github.com/dmorigin/se_mod_vis/wiki/Welder-Ship-Overview)
 
 ### Gradient
 
