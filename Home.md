@@ -39,7 +39,8 @@ Space Engineers is a Game developed by Keen Software House. You can find more de
 * [Weapon Overview - 1x1 LCD-Panel Large Grid](https://github.com/dmorigin/se_mod_vis/wiki/Weapon-Overview)
 * [Ship Overview - 1x1 Control Seat Large Grid](https://github.com/dmorigin/se_mod_vis/wiki/1x1-Control-Seat---Large-Grid---Ship-Overview)
 * [BatteryStatus - 1x1 LCD-Panel Large Grid](https://github.com/dmorigin/se_mod_vis/wiki/BatteryStatus)
-* [Welder Ship Overview - Open Seat Sall Grid](https://github.com/dmorigin/se_mod_vis/wiki/Welder-Ship-Overview)
+* [Welder Ship Overview - Open Seat Small Grid](https://github.com/dmorigin/se_mod_vis/wiki/Welder-Ship-Overview)
+* [Inventory - 1x1 LCD-Panel Small Grid](https://github.com/dmorigin/se_mod_vis/wiki/Inventory---1x1-Small-Grid)
 
 ### Gradient
 
