@@ -49,10 +49,11 @@ With this setting it is possible to correct the visible area of an LCD panel.
 
 ***
 
-### Maximum speed
+### Maximum ship speed
 ```
 Syntax : maxspeed:speed
-Note   : Available at v0.42
+Syntax : maxshipspeed:speed
+Note   : Available at v0.42. Setting ''maxspeed' is deprecated! Use 'maxshipspeed' instead!
 ```
 
 |Parameter|Type|Default|Description|
