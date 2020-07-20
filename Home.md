@@ -20,7 +20,6 @@ Space Engineers is a Game developed by Keen Software House. You can find more de
 * [BatteryStatus](https://github.com/dmorigin/se_mod_vis/wiki/BatteryStatus)
 * [Base Overview](https://github.com/dmorigin/se_mod_vis/wiki/HowTo---Base-Overview)
 * [Life System Support](https://github.com/dmorigin/se_mod_vis/wiki/Life-System-Support)
-* [Reactor Overview](https://github.com/dmorigin/se_mod_vis/wiki/Reactor-Overview)
 * [Jump Drive Overview](https://github.com/dmorigin/se_mod_vis/wiki/Jump-Drives-Overview)
 * [Docking System with Pistons](https://github.com/dmorigin/se_mod_vis/wiki/Docking-System-with-Pistons)
 * [Overview for a little Welder Ship](https://github.com/dmorigin/se_mod_vis/wiki/Overview-for-little-Welder-Ship)
@@ -37,6 +36,7 @@ Space Engineers is a Game developed by Keen Software House. You can find more de
 * [Ship Overview - Industrial Cockpit Small Grid](https://github.com/dmorigin/se_mod_vis/wiki/Ship-Overview---Industrial-Cockpit---Small-Grid)
 * [Simple Clock with Date](https://github.com/dmorigin/se_mod_vis/wiki/Simple-Clock-with-Date)
 * [Sci-Fi One-Button Terminal- OnOff State](https://github.com/dmorigin/se_mod_vis/wiki/Sci-Fi-One-Button-Terminal---On-Off-State)
+* [Reactor Overview - 1x1 LCD-Panel Large-Grid](https://github.com/dmorigin/se_mod_vis/wiki/Reactor-Overview-1x1-LCD-Panel-Large-Grid)
 
 ### Gradient
 
