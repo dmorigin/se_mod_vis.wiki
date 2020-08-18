@@ -96,7 +96,7 @@ Interfaces:
 
 Variables:
 * **capacity**: Specifies the capacity in litres.
-* **fillration**: Specifies the fill level in percent.
+* **fillratio**: Specifies the fill level in percent.
 * **fillvalue**: Specifies the fill level in liters.
 * **stockpile**: Indicates the number that are set to stock.
 
