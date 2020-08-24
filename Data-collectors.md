@@ -139,6 +139,8 @@ Batteries are also energy producers. Therefore they have all the interfaces and 
 Interfaces:
 * **capacity**: Gives access to memory data.
 * **inout**: Gives access to the load data.
+* **usage**: Gives access to the load data.
+* **charging**: Gives access to the charging data.
 
 Variables:
 * **powerleft**: Specifies in percent how much energy is still stored.
@@ -147,6 +149,9 @@ Variables:
 * **maxcapacity**: Specifies maximum amount of energy that can be stored in watt-hours.
 * **currentinput**: Specifies how much energy is currently being stored in watts.
 * **currentcapacity**: Indicates how much power is currently being stored in watt-hours.
+* **maxoutput**: Specifies maximum output in watts.
+* **currentoutput**: Specifies current output in watts.
+* **usage**: Specifies in percent how heavy the load is.
 
 ***
 ### Inventory
