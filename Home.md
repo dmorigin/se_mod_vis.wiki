@@ -7,6 +7,11 @@ Read the [documentation](https://github.com/dmorigin/se_mod_vis/wiki/Documentati
 ### Space Engineers
 Space Engineers is a Game developed by Keen Software House. You can find more details about Keen Software House at his official Web Site at [https://www.keenswh.com/](https://www.keenswh.com/). Or visit his forum directly at [https://forums.keenswh.com/](https://forums.keenswh.com/).
 
+### Notepad++ Extenshion
+
+Norax64 has generated an extension for Notepad++. It adds syntax highlight to the editor to use with the VIS.
+* https://github.com/Norax64/SE_Mod_VIS_Notepad-/wiki
+
 ### Miscellaneous
 
 * [Available Icons](https://github.com/dmorigin/se_mod_vis/wiki/Show-all-Available-Icons)
