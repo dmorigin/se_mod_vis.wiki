@@ -227,11 +227,6 @@ The setting can contain further options. These are dependent on the respective d
 ```
 Syntax   : checkremote:name:connector:blockname:group:(optional values)+
 Note     : Available at 0.40
-
-name     : string
-connector: string
-blockname: string
-group    : bool
 ```
 
 |Parameter|Type|Optional|Default|Description|
