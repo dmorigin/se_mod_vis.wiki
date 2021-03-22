@@ -366,7 +366,7 @@ check:::ion
 Variables:
 * **currentthrust** Specifies the current thrust in Newton.
 * **maxthrust**: Specifies the maximum thrust in Newton.
-* **thrustrustrate**: Specifies the current thrust in percent.
+* **thrustrate**: Specifies the current thrust in percent.
 * **currentoverride**: Specifies the current manual thrust in Newton.
 * **maxoverride**: Specifies the maximum manual thrust in Newton.
 * **overriderate**: Specifies the current manual thrust in percent.
