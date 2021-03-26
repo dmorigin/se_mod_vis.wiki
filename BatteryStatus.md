@@ -16,6 +16,7 @@ $fontcolor:255,255,255
 
 $textcolor:0,88,151
 $bgcolor:0,0,0
+$slidercolor:0,88,151
 
 // =============================
 //
@@ -43,7 +44,7 @@ text:%currentcapacity%
 graphic:slider:InOut
 position:0.5,0.11:r
 size:1.0,0.03:r
-setslider:b:0.015:0,88,151
+setslider:b:0.015:$(slidercolor)
 check:battery
 gradient:-1.0:255,0,0
 gradient:-0.5:150,150,10
